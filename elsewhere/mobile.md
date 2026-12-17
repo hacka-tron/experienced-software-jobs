@@ -4,6 +4,9 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Gen Digital | [Senior Principal Software Engineer - Mobile Platforms](<https://jobs.ashbyhq.com/gen-digital/420ad769-516d-4e3b-b910-81ac36ae63c4?utm_source=github>) | IRL - Dublin |  | 2026-12-16 |
+| Via | [Senior iOS Engineer](<https://job-boards.greenhouse.io/via/jobs/8987957002?utm_source=github>) | Tel Aviv |  | 2026-12-16 |
+| Via | [Senior Android Engineer](<https://job-boards.greenhouse.io/via/jobs/8987956002?utm_source=github>) | Tel Aviv |  | 2026-12-16 |
 | Wrike | [Senior Mobile Engineer — iOS Focus](<https://job-boards.greenhouse.io/wrike/jobs/4764235005?utm_source=github>) | Estonia - Remote / Prague |  | 2026-12-14 |
 | TextNow, Inc. | [Software Developer, Android (Growth)](<https://job-boards.greenhouse.io/textnowinc/jobs/4549310009?utm_source=github>) | Waterloo, ON - Hybrid |  | 2026-12-11 |
 | Egen | [Senior Android Engineer - Kotlin](<https://jobs.lever.co/egen/99a7df69-0741-44ce-87db-9eed1f45f6f8?utm_source=github>) | Hyderabad |  | 2026-12-11 |
@@ -24,6 +27,3 @@
 | Too Lost | [iOS Developer (Iceland)](<https://jobs.lever.co/too-lost/63cdb128-5d25-43d3-b4d5-0d77867ab107?utm_source=github>) | Reykjavik |  | 2026-11-19 |
 | Eightsleep | [Android Mobile Software Engineer (Milan)](<https://jobs.ashbyhq.com/eightsleep/8cac7e1b-99ce-46da-8d2a-a0eac5831ecd?utm_source=github>) | Milan / Italy |  | 2026-11-19 |
 | Gen Digital | [Principal Software Engineer - Mobile](<https://jobs.ashbyhq.com/gen-digital/949fbc77-bcdb-4a21-aefc-140ff8aa1dc3?utm_source=github>) | CZE - Prague |  | 2026-11-19 |
-| Ontic | [Senior Software Engineer (iOS Developer)](<https://jobs.ashbyhq.com/Ontic/cf5b7f81-d1d1-4ae6-9894-da3aa4775e86?utm_source=github>) | Noida, India |  | 2026-11-16 |
-| DeepIntent | [Senior Staff Software Engineer - Mobile](<https://job-boards.greenhouse.io/deepintent/jobs/6240412004?utm_source=github>) | Pune, India |  | 2026-11-16 |
-| Kraken | [Software Engineer II - React Native - Consumer Growth](<https://jobs.ashbyhq.com/kraken.com/d3549511-b90d-4a7c-9071-99220fd93897?utm_source=github>) | United Kingdom / Brazil / United Arab Emirates and 19 more |  | 2026-11-16 |

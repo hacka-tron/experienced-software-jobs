@@ -4,6 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Airwallex | [Senior Software Engineer (Frontend)](<https://jobs.ashbyhq.com/airwallex/39db576a-4c90-4237-8186-5e59c896c022?utm_source=github>) | SG - Singapore |  | 2026-12-17 |
+| EarnIn | [Senior Web Engineer](<https://job-boards.greenhouse.io/earnin/jobs/8496918?utm_source=github>) | Vancouver, Canada |  | 2026-12-16 |
 | Capco | [Mid Software Engineer – Power BI &amp; Frontend Analytics - Pune/Vadodara](<https://job-boards.greenhouse.io/capco/jobs/8487143?utm_source=github>) | India - Pune |  | 2026-12-15 |
 | Truelogic | [Front-End Engineer (Mid Level) – Digital Agency &#124; Bogota, Colombia](<https://jobs.ashbyhq.com/truelogic/13a4ab1d-c3d1-4585-b3d0-4dd40823e5b7?utm_source=github>) | Bogota |  | 2026-12-14 |
 | Robinhood | [Staff Web Engineer, Advisory Products](<https://boards.greenhouse.io/robinhood/jobs/8302246?t=gh_src=&amp;gh_jid=8302246&amp;utm_source=github>) | Toronto, Canada |  | 2026-12-14 |
@@ -23,7 +25,7 @@
 | Capco | [Senior Frontend Developer - React](<https://job-boards.greenhouse.io/capco/jobs/8441631?utm_source=github>) | UK - London |  | 2026-12-03 |
 | Affirm | [Staff Software Engineer, Frontend (Marketing and Privacy Engineering)](<https://job-boards.greenhouse.io/affirm/jobs/8208590003?utm_source=github>) | Remote Canada |  | 2026-12-02 |
 | Entrata | [Software Engineer - (PHP, Node.js &amp; React)](<https://jobs.lever.co/entrata/7e3697a5-4ed7-4f19-a73c-ee3637adee91?utm_source=github>) | Pune, India |  | 2026-11-30 |
-| Endra | [Software Engineer - Frontend](<https://jobs.ashbyhq.com/endra/bc21a3a9-e5ee-4405-bf1f-7bad3ddb31a8?utm_source=github>) | Zurich / Malmö / Stockholm |  | 2026-11-28 |
+| Endra | [Software Engineer - Frontend](<https://jobs.ashbyhq.com/endra/355fb32b-6142-40d8-84d6-3f1a7c200201?utm_source=github>) | Malmö / Stockholm |  | 2026-11-28 |
 | Betsson Group | [Brand Experience - Senior Frontend Software Engineer](<https://job-boards.greenhouse.io/betsson/jobs/8399061?utm_source=github>) | Malta |  | 2026-11-27 |
 | Capco | [Senior Frontend Developer - React/Node.js](<https://job-boards.greenhouse.io/capco/jobs/8418217?utm_source=github>) | Canada - Toronto |  | 2026-11-26 |
 | Capco | [Frontend Developer - React/Node.js](<https://job-boards.greenhouse.io/capco/jobs/8418222?utm_source=github>) | Canada - Toronto |  | 2026-11-26 |

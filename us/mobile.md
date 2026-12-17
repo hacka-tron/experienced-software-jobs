@@ -4,6 +4,9 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Trust Wallet | [Senior Mobile Engineer (React Native)](<https://jobs.ashbyhq.com/trust-wallet/b9b6b77a-cd08-4063-9a72-bae133875a44?utm_source=github>) | Remote - Global |  | 2026-12-17 |
+| Triumph Arcade | [Senior Software Engineer, Rips (Mobile)](<https://jobs.ashbyhq.com/triumph-arcade/874cc368-e4cf-4922-b6cf-6b67e88ebe40?utm_source=github>) | San Francisco HQ |  | 2026-12-17 |
+| Beacon Biosignals | [Mobile App Engineer (React Native)](<https://job-boards.greenhouse.io/beaconbiosignals/jobs/4556114009?utm_source=github>) | Boston, MA / Remote | $157,500 to $177,500 | 2026-12-16 |
 | Cape | [Senior Software Engineer, Mobile Core](<https://jobs.ashbyhq.com/Cape/80f1c4de-8597-4ebc-9b02-4c898dac5f28?utm_source=github>) | Hybrid: Arlington, VA | $225,000 to $265,000 | 2026-12-15 |
 | Robinhood | [Senior Android Engineer, Government Products](<https://boards.greenhouse.io/robinhood/jobs/8477816?t=gh_src=&amp;gh_jid=8477816&amp;utm_source=github>) | New York, NY | $196,000 to $230,000 | 2026-12-14 |
 | Robinhood | [Senior Android Engineer, Event Contracts](<https://boards.greenhouse.io/robinhood/jobs/8477820?t=gh_src=&amp;gh_jid=8477820&amp;utm_source=github>) | New York, NY | $196,000 to $230,000 | 2026-12-14 |
@@ -26,12 +29,13 @@
 | StockX | [Senior Software Engineer, iOS - Discovery, Research &amp; Catalog](<https://job-boards.greenhouse.io/stockx/jobs/8979078002?utm_source=github>) | Detroit, MI | $120,000 to $130,000 | 2026-12-09 |
 | Toshiba Global Commerce Solutions | [Software Engineer IV- Mobile Development](<https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5301813007?utm_source=github>) | Durham, NC |  | 2026-12-09 |
 | Verisoul | [Software Engineer, Native iOS and Android](<https://jobs.ashbyhq.com/verisoul/d238f6a5-8a2d-4a06-984c-f6b4510467af?utm_source=github>) | Austin | $160,000 to $220,000 | 2026-12-09 |
+| Boulevard | [Staff Software Engineer, Native Mobile](<https://job-boards.greenhouse.io/boulevard/jobs/4732689006?utm_source=github>) | Remote - USA | $223,500 to $263,000 | 2026-12-08 |
 | Reddit | [Senior Android Engineer, Android Platform](<https://job-boards.greenhouse.io/reddit/jobs/8318903?utm_source=github>) | Remote - United States | $190,800 to $267,100 | 2026-12-08 |
 | Outsmart | [Principal Mobile Engineer](<https://jobs.ashbyhq.com/Outsmart/89211bea-9415-4805-8f9f-863b3021482b?utm_source=github>) | Lehi Office / Los Angeles Office / San Francisco Office | $180,000 to $290,000 | 2026-12-08 |
 | Whop | [Member of Technical Staff — Android](<https://jobs.ashbyhq.com/whop/37bbe0c0-c2a1-4fd1-8895-42541e1020a3?utm_source=github>) | Palo Alto, CA |  | 2026-12-07 |
 | Whop | [Member of Technical Staff — iOS](<https://jobs.ashbyhq.com/whop/4100649c-52c3-46db-a459-17c8bf1f5b64?utm_source=github>) | Palo Alto, CA |  | 2026-12-07 |
 | Salmon Group | [Android Developer](<https://jobs.ashbyhq.com/salmon-group/551a3c44-f673-4ae2-8fe4-05450488eea3?utm_source=github>) | Georgia / European Union |  | 2026-12-07 |
-| Honeydew | [Sr React Native Mobile Engineer](<https://jobs.ashbyhq.com/honeydew/f9df31e5-6f40-45ee-965b-29a6b4992d6b?utm_source=github>) | Remote |  | 2026-12-04 |
+| Life360 | [Senior Software Engineer II, Mobile - Revenue Experiences (AI Native)](<https://job-boards.greenhouse.io/life360/jobs/8973133002?utm_source=github>) | Remote, USA / Remote, Canada | $118,500 to $216,500 | 2026-12-04 |
 | Amplitude | [Staff Software Engineer - iOS SDK](<https://jobs.ashbyhq.com/amplitude/2d340e56-22d9-43bf-ae7d-b2fd68335928?utm_source=github>) | San Francisco |  | 2026-12-04 |
 | Tubi | [Senior Software Engineer, iOS](<https://job-boards.greenhouse.io/tubitv/jobs/8444183?utm_source=github>) | San Francisco, CA (Hybrid) | $186,400 to $266,300 | 2026-12-03 |
 | Healthie | [Staff Engineer, Mobile](<https://job-boards.greenhouse.io/healthie/jobs/4533088009?utm_source=github>) | Remote | $190,000 to $220,000 | 2026-12-03 |
@@ -41,6 +45,10 @@
 | Slash Financial | [Staff Software Engineer (IOS React Native)](<https://jobs.ashbyhq.com/slash-financial/13d5039b-dda6-45aa-9e3f-915ab204492d?utm_source=github>) | San Francisco Office | $250,000 to $500,000 | 2026-12-02 |
 | SentiLink | [Founding Mobile Software Engineer](<https://jobs.ashbyhq.com/sentilink/0ccde7e2-654c-4a86-ab82-d74eb445582c?utm_source=github>) | United States | $210,000 to $240,000 | 2026-12-01 |
 | Ondo Finance | [Senior Android Engineer](<https://job-boards.greenhouse.io/ondofinance/jobs/4527030009?utm_source=github>) | Remote (US) |  | 2026-12-01 |
+| SpaceX | [Mobile Android Engineer](<https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002&amp;utm_source=github>) | New York City, NY / Palo Alto, CA | $140,000 to $225,000 | 2026-11-30 |
+| SpaceX | [Mobile iOS Engineer](<https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002&amp;utm_source=github>) | New York City, NY / Palo Alto, CA | $140,000 to $225,000 | 2026-11-30 |
+| SpaceX | [Sr. Mobile Android Engineer](<https://boards.greenhouse.io/spacex/jobs/8956011002?gh_jid=8956011002&amp;utm_source=github>) | New York City, NY / Palo Alto, CA | $180,000 to $330,000 | 2026-11-30 |
+| SpaceX | [Sr. Mobile iOS Engineer](<https://boards.greenhouse.io/spacex/jobs/8959327002?gh_jid=8959327002&amp;utm_source=github>) | New York City, NY / Palo Alto, CA | $180,000 to $330,000 | 2026-11-30 |
 | Mesh | [Staff Mobile Engineer](<https://job-boards.greenhouse.io/mesh/jobs/5494766008?utm_source=github>) | United States | $200,000 to $240,000 | 2026-11-25 |
 | onX | [Senior Android Engineer - Offroad](<https://job-boards.greenhouse.io/onxmaps/jobs/4730737006?utm_source=github>) | Austin, Texas, United States / Bozeman, Montana, United States / Denver, Colorado, United States and 6 more | $146,000 to $182,000 | 2026-11-20 |
 | Grindr llc | [Staff Software Engineer, Android](<https://jobs.ashbyhq.com/Grindr%20LLC/0ad0276e-220e-4005-8cb7-80238723c003?utm_source=github>) | Palo Alto | $190,000 to $254,000 | 2026-11-20 |
@@ -51,9 +59,7 @@
 | Too Lost | [Android Developer](<https://jobs.lever.co/too-lost/f6ee5961-7d55-425d-be19-518ac6cf23e8?utm_source=github>) | Los Angeles | $125,000 to $155,000 | 2026-11-19 |
 | Too Lost | [iOS Developer (Remote)](<https://jobs.lever.co/too-lost/b0735213-4f16-4a7b-8927-15278c313a85?utm_source=github>) | California |  | 2026-11-19 |
 | Too Lost | [iOS Developer](<https://jobs.lever.co/too-lost/87bb7eec-e757-440e-9932-6d265c358c76?utm_source=github>) | Los Angeles | $125,000 to $155,000 | 2026-11-19 |
-| SimpliSafe | [Senior IOS Engineer](<https://job-boards.greenhouse.io/simplisafe/jobs/8402315?utm_source=github>) | Boston, MA | $117,300 to $156,400 | 2026-11-19 |
 | Raya | [Senior iOS Engineer, Core Discovery](<https://jobs.lever.co/raya/c52cccf3-ed3c-42b5-a28d-61ee93e444f7?utm_source=github>) | Remote |  | 2026-11-17 |
 | Branch | [Android Engineer](<https://job-boards.greenhouse.io/branch/jobs/8207537003?utm_source=github>) | Remote, US |  | 2026-11-17 |
 | Zip | [Staff Software Engineer, Mobile (React Native)](<https://jobs.ashbyhq.com/zip/92f999b5-d931-443f-9cbb-f282fe0579b8?utm_source=github>) | San Francisco | $235,000 to $300,000 | 2026-11-17 |
 | Tilthq | [Senior Android Engineer](<https://jobs.ashbyhq.com/tilthq/50b6557b-7da6-4eeb-8f76-a698eb108f8b?utm_source=github>) | Remote - US | $180,000 to $210,000 | 2026-11-17 |
-| Plaud | [Mobile Engineer (Contractor)](<https://jobs.ashbyhq.com/Plaud/284468e5-ef86-4c8a-b458-2ba68bff17d2?utm_source=github>) | Palo Alto / San Francisco | $166,400 to $208,000 | 2026-11-16 |

@@ -4,6 +4,13 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Sparksoft Corporation | [SDET](<https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5328511007?utm_source=github>) | Remote/Hybrid if local to Maryland |  | 2026-12-16 |
+| Verra Mobility | [Senior Quality Assurance Engineer](<https://job-boards.greenhouse.io/verramobility/jobs/4729564006?utm_source=github>) | IN\_Indianapolis\_HQ |  | 2026-12-16 |
+| Cerebras | [Senior Inference ML API SDET](<https://jobs.ashbyhq.com/cerebras/cf45f13c-b6a9-4df2-b6c3-eefea14a024f?utm_source=github>) | Sunnyvale, CA / Toronto, CAN |  | 2026-12-16 |
+| Hudu | [QA Analyst](<https://jobs.ashbyhq.com/hudu/f1eaad34-69a8-48f0-86c6-d28bcbc4102a?utm_source=github>) | United States | $70,000 to $100,000 | 2026-12-16 |
+| Clera | [QA Engineer](<https://jobs.ashbyhq.com/Clera/748dda47-d22e-4e2e-957e-b26a5741f962?utm_source=github>) | San Francisco | $180,000 to $200,000 | 2026-12-16 |
+| Grüns | [Quality Assurance Lead](<https://job-boards.greenhouse.io/gruns/jobs/5512537008?utm_source=github>) | Roanoke, Texas |  | 2026-12-16 |
+| iCapital | [Pega QA Engineer](<https://job-boards.greenhouse.io/icapitalnetwork/jobs/8963524002?utm_source=github>) | IN - Jaipur |  | 2026-12-16 |
 | Discord | [QA Automation Engineer, Oracle ERP](<https://job-boards.greenhouse.io/discord/jobs/8987422002?utm_source=github>) | San Francisco Bay Area / Remote (U.S.) | $156,000 to $175,500 | 2026-12-15 |
 | Rewards Network | [QA Engineer (Hybrid)](<https://job-boards.greenhouse.io/rewardsnetwork/jobs/5327662007?utm_source=github>) | Chicago, IL | $121,000 to $132,000 | 2026-12-15 |
 | FormativGroup | [Guidewire PolicyCenter QA Engineer](<https://job-boards.greenhouse.io/formativgroup/jobs/4554791009?utm_source=github>) | Remote/US - Full - Time | $114,400 to $135,200 | 2026-12-15 |
@@ -23,7 +30,6 @@
 | M9 Solutions | [Applications Tester](<https://job-boards.greenhouse.io/m9solutions/jobs/5323159007?utm_source=github>) | Washington, DC - Public Trust clearance required | $125,000 to $160,000 | 2026-12-10 |
 | Accenture Federal Services | [Quality Assurance Engineer Lead](<https://boards.greenhouse.io/accenturefederalservices/jobs/4735497006?gh_jid=4735497006&amp;utm_source=github>) | Chantilly, VA / Herndon, VA | $103,200 to $196,400 | 2026-12-10 |
 | CareDx, Inc. | [Software QA Engineer II](<https://job-boards.greenhouse.io/caredxinc/jobs/4529948009?utm_source=github>) | Brisbane, CA | $75,000 to $93,500 | 2026-12-09 |
-| Makai Labs | [Senior QA Engineer](<https://jobs.ashbyhq.com/makai-labs/ee780391-0b0e-40a0-839a-fbe416e7faf7?utm_source=github>) | New York / California / Massachusetts and 3 more |  | 2026-12-09 |
 | Rain Technologies | [Senior QA Engineer](<https://jobs.ashbyhq.com/rain-technologies/6d4020fd-980e-4413-b593-8665cd4ef4cf?utm_source=github>) | United States | $165,000 to $185,000 | 2026-12-09 |
 | Plenful | [Senior Quality Assurance Engineer](<https://jobs.ashbyhq.com/plenful/d3166154-4e4d-4062-97ba-fc567cbfe360?utm_source=github>) | San Francisco, CA | $116,000 to $163,000 | 2026-12-09 |
 | Clinical Architecture | [Software Test Lead](<https://job-boards.greenhouse.io/clinicalarchitecture/jobs/5321504007?utm_source=github>) | Indianapolis, Indiana, United States |  | 2026-12-09 |
@@ -56,16 +62,15 @@
 | Heron Power | [Product Test Engineer, Energy Storage Applications](<https://jobs.ashbyhq.com/heron-power/f85ae781-85fe-409c-b115-756aa37013ac?utm_source=github>) | Scotts Valley | $140,000 to $185,000 | 2026-12-01 |
 | Upscale AI | [Principal QA Engineer](<https://jobs.lever.co/upscale-ai/241afb2d-21cf-4e5b-b6a4-d4a96bc42666?utm_source=github>) | US - Santa Clara, CA | $235,000 to $256,000 | 2026-12-01 |
 | Fantom Corporation | [Automated Test Engineer](<https://jobs.lever.co/fantom-corporation/d2f8886b-a55c-4a57-b0d2-85ec673874b3?utm_source=github>) | Chantilly, VA |  | 2026-12-01 |
-| Rivianvw Tech | [Senior Software Quality Engineer](<https://jobs.ashbyhq.com/rivianvw.tech/05be8faa-9d0d-428f-aa10-cd914e33b9b1?utm_source=github>) | Irvine, California | $135,100 to $185,500 | 2026-12-01 |
+| Rivian and Volkswagen Group Technologies | [Senior Software Quality Engineer](<https://jobs.ashbyhq.com/rivianvw.tech/05be8faa-9d0d-428f-aa10-cd914e33b9b1?utm_source=github>) | Irvine, California | $135,100 to $185,500 | 2026-12-01 |
 | Accordion | [Senior QA Engineer](<https://job-boards.greenhouse.io/accordion/jobs/8431347?utm_source=github>) | Boston / Charlotte / Chicago and 3 more | $160,000 to $200,000 | 2026-11-30 |
 | Natera | [Staff Software Engineer in Test](<https://job-boards.greenhouse.io/natera/jobs/6272206004?utm_source=github>) | US Remote |  | 2026-11-30 |
 | IronMountain Solutions | [Senior Software Test Lead](<https://job-boards.greenhouse.io/ironmountainsolutions/jobs/5311826007?utm_source=github>) | Huntsville, AL |  | 2026-11-30 |
 | Echo Neurotechnologies | [Software Quality Engineer](<https://job-boards.greenhouse.io/echo/jobs/4523300009?utm_source=github>) | San Francisco, CA | $133,000 to $148,400 | 2026-11-30 |
-| Echo Neurotechnologies | [Senior Software Quality Engineer (2)](<https://job-boards.greenhouse.io/echo/jobs/4523304009?utm_source=github>) | San Francisco, CA | $155,000 to $195,000 | 2026-11-30 |
+| Echo Neurotechnologies | [Senior Software Quality Engineer (Cloud)](<https://job-boards.greenhouse.io/echo/jobs/4523304009?utm_source=github>) | San Francisco, CA | $155,000 to $195,000 | 2026-11-30 |
 | Testlio | [Website &amp; App Tester &#124; Testeur d'applications (Remote, Freelance)](<https://job-boards.greenhouse.io/testlio/jobs/8419601?utm_source=github>) | Monaco |  | 2026-11-26 |
 | SimpliSafe | [QA Analyst](<https://job-boards.greenhouse.io/simplisafe/jobs/8415724?utm_source=github>) | Richmond, VA | $35,693 to $47,590 | 2026-11-25 |
 | Oddball | [QA/Test Engineer](<https://job-boards.greenhouse.io/oddball/jobs/8216752003?utm_source=github>) | Remote | $90,000 to $120,000 | 2026-11-25 |
-| Rivianvw Tech | [Sr. Software Development Engineer in Test, Infotainment](<https://jobs.ashbyhq.com/rivianvw.tech/f90e082a-8007-42bf-a97a-b737f7cf4771?utm_source=github>) | Palo Alto, California | $146,900 to $201,950 | 2026-11-24 |
 | Veeva Systems | [Software Engineer in Test](<https://jobs.lever.co/veeva/48dd28f0-4bb2-4c20-bab5-d5e1ba61ef22?utm_source=github>) | California - Pleasanton | $75,000 to $150,000 | 2026-11-24 |
 | Saronic | [Quality Assurance Engineer](<https://jobs.ashbyhq.com/saronic/1ef2c166-09df-4eaf-9070-b41fe271e5b5?utm_source=github>) | Austin, TX |  | 2026-11-24 |
 | PlayStation Global | [Software Development Engineer in Test II](<https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269318004?utm_source=github>) | United States, San Diego, CA / United States, San Mateo, CA |  | 2026-11-24 |
@@ -92,7 +97,3 @@
 | Stone - Linkedin | [\[POS e Meios de Pagamento\] Quality Assurance Engineer - Pleno](<https://job-boards.greenhouse.io/stone/jobs/8202856003?utm_source=github>) | Remoto |  | 2026-11-17 |
 | Revlon Corporate | [Quality Assurance Engineer](<https://job-boards.greenhouse.io/revloncorporate/jobs/5474852008?utm_source=github>) | Oxford, North Carolina | $70,000 to $95,000 | 2026-11-17 |
 | Brillio 2 | [QA Automation Architect – AI &amp; Intelligent Automation - R01573719](<https://jobs.lever.co/brillio-2/ce33652f-f2a4-467f-998d-2d85e3e16cf3?utm_source=github>) | Jersey City, New Jersey, United States | $135,000 to $145,000 | 2026-11-17 |
-| Rivianvw Tech | [Staff Software Quality Engineer](<https://jobs.ashbyhq.com/rivianvw.tech/76a3f8e4-efa2-4ffd-94e4-b5623dafc73f?utm_source=github>) | Irvine, California | $171,100 to $235,300 | 2026-11-16 |
-| Quince | [Staff Software Development Engineer in Test](<https://job-boards.greenhouse.io/quince/jobs/5463915008?utm_source=github>) | United States | $193,000 to $223,000 | 2026-11-16 |
-| Quince | [Software Engineering in Test II, (SDET II)](<https://job-boards.greenhouse.io/quince/jobs/5463919008?utm_source=github>) | United States | $112,000 to $133,000 | 2026-11-16 |
-| Vultr | [Test Automation Engineer](<https://jobs.ashbyhq.com/Vultr/b86215dc-54b8-4917-8b8c-3c09343dd4c5?utm_source=github>) | Remote - United States | $75,000 to $100,000 | 2026-11-16 |
