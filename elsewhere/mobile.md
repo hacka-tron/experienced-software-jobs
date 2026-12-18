@@ -16,12 +16,12 @@
 | Netgear | [Staff Engineer, Mobile Applications (iOS)](<https://jobs.ashbyhq.com/netgear/415d8908-c06c-4f39-8162-a5ba2416a031?utm_source=github>) | Cork, Ireland |  | 2026-12-04 |
 | Takealot Group | [Software Engineer (Android)](<https://job-boards.greenhouse.io/takealotgroup/jobs/8439943?utm_source=github>) | South Africa |  | 2026-12-03 |
 | Kraken | [Senior Software Engineer - React Native - Consumer](<https://jobs.ashbyhq.com/kraken.com/fb3139f2-9b13-4015-891c-37ca713c750f?utm_source=github>) | Poland / Brazil / Peru and 14 more |  | 2026-12-02 |
-| Fanatics Collectibles | [Senior iOS Engineer](<https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4524361009?utm_source=github>) | Ciudad de México, Mexico |  | 2026-12-01 |
+| Fanatics Collectibles | [Staff Mobile Engineer](<https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4524361009?utm_source=github>) | Ciudad de México, Mexico |  | 2026-12-01 |
 | 42dot | [Android Engineer (3D Graphics)](<https://jobs.ashbyhq.com/42dot/88a0bc76-3e99-4970-81cc-8e8d6475ea4f?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-11-30 |
 | Takealot Group | [Senior Android Software Engineer](<https://job-boards.greenhouse.io/takealotgroup/jobs/8429250?utm_source=github>) | Cape Town |  | 2026-11-30 |
 | Span | [Mobile Engineer](<https://jobs.ashbyhq.com/span/f881172d-44c8-4629-ad74-0bada9554620?utm_source=github>) | Bengaluru |  | 2026-11-25 |
 | Patrianna | [Staff Mobile Native Engineer](<https://jobs.ashbyhq.com/patrianna/3074ac57-398e-4931-b95a-9de8a9d0f259?utm_source=github>) | Poland / Georgia / Bulgaria and 1 more |  | 2026-11-25 |
-| Eleks | [(sport domain), Senior Android Developer, JR1000, JR1004, JR1025, JR1026](<https://jobs.lever.co/eleks/86120cbe-b456-4d02-b8fd-2a548a1aca3c?utm_source=github>) | Remote (Poland) |  | 2026-11-24 |
+| Eleks | [(sport domain), Senior Android Developer, JR1000, JR1004, JR1025, JR1026](<https://jobs.lever.co/eleks/86120cbe-b456-4d02-b8fd-2a548a1aca3c?utm_source=github>) | Lviv |  | 2026-11-24 |
 | Patrianna | [Lead React Native Engineer](<https://jobs.ashbyhq.com/patrianna/ebbdbeff-4cb6-4e44-88cd-039d61e5a774?utm_source=github>) | Poland / Georgia / Bulgaria and 1 more |  | 2026-11-24 |
 | Too Lost | [Android Developer (Iceland)](<https://jobs.lever.co/too-lost/4fe2aa4b-31ee-4ec0-b7f0-e4ce820d114c?utm_source=github>) | Reykjavik |  | 2026-11-19 |
 | Too Lost | [iOS Developer (Iceland)](<https://jobs.lever.co/too-lost/63cdb128-5d25-43d3-b4d5-0d77867ab107?utm_source=github>) | Reykjavik |  | 2026-11-19 |

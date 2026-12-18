@@ -4,6 +4,42 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Turing | [Principal AI Engineer](<https://job-boards.greenhouse.io/turing/jobs/6299969004?utm_source=github>) | New York, New York, United States | $220,000 to $250,000 | 2026-12-18 |
+| Teamworks | [Senior Software Engineer (Applied AI)](<https://jobs.ashbyhq.com/teamworks/29a764a2-61c0-4e8a-8d0a-d8b1fc3aee4b?utm_source=github>) | Noblesville | $180,000 to $200,000 | 2026-12-18 |
+| Embedding Vc | [Senior/Staff Software Engineer, Enterprise AI Platform](<https://jobs.ashbyhq.com/embedding-vc/2c09848a-c692-4208-8fe2-803e7e7bcba7?utm_source=github>) | San Carlos, CA | $300,000 to $600,000 | 2026-12-18 |
+| Abridge | [Member of Technical Staff, Machine Learning](<https://jobs.ashbyhq.com/Abridge/097490e8-48c6-46e3-a0ce-882151fb4fa2?utm_source=github>) | SF Office / NYC Office | $205,000 to $300,000 | 2026-12-18 |
+| Clera | [Founding Member of Technical Staff, Research Engineer (Pre-training)](<https://jobs.ashbyhq.com/Clera/bb38a78f-78e1-44fb-8760-ce0d4d1645da?utm_source=github>) | San Francisco | $250,000 | 2026-12-18 |
+| OpenAI | [Principal Applied AI Engineer, ChatSRE](<https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1?utm_source=github>) | Mountain View | $385,000 to $425,000 | 2026-12-18 |
+| Newlantern | [Clinical AI Researcher](<https://jobs.ashbyhq.com/newlantern/9bbd0ff7-02af-4165-bed9-13aa01656ec4?utm_source=github>) | San Francisco |  | 2026-12-17 |
+| Gradial | [Software Engineer, AI Agents](<https://job-boards.greenhouse.io/gradial/jobs/4559412009?utm_source=github>) | Seattle, WA | $140,000 to $185,000 | 2026-12-17 |
+| Niantic Spatial | [Senior Computer Vision Engineer, Embodied AI](<https://jobs.ashbyhq.com/niantic-spatial/4a5e4e01-f1fd-4014-a496-edcb6093a9dd?utm_source=github>) | San Francisco, CA | $242,100 to $269,000 | 2026-12-17 |
+| Trm Labs | [Senior AI Automation Engineer - Talent](<https://jobs.ashbyhq.com/trm-labs/23198e82-f48b-4157-a55c-1eb2c6a91dce?utm_source=github>) | United States / Toronto, Canada / São Paulo, Brazil |  | 2026-12-17 |
+| Nexxen | [Senior Software Engineer, ML &amp; Real-Time Systems - AdTech Bidding Platform / Traffic Shaping Specialist](<https://jobs.ashbyhq.com/nexxen/c07b0697-35c0-4b60-80f9-5c584c4fb6e4?utm_source=github>) | Bellevue, WA | $175,000 to $200,000 | 2026-12-17 |
+| Vannevar | [Staff Data Engineer](<https://job-boards.greenhouse.io/vannevarlabs/jobs/5330609007?utm_source=github>) | Remote | $160,000 to $240,000 | 2026-12-17 |
+| Wellth | [Staff Data Engineer](<https://jobs.ashbyhq.com/wellth/9f259603-15b8-4874-bab7-5e5380abf8fa?utm_source=github>) | Remote | $190,000 to $225,000 | 2026-12-17 |
+| Wellth | [Senior Data Engineer](<https://jobs.ashbyhq.com/wellth/d24796b2-3b00-474e-a20f-ce6a4d7d1eeb?utm_source=github>) | Remote | $150,000 to $180,000 | 2026-12-17 |
+| Truetandem | [Azure Data and AI Senior Engineer – Cleared (Polygraph)](<https://jobs.lever.co/truetandem/5a9ad2e7-d90a-4ae0-9a91-76443775e491?utm_source=github>) | Reston, VA | $175,000 to $220,000 | 2026-12-17 |
+| Garner Health | [Senior Machine Learning Operations Engineer](<https://job-boards.greenhouse.io/garnerhealth/jobs/6296867004?utm_source=github>) | New York City, New York | $256,000 to $290,000 | 2026-12-17 |
+| Voleon | [Staff Software Engineer, Data Infrastructure](<https://jobs.ashbyhq.com/voleon/7d01eb5a-ca88-4c16-b2a2-4ec0a64b3a98?utm_source=github>) | Remote, United States / New York / Berkeley, CA | $295,000 to $400,000 | 2026-12-17 |
+| Triumph Arcade | [Data Engineer](<https://jobs.ashbyhq.com/triumph-arcade/ab36ef22-3fbc-48bd-9cc5-bcd9a17a8a88?utm_source=github>) | San Francisco HQ | $200,000 to $400,000 | 2026-12-17 |
+| Triumph Arcade | [Senior Data Engineer](<https://jobs.ashbyhq.com/triumph-arcade/2e01a5e1-f0e7-4e51-b4e5-cacbbc975dfe?utm_source=github>) | San Francisco HQ | $200,000 to $400,000 | 2026-12-17 |
+| Nexxen | [Data Engineer](<https://jobs.ashbyhq.com/nexxen/5b8a2db7-00e6-4b33-bcdc-8e39da64990f?utm_source=github>) | Bellevue, WA | $110,000 to $150,000 | 2026-12-17 |
+| Rewards Network | [Sr. Data Integration Engineer](<https://job-boards.greenhouse.io/rewardsnetwork/jobs/5330274007?utm_source=github>) | Chicago, IL | $167,336 to $170,000 | 2026-12-17 |
+| Hopper | [Staff Machine Learning Engineer, Pricing and Customization](<https://jobs.ashbyhq.com/hopper/b9b82feb-fd3f-4461-a4f6-b2e7c6af02f3?utm_source=github>) | US - Remote / New York - Remote / Boston - Remote and 3 more | $250,000 to $300,000 | 2026-12-17 |
+| Akasa | [Sr. Machine Learning Researcher](<https://jobs.ashbyhq.com/akasa/20bf1494-9acc-4e9c-a478-4eaaca61dd66?utm_source=github>) | Remote - United States | $175,000 to $250,000 | 2026-12-17 |
+| Blank Metal | [AI Training Engineer](<https://jobs.ashbyhq.com/blank-metal/261e505f-392f-4b30-ab10-9ff3217413ca?utm_source=github>) | Minneapolis, MN |  | 2026-12-17 |
+| Samsung Research America | [Staff Machine Learning Researcher- Health AI](<https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8990060002?utm_source=github>) | 665 Clyde Avenue, Mountain View, CA, USA | $184,600 to $253,550 | 2026-12-17 |
+| Samsung Research America | [Senior Machine Learning Researcher- Health AI](<https://job-boards.greenhouse.io/samsungresearchamerica/jobs/8990052002?utm_source=github>) | 665 Clyde Avenue, Mountain View, CA, USA | $163,600 to $224,600 | 2026-12-17 |
+| Clera | [Member of Technical Staff, Applied AI](<https://jobs.ashbyhq.com/Clera/cff8412c-789d-451a-94b2-7eb4e647842d?utm_source=github>) | New York | $225,000 to $350,000 | 2026-12-17 |
+| Clera | [Founding Applied AI Engineer](<https://jobs.ashbyhq.com/Clera/ef51a514-82ef-46cd-b08c-5c049a901b66?utm_source=github>) | San Francisco | $180,000 to $230,000 | 2026-12-17 |
+| NetDocuments | [Staff Software Engineer - AI](<https://job-boards.greenhouse.io/netdocuments/jobs/5511893008?utm_source=github>) | Lehi, Utah, United States |  | 2026-12-17 |
+| Rivet | [AI Platform Engineer](<https://jobs.ashbyhq.com/rivet/4f9e0d9c-877d-492a-afb6-e4313f5cc6be?utm_source=github>) | Los Angeles, CA / Washington, DC / Bellevue, WA and 1 more | $215,000 to $245,000 | 2026-12-17 |
+| BetterHelp | [Staff Data Engineer](<https://job-boards.greenhouse.io/betterhelpcom/jobs/5510501008?utm_source=github>) | US - Remote | $180,000 to $240,000 | 2026-12-17 |
+| Terzo | [Senior/Staff AI Research Engineer (Remote)](<https://job-boards.greenhouse.io/terzo/jobs/4558253009?utm_source=github>) | United States | $205,000 to $255,000 | 2026-12-17 |
+| Blank Metal | [AI Workflow Engineer](<https://jobs.ashbyhq.com/blank-metal/88557cf4-6955-4156-8639-175367152ecf?utm_source=github>) | Minneapolis, MN |  | 2026-12-17 |
+| Volta | [Senior AI Inference Engineer](<https://jobs.ashbyhq.com/volta/462900d9-cc6d-4848-9a2f-59bc03fd4366?utm_source=github>) | Palo Alto, CA | $260,900 to $429,600 | 2026-12-17 |
+| Triumph Arcade | [Senior Software Engineer (AI Tooling)](<https://jobs.ashbyhq.com/triumph-arcade/97db6b5c-296c-46a7-8c65-ee8ee43d1999?utm_source=github>) | San Francisco HQ | $200,000 to $400,000 | 2026-12-17 |
+| Nubank | [Principal Engineer (AI - Agentic Development) - US](<https://jobs.ashbyhq.com/nubank/b0e54e86-c328-47da-a930-0808c69fedab?utm_source=github>) | Palo Alto |  | 2026-12-17 |
 | Superhuman platform inc | [Data Engineer, Business Units - Go](<https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5e66c634-84e5-4d70-820f-361bf8d4a525?utm_source=github>) | Hub - San Francisco / Hub - Seattle | $117,000 to $245,000 | 2026-12-17 |
 | Superhuman platform inc | [Data Engineer, Finance](<https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/4c9e87f9-6fa1-4969-90bf-1cab630a0275?utm_source=github>) | Hub - San Francisco / Hub - Seattle | $157,000 to $245,000 | 2026-12-17 |
 | Gc AI | [Member of Technical Staff, Data Platform](<https://jobs.ashbyhq.com/gc-ai/7bb77fc2-ce5d-469f-841b-8b5be75939ab?utm_source=github>) | Remote - United States / San Mateo, California / Remote - Canada |  | 2026-12-17 |
@@ -13,28 +49,26 @@
 | Niantic Spatial | [Senior/Staff Product Engineer, Embodied AI](<https://jobs.ashbyhq.com/niantic-spatial/a09075f5-ae36-4b3c-ae4c-d33e2e17a60b?utm_source=github>) | San Francisco, CA | $207,000 to $265,000 | 2026-12-16 |
 | Adaption | [Inference Engineer](<https://jobs.ashbyhq.com/adaption/8dae2814-dcde-4dd4-ae08-720825b8ae7e?utm_source=github>) | San Francisco |  | 2026-12-16 |
 | 1x | [Applied Researcher - Applied AI](<https://jobs.ashbyhq.com/1x/0ac33259-1b12-447c-95a3-d2d0c6b1a996?utm_source=github>) | San Carlos, CA | $250,000 to $300,000 | 2026-12-16 |
-| Rillet | [Staff Applied AI Engineer, Agent Platform](<https://jobs.ashbyhq.com/rillet/2fd3529b-d2d9-424c-8b54-3b19b8de2d1e?utm_source=github>) | New York City | $240,000 to $350,000 | 2026-12-16 |
-| Rillet | [Senior Applied AI Engineer, Agent Platform](<https://jobs.ashbyhq.com/rillet/24f97e94-7138-4131-8251-d6dd8b99ebc4?utm_source=github>) | New York City | $170,000 to $300,000 | 2026-12-16 |
+| Rillet | [Staff Applied AI Engineer, Agent Platform](<https://jobs.ashbyhq.com/rillet/2fd3529b-d2d9-424c-8b54-3b19b8de2d1e?utm_source=github>) | New York City | $270,000 to $350,000 | 2026-12-16 |
+| Rillet | [Senior Applied AI Engineer, Agent Platform](<https://jobs.ashbyhq.com/rillet/24f97e94-7138-4131-8251-d6dd8b99ebc4?utm_source=github>) | New York City | $200,000 to $270,000 | 2026-12-16 |
 | Grafana Labs | [Staff Machine Learning Engineer - AI Models, Grafana AI/ML &#124; USA &#124; Remote](<https://job-boards.greenhouse.io/grafanalabs/jobs/6296985004?utm_source=github>) | United States (Remote) | $189,374 to $236,718 | 2026-12-16 |
 | Cerebras | [ML Algorithm Mapping and Performance Engineer, Core ML](<https://jobs.ashbyhq.com/cerebras/fe581188-2bc1-4fce-856d-2df0936a7f56?utm_source=github>) | Sunnyvale, CA |  | 2026-12-16 |
 | Sparksoft Corporation | [Machine Learning (ML) Engineer](<https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5329017007?utm_source=github>) | Remote/Hybrid if local to Maryland |  | 2026-12-16 |
 | Terac | [LLM and Data Engineers: Interview on AI-Native Development](<https://jobs.ashbyhq.com/terac/8a1e22be-d1ec-4ebe-8611-50df520aba13?utm_source=github>) | United States |  | 2026-12-16 |
 | Knox Systems | [Senior AI Automation Engineer](<https://jobs.ashbyhq.com/knox-systems/c0dd337f-afc4-4df3-8be4-f5117a475b9e?utm_source=github>) | United States / Arlington, VA | $150,000 to $200,000 | 2026-12-16 |
 | Rula | [Sr. Staff Engineer - Applied AI, Patient](<https://jobs.ashbyhq.com/rula/6a13267b-3f5c-4284-a79f-e87b89f471bc?utm_source=github>) | Remote - United States | $254,100 to $318,150 | 2026-12-16 |
-| Fleetio | [Senior Analytics Engineer, GTM](<https://job-boards.greenhouse.io/fleetio/jobs/5329167007?utm_source=github>) | Remote - USA, CAN, MEX |  | 2026-12-16 |
 | Subsense | [Scientific Data Engineer](<https://jobs.lever.co/subsense/927444d9-a2de-4e93-89d2-14662fb94df8?utm_source=github>) | 319 N Bernardo Ave, Mountain View, CA 94043 | $140,000 to $170,000 | 2026-12-16 |
 | Anrok | [Data Engineer](<https://jobs.ashbyhq.com/anrok/5228fe46-62f7-4950-aac4-c72a54c849ee?utm_source=github>) | San Francisco | $200,000 to $250,000 | 2026-12-16 |
-| Nexxen | [Data Engineer](<https://jobs.ashbyhq.com/nexxen/5b8a2db7-00e6-4b33-bcdc-8e39da64990f?utm_source=github>) | Bellevue, WA | $110,000 to $150,000 | 2026-12-16 |
 | Trustly | [Staff Engineer - Machine Learning Platform](<https://jobs.ashbyhq.com/trustly/82d089b4-f8fe-4636-af1b-37626f12f3d8?utm_source=github>) | San Francisco / New York | $206,000 to $309,000 | 2026-12-16 |
 | Runlayer | [Member of Technical Staff, Data Infrastructure](<https://jobs.ashbyhq.com/runlayer/6f9cfb37-61b1-4637-ab10-8a3a0674512d?utm_source=github>) | Remote (US Timezones) |  | 2026-12-16 |
-| Robinhood | [Senior Software Engineer, Agentic Trading.](<https://boards.greenhouse.io/robinhood/jobs/8488643?t=gh_src=&amp;gh_jid=8488643&amp;utm_source=github>) | Menlo Park, CA | $196,000 to $230,000 | 2026-12-16 |
+| Robinhood | [Senior Software Engineer, Agentic Trading.](<https://boards.greenhouse.io/robinhood/jobs/8488643?t=gh_src=&amp;gh_jid=8488643&amp;utm_source=github>) | Menlo Park, CA / New York, NY | $196,000 to $230,000 | 2026-12-16 |
 | Clera | [Founding Engineer, Data](<https://jobs.ashbyhq.com/Clera/08024ed8-a6e4-4f71-922e-4164627f06ae?utm_source=github>) | San Francisco | $170,000 to $200,000 | 2026-12-16 |
 | PayNearMe, Inc. | [Sr. ML Engineer](<https://job-boards.greenhouse.io/paynearmeinc/jobs/4554549009?utm_source=github>) | United States | $190,000 to $225,000 | 2026-12-16 |
 | Clera | [Senior Member of Technical Staff, Inference](<https://jobs.ashbyhq.com/Clera/ce56b0b7-055d-45a4-a065-7e3f5930d4db?utm_source=github>) | remote |  | 2026-12-16 |
 | Doctronic | [Research Engineer, Post-Training](<https://jobs.ashbyhq.com/doctronic/67e86e34-d308-4692-8614-2418f29bd33c?utm_source=github>) | New York City / San Francisco | $200,000 to $300,000 | 2026-12-16 |
 | Gen Digital | [Staff Engineer, Machine Learning Engineering](<https://jobs.ashbyhq.com/gen-digital/bab6ecc5-2f2f-4a65-b37d-836eb47b14b2?utm_source=github>) | USA - New York, NY | $210,000 to $240,000 | 2026-12-16 |
 | Doctronic | [Senior AI Engineer, Applied Research](<https://jobs.ashbyhq.com/doctronic/4b3330d0-27dc-44de-bc63-28a3dec7a3e6?utm_source=github>) | New York City / San Francisco | $200,000 to $350,000 | 2026-12-16 |
-| Nexxen | [Senior Software Engineer, ML &amp; Real-Time Systems](<https://jobs.ashbyhq.com/nexxen/c07b0697-35c0-4b60-80f9-5c584c4fb6e4?utm_source=github>) | Bellevue, WA | $175,000 to $200,000 | 2026-12-16 |
+| Voltai | [Machine Learning Engineer, Physics Simulation](<https://jobs.ashbyhq.com/voltai.careers/9ee75ca9-3175-4e46-82e7-5d7f1678b55c?utm_source=github>) | Palo Alto Office |  | 2026-12-16 |
 | Clera | [AI Engineer, Core Product](<https://jobs.ashbyhq.com/Clera/155eb329-9ebb-4044-a2cd-41af762eb954?utm_source=github>) | San Francisco |  | 2026-12-16 |
 | Trust Wallet | [Senior AI Engineer](<https://jobs.ashbyhq.com/trust-wallet/87c32867-4e32-473c-b818-8eae0306f46a?utm_source=github>) | Remote - Global |  | 2026-12-16 |
 | Trust Wallet | [Senior Data Engineer](<https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851?utm_source=github>) | Remote - Global |  | 2026-12-16 |
@@ -68,6 +102,7 @@
 | Clera | [Lead AI Engineer](<https://jobs.ashbyhq.com/Clera/e8ae3b23-8836-4613-8570-5b9186d25d1c?utm_source=github>) | remote |  | 2026-12-15 |
 | Gen Digital | [Staff Data Engineer](<https://jobs.ashbyhq.com/gen-digital/67797b7c-5369-4666-b3bc-e20c9b1155db?utm_source=github>) | USA - New York, NY | $190,000 to $230,000 | 2026-12-15 |
 | Gen Digital | [Senior Principal Data Engineer](<https://jobs.ashbyhq.com/gen-digital/6eceab6a-65fc-4e6c-97e6-f4bcd4e16812?utm_source=github>) | USA - New York, NY | $170,000 to $205,000 | 2026-12-15 |
+| Agile Defense | [Mission Data Engineer (Palantir/Maven Smart System) (Various Locations)](<https://jobs.lever.co/agile-defense/b016a942-24d2-4dab-b3b6-d71faa368150?utm_source=github>) | Offut AFB, NE | $135,000 to $165,000 | 2026-12-15 |
 | Minitab | [AI Security and Assurance Engineer](<https://job-boards.greenhouse.io/minitab/jobs/8235745003?utm_source=github>) | State College, Pennsylvania, United States |  | 2026-12-15 |
 | Axle | [Senior Healthcare Data Engineer](<https://job-boards.greenhouse.io/axle/jobs/5326314007?utm_source=github>) | Rockville, MD | $145,000 to $165,000 | 2026-12-15 |
 | Clera | [Member of Technical Staff, Computer Vision](<https://jobs.ashbyhq.com/Clera/8aa2fe47-86a5-4c58-bfa0-23740583bf86?utm_source=github>) | San Francisco | $130,000 to $250,000 | 2026-12-15 |
@@ -83,7 +118,7 @@
 | Radical Numerics | [AI Systems Engineer, Agents](<https://jobs.ashbyhq.com/radical-numerics/bd571212-07dd-41f6-a8a8-ae29cd08e83a?utm_source=github>) | San Francisco |  | 2026-12-14 |
 | Wheel | [Staff Software Engineer, AI-Native Systems](<https://jobs.ashbyhq.com/wheel/e0995e7f-077b-43e2-b8c6-a45e98ccb77d?utm_source=github>) | Remote, USA | $185,725 to $264,500 | 2026-12-14 |
 | Peregrine Technologies | [Staff Applied AI Engineer, AI Infrastructure](<https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4764286005?utm_source=github>) | Washington, D.C. / New York, NY / San Francisco, CA |  | 2026-12-14 |
-| Geotab | [Senior Data Platform Developer](<https://job-boards.greenhouse.io/geotab/jobs/5485516008?utm_source=github>) | Detroit, Michigan - USA / Atlanta, Georgia - USA |  | 2026-12-14 |
+| Geotab | [Senior AI Platform Developer](<https://job-boards.greenhouse.io/geotab/jobs/5485516008?utm_source=github>) | Detroit, Michigan - USA / Atlanta, Georgia - USA |  | 2026-12-14 |
 | Kong | [Senior Software Engineer, Inference Project](<https://jobs.ashbyhq.com/kong/1fe4ace8-a6b7-41ae-bd48-0222727ad57b?utm_source=github>) | San Francisco, California, United States | $180,000 to $215,000 | 2026-12-14 |
 | Temporal | [Senior Software Engineer, AI Foundations - Agent Optimization](<https://jobs.ashbyhq.com/temporal/351a4688-4edf-4156-ac3f-53eb61cb1148?utm_source=github>) | San Francisco, California / New York, New York | $140,800 to $231,000 | 2026-12-14 |
 | Gong.io | [Lead Data Engineer](<https://job-boards.greenhouse.io/gongio/jobs/4734736006?utm_source=github>) | Austin / Chicago / New York City and 2 more | $185,000 to $265,000 | 2026-12-14 |
@@ -100,7 +135,7 @@
 | Atoms | [Member of Technical Staff - AI Research](<https://job-boards.greenhouse.io/atoms/jobs/8982078002?utm_source=github>) | San Francisco, CA | $273,000 to $321,000 | 2026-12-14 |
 | Atoms | [Member of Technical Staff - Applied AI](<https://job-boards.greenhouse.io/atoms/jobs/8982076002?utm_source=github>) | San Francisco, CA | $273,000 to $321,000 | 2026-12-14 |
 | Gridware | [Software Engineer, Data Platform](<https://jobs.lever.co/gridware/60d4ea34-08c4-43ef-8101-40137f2dc6e2?utm_source=github>) | San Francisco, CA | $165,000 to $185,000 | 2026-12-14 |
-| May Mobility | [Senior Machine Learning Engineer](<https://job-boards.greenhouse.io/maymobility/jobs/8187463002?utm_source=github>) | Ann Arbor, MI - Remote | $180,000 to $230,000 | 2026-12-14 |
+| May Mobility | [Senior Machine Learning Engineer— Autonomous Driving](<https://job-boards.greenhouse.io/maymobility/jobs/8187463002?utm_source=github>) | Ann Arbor, MI - Remote | $180,000 to $230,000 | 2026-12-14 |
 | Harvey | [Staff Software Engineer, Applied AI](<https://jobs.ashbyhq.com/harvey/00e4fffc-b066-4f5b-a829-2aa0b1061614?utm_source=github>) | New York | $231,000 to $340,000 | 2026-12-14 |
 | Handshake | [Senior Staff Software Engineer, AI Developer Platform](<https://jobs.ashbyhq.com/handshake/0c8bf209-317f-4c01-ae18-c9a97ab70de9?utm_source=github>) | San Francisco, CA | $305,000 to $370,000 | 2026-12-14 |
 | Clera | [AI Researcher / Engineer](<https://jobs.ashbyhq.com/Clera/ed478508-c732-4324-913a-647135cdad35?utm_source=github>) | United States | $1,000,000 | 2026-12-14 |
@@ -151,11 +186,9 @@
 | MrBeast | [Sr. Software Engineer, Data](<https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6289421004?utm_source=github>) | San Mateo, CA | $178,000 to $223,000 | 2026-12-11 |
 | Baseten | [Analytics Engineer - GTM](<https://jobs.ashbyhq.com/baseten/ee81ef97-b9b6-480c-ab01-4952150b264e?utm_source=github>) | San Francisco / New York | $180,000 to $260,000 | 2026-12-11 |
 | Reddit | [Staff Machine Learning Engineer, Ads Measurement](<https://job-boards.greenhouse.io/reddit/jobs/8476557?utm_source=github>) | Remote - United States | $230,000 to $322,000 | 2026-12-11 |
-| Voleon | [Staff Software Engineer, Data Infrastructure](<https://jobs.ashbyhq.com/voleon/7d01eb5a-ca88-4c16-b2a2-4ec0a64b3a98?utm_source=github>) | Remote, United States / New York / Berkeley, CA | $295,000 to $400,000 | 2026-12-11 |
 | Voleon | [Senior/Staff Software Engineer, Data Engineering](<https://jobs.ashbyhq.com/voleon/36c3634b-ffc5-44b7-970b-9c17943d6628?utm_source=github>) | Remote, United States / New York City, NY / Berkeley, CA | $225,000 to $310,000 | 2026-12-11 |
 | Voleon | [Senior Software Engineer, Data Infrastructure](<https://jobs.ashbyhq.com/voleon/06b71069-99ef-44d4-a890-b47584f35c0d?utm_source=github>) | Remote, United States / New York City, NY / Berkeley, CA | $225,000 to $310,000 | 2026-12-11 |
 | Bandwidth | [Sr. Data Platform Engineer](<https://job-boards.greenhouse.io/bandwidth/jobs/8448132?utm_source=github>) | Raleigh, NC |  | 2026-12-11 |
-| Blank Metal | [AI Training Engineer](<https://jobs.ashbyhq.com/blank-metal/261e505f-392f-4b30-ab10-9ff3217413ca?utm_source=github>) | Minneapolis, MN |  | 2026-12-11 |
 | Aircall.io, Inc. | [Staff Software Engineer, AI Voice Agent](<https://job-boards.greenhouse.io/aircallioinc/jobs/4533232009?utm_source=github>) | San Francisco Office | $215,000 to $257,000 | 2026-12-11 |
 | Beaconai | [Staff Applied AI Engineer, Agentic Systems](<https://jobs.ashbyhq.com/beaconai/a83b609e-5efa-4ea1-b011-ff45c901b593?utm_source=github>) | San Carlos - Hybrid | $215,000 to $235,000 | 2026-12-11 |
 | Overjet | [Staff Software Engineer, Agentic Platform](<https://jobs.ashbyhq.com/Overjet/fdd0379c-fd5a-4222-99ca-3fe827285c15?utm_source=github>) | San Mateo, CA |  | 2026-12-10 |
@@ -187,28 +220,23 @@
 | Aquia | [Senior Data Engineer](<https://job-boards.greenhouse.io/aquia/jobs/5507637008?utm_source=github>) | U.S. - Remote | $125,000 to $160,000 | 2026-12-10 |
 | Second Front Systems | [AI Software Engineer](<https://jobs.ashbyhq.com/Second-Front-Systems/e75017ca-8bfb-4c2f-bdce-b0f0cc8bf4ef?utm_source=github>) | Remote | $150,000 to $160,000 | 2026-12-10 |
 | Solace Health | [Analytics Engineer](<https://jobs.ashbyhq.com/Solace/6bd06ad9-8cce-499f-b0f5-316540919132?utm_source=github>) | United States | $145,000 to $195,000 | 2026-12-10 |
-| Blink Health | [Lead SRE, Partner AI Tooling](<https://job-boards.greenhouse.io/blinkhealth/jobs/8980946002?utm_source=github>) | Seattle, WA |  | 2026-12-10 |
+| Blink Health | [Senior Software Engineer II, AI Automation](<https://job-boards.greenhouse.io/blinkhealth/jobs/8980946002?utm_source=github>) | Seattle, WA |  | 2026-12-10 |
 | Mozilla | [Senior Machine Learning Engineer](<https://job-boards.greenhouse.io/mozilla/jobs/8462997?utm_source=github>) | Remote US | $170,000 to $220,000 | 2026-12-10 |
 | Zscaler | [Sr. Staff Machine Learning Engineer](<https://job-boards.greenhouse.io/zscaler/jobs/5292841007?utm_source=github>) | Santa Clara, California, USA | $180,000 to $225,000 | 2026-12-10 |
 | SirenOpt | [Senior Machine Learning Engineer](<https://job-boards.greenhouse.io/sirenopt/jobs/4545886009?utm_source=github>) | San Leandro, California, United States | $135,000 to $175,000 | 2026-12-10 |
 | Atomic Machines | [AI Applications Engineer, Finance &amp; Business Intelligence](<https://job-boards.greenhouse.io/atomicmachines/jobs/4545855009?utm_source=github>) | Emeryville, California | $160,000 to $220,000 | 2026-12-10 |
-| Clera | [Clinical Data Engineer](<https://jobs.ashbyhq.com/Clera/040aa508-cf64-4de2-b609-abb114a62e5a?utm_source=github>) | San Francisco |  | 2026-12-10 |
-| Athletics - Baseball Operations | [Senior Data Engineer](<https://job-boards.greenhouse.io/athleticsbaseballops/jobs/8971144002?utm_source=github>) | Las Vegas, Nevada, United States |  | 2026-12-09 |
 | Anduril | [Senior Machine Learning Tracking Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5322234007?gh_jid=5322234007&amp;utm_source=github>) | Broomfield, Colorado, United States / Waltham, Massachusetts, United States | $190,000 to $252,000 | 2026-12-09 |
 | Lila Sciences | [Senior Research Data Engineer, Life Science](<https://job-boards.greenhouse.io/lilasciences/jobs/4477310009?utm_source=github>) | San Francisco, CA USA | $176,000 to $304,000 | 2026-12-09 |
 | Anduril | [Machine Learning Tracking Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5322215007?gh_jid=5322215007&amp;utm_source=github>) | Broomfield, Colorado, United States / Waltham, Massachusetts, United States | $165,000 to $219,000 | 2026-12-09 |
-| SpaceX | [AI Software Engineer (Starship Launch Engineering)](<https://boards.greenhouse.io/spacex/jobs/8979474002?gh_jid=8979474002&amp;utm_source=github>) | Starbase, TX |  | 2026-12-09 |
 | ITERRA | [Cloud &amp; Machine Learning, Engineer](<https://job-boards.greenhouse.io/iterrasolutions/jobs/4535736009?utm_source=github>) | Hatillo, Puerto Rico | $50,000 to $65,000 | 2026-12-09 |
-| Creditgenie | [Senior Data Platform Engineer](<https://jobs.ashbyhq.com/monyocorp/0336e012-d51b-49a8-a1ee-d124fa4e3fdd?utm_source=github>) | Plymouth Meeting, PA / Philadelphia, PA / New York, NY and 1 more | $160,000 to $225,000 | 2026-12-09 |
-| Sonarsource | [Staff Software Engineer - Agentic Code Review (Gitar)](<https://jobs.lever.co/sonarsource/aa7676e2-06ed-4708-9af7-d1aa5e65bc5f?utm_source=github>) | Silicon Valley | $145,000 to $190,000 | 2026-12-09 |
+| Creditgenie | [Senior Data Platform Engineer](<https://jobs.ashbyhq.com/monyocorp/0336e012-d51b-49a8-a1ee-d124fa4e3fdd?utm_source=github>) | New York, NY / Philadelphia, PA / Plymouth Meeting, PA and 1 more | $150,000 to $250,000 | 2026-12-09 |
+| Sonarsource | [Staff Software Engineer - Agentic Code Review (Gitar)](<https://jobs.lever.co/sonarsource/aa7676e2-06ed-4708-9af7-d1aa5e65bc5f?utm_source=github>) | Silicon Valley | $185,000 to $240,000 | 2026-12-09 |
 | Maintainx | [Principal Applied AI Engineer](<https://jobs.ashbyhq.com/maintainx/350058bd-7a0e-4bfb-8090-8d7f292308d0?utm_source=github>) | San Francisco / Austin / New York and 1 more | $152,000 to $271,000 | 2026-12-09 |
 | Robinhood | [Senior Machine Learning Engineer](<https://boards.greenhouse.io/robinhood/jobs/8469457?t=gh_src=&amp;gh_jid=8469457&amp;utm_source=github>) | Menlo Park, CA | $137,093 to $157,656 | 2026-12-09 |
 | Attain | [Senior Data Engineer, Consumer](<https://job-boards.greenhouse.io/attain/jobs/6285285004?utm_source=github>) | Chicago, IL |  | 2026-12-09 |
 | Stuut AI | [Member of Technical Staff — Audio and Voice AI](<https://jobs.ashbyhq.com/stuut-ai/cd84db2e-d3b2-4e24-8e27-764b9a87db44?utm_source=github>) | San Francisco / New York City | $220,000 to $320,000 | 2026-12-09 |
 | Cohere Health | [AI Engineer II](<https://job-boards.greenhouse.io/coherehealth/jobs/8225778003?utm_source=github>) | United States | $125,000 to $145,000 | 2026-12-09 |
-| Blank Metal | [AI Workflow Engineer](<https://jobs.ashbyhq.com/blank-metal/88557cf4-6955-4156-8639-175367152ecf?utm_source=github>) | Minneapolis, MN |  | 2026-12-09 |
 | Everpure | [Senior Applied AI Engineer](<https://job-boards.greenhouse.io/purestorage/jobs/8440782?utm_source=github>) | Santa Clara, California | $246,600 to $301,400 | 2026-12-09 |
-| Red Cell Partners | [Senior Data Platform Engineer](<https://job-boards.greenhouse.io/redcellpartners/jobs/5253337007?utm_source=github>) | Remote, USA | $135,000 to $170,000 | 2026-12-09 |
 | JazzX AI | [Staff AI/ML Engineer](<https://job-boards.greenhouse.io/jazzx-ai/jobs/5506370008?utm_source=github>) | Las Altos |  | 2026-12-09 |
 | Mistral AI | [AI Scientist, Safety](<https://jobs.ashbyhq.com/mistral.ai/f20d30c4-28bd-445c-bd43-b9ddb65cbb24?utm_source=github>) | Paris / Palo Alto / New York and 5 more |  | 2026-12-09 |
 | Fictiv | [AI Ops Engineer](<https://job-boards.greenhouse.io/fictiv/jobs/8971458002?utm_source=github>) | Schaumburg, IL / Oakland, CA Office |  | 2026-12-09 |
@@ -224,7 +252,7 @@
 | Sayari | [Principal Applied Scientist, Grounded Model Training (Remote, US)](<https://job-boards.greenhouse.io/sayari/jobs/4484337009?utm_source=github>) | Remote - US | $230,000 to $280,000 | 2026-12-08 |
 | Reddit | [Staff People Analytics Engineer](<https://job-boards.greenhouse.io/reddit/jobs/8444915?utm_source=github>) | Remote - United States | $194,600 to $272,400 | 2026-12-08 |
 | Serval | [Data Engineer](<https://jobs.ashbyhq.com/Serval/60e9f06a-e473-438d-b8e4-916f5dadc2f5?utm_source=github>) | San Francisco | $150,000 to $250,000 | 2026-12-08 |
-| Terac | [US Software Engineers: Interview on AI Coding Tools](<https://jobs.ashbyhq.com/terac/1120d32b-a9f8-402a-b214-d1bcd968a15b?utm_source=github>) | United States |  | 2026-12-08 |
+| Blink Health | [Senior Software Engineer, IT (AI Automation)](<https://job-boards.greenhouse.io/blinkhealth/jobs/8976743002?utm_source=github>) | New York, NY / Pittsburgh, PA / San Francisco, CA and 1 more |  | 2026-12-08 |
 | Rowan | [Data Engineer, Operations Analytics](<https://jobs.ashbyhq.com/rowan/0b7b508c-2cd3-485d-b002-66a83d6d17f3?utm_source=github>) | Denver, CO Office / Seattle, WA Office | $109,000 to $125,000 | 2026-12-08 |
 | Peregrine Technologies | [Staff Applied AI Engineer, Toolkit](<https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4761808005?utm_source=github>) | Washington, D.C. / New York, NY / San Francisco, CA |  | 2026-12-08 |
 | Mecka AI | [Member of Technical Staff, RL Env](<https://jobs.ashbyhq.com/mecka.ai/0d4bd078-b235-4b7d-aa33-0f8c52062645?utm_source=github>) | New York / San Francisco |  | 2026-12-08 |
@@ -235,7 +263,6 @@
 | Rivian and Volkswagen Group Technologies | [Staff Data Platform Engineer](<https://jobs.ashbyhq.com/rivianvw.tech/f49a1fde-a2e0-43fb-b050-00e28ee001df?utm_source=github>) | Irvine, California | $154,000 to $211,750 | 2026-12-08 |
 | Quora | [Senior Machine Learning Engineer, Ads - Quora (Remote)](<https://jobs.ashbyhq.com/quora/0cf73c29-e74b-4eaf-8dd4-e864d88bcc35?utm_source=github>) | Remote - Multiple Locations / United States / Ireland and 2 more | $189,507 to $274,604 | 2026-12-08 |
 | Clarity Innovations | [Senior Data Engineer](<https://job-boards.greenhouse.io/clarityinnovates/jobs/5312947007?utm_source=github>) | MacDill AFB, Florida | $93,600 to $159,100 | 2026-12-08 |
-| Pathward, N.A. | [Data Platform Engineer Principal (Req 1334)](<https://job-boards.greenhouse.io/pathward/jobs/6276053004?utm_source=github>) | Remote | $104,000 to $174,000 | 2026-12-08 |
 | The Trade Desk | [Applied Scientist II, Deep Learning Forecasting](<https://job-boards.greenhouse.io/thetradedesk/jobs/5320148007?utm_source=github>) | New York / San Jose | $103,200 to $189,200 | 2026-12-08 |
 | The Trade Desk | [Copy of Applied Scientist II, Deep Learning Forecasting](<https://job-boards.greenhouse.io/thetradedesk/jobs/5320144007?utm_source=github>) | Bellevue | $103,200 to $189,200 | 2026-12-08 |
 | Blank Metal | [Senior AI Engineer](<https://jobs.ashbyhq.com/blank-metal/a5c272a5-3861-4022-a07b-02b2ad5869c9?utm_source=github>) | Minneapolis, MN |  | 2026-12-08 |
@@ -314,7 +341,7 @@
 | Gen Digital | [Senior Principal Machine Learning Engineer, Click Yield Optimization](<https://jobs.ashbyhq.com/gen-digital/fa2a945a-081c-4b03-898e-414294496146?utm_source=github>) | USA - Remote | $190,000 to $270,000 | 2026-12-03 |
 | Accenture Federal Services | [AI Developer](<https://boards.greenhouse.io/accenturefederalservices/jobs/4733724006?gh_jid=4733724006&amp;utm_source=github>) | Washington, DC | $81,000 to $162,400 | 2026-12-03 |
 | AFC Companies | [Lead Software Engineer, Applied AI](<https://job-boards.greenhouse.io/afclogistics/jobs/4532226009?utm_source=github>) | Tampa, FL | $125,000 to $165,000 | 2026-12-03 |
-| Niantic Spatial | [Staff/Senior Staff Computer Vision Engineer - Map team](<https://jobs.ashbyhq.com/niantic-spatial/7d21bc69-aeb7-4c9d-84bd-98b9680313e3?utm_source=github>) | San Francisco, CA | $256,500 to $315,000 | 2026-12-03 |
+| Niantic Spatial | [Staff Computer Vision Engineer - Map team](<https://jobs.ashbyhq.com/niantic-spatial/7d21bc69-aeb7-4c9d-84bd-98b9680313e3?utm_source=github>) | San Francisco, CA | $256,500 to $315,000 | 2026-12-03 |
 | Gen Digital | [Lead Machine Learning Engineer, Real-Time Bidding](<https://jobs.ashbyhq.com/gen-digital/a5602d38-4238-41a5-aed2-e7a92389b329?utm_source=github>) | USA - Remote | $210,000 to $280,000 | 2026-12-03 |
 | Komodo Health | [Senior Data Platform Engineer](<https://job-boards.greenhouse.io/komodohealth/jobs/8970672002?utm_source=github>) | San Francisco, CA | $196,000 to $230,000 | 2026-12-03 |
 | May Mobility | [Lead ML Engineer - Mapping](<https://job-boards.greenhouse.io/maymobility/jobs/8970665002?utm_source=github>) | USA - Remote | $225,000 to $285,000 | 2026-12-03 |
@@ -333,7 +360,6 @@
 | Latitude AI | [Senior Software Engineer - Machine Learning - Learned Autonomy Behavior](<https://job-boards.greenhouse.io/latitude/jobs/8439533?utm_source=github>) | Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote | $184,160 to $276,240 | 2026-12-02 |
 | Cerebras | [Applied AI/ML Scientist](<https://jobs.ashbyhq.com/cerebras/aa63c764-2bca-479f-92eb-e2e2c942e383?utm_source=github>) | Sunnyvale, CA | $153,000 to $193,500 | 2026-12-02 |
 | Akasa | [Sr. Machine Learning Systems Engineer](<https://jobs.ashbyhq.com/akasa/125dd2de-dd31-4363-a0e3-770da2314fb6?utm_source=github>) | Remote - United States | $175,000 to $230,000 | 2026-12-02 |
-| Life360 | [Senior Software Engineer II, Verticals (AI Native)](<https://job-boards.greenhouse.io/life360/jobs/8969802002?utm_source=github>) | Remote, USA / Remote, Canada | $184,000 to $218,500 | 2026-12-02 |
 | Air | [Senior Data Platform Engineer](<https://job-boards.greenhouse.io/air/jobs/4531372009?utm_source=github>) | Pittsburgh, Pennsylvania, United States / Remote |  | 2026-12-02 |
 | Boostly | [Principal Engineer, Platform and AI](<https://jobs.ashbyhq.com/boostly/08ed6e77-0e0d-460b-bf8d-d2f71e4bd524?utm_source=github>) | Main Office |  | 2026-12-02 |
 | Air | [Data Engineer](<https://job-boards.greenhouse.io/air/jobs/4531343009?utm_source=github>) | Pittsburgh, Pennsylvania, United States |  | 2026-12-02 |
@@ -342,7 +368,6 @@
 | Figure Lending | [Staff Applied Scientist, Property Analytics](<https://job-boards.greenhouse.io/figure/jobs/8961599002?utm_source=github>) | Remote | $154,000 to $231,000 | 2026-12-02 |
 | Oneapp | [Applied Scientist](<https://jobs.ashbyhq.com/oneapp/0ceb0ec0-d488-4bb4-82d7-4f79736380ee?utm_source=github>) | United States (Remote) | $210,000 to $260,000 | 2026-12-02 |
 | Coupang Internal | [Staff Machine Learning Engineer \[L6-1\]](<https://boards.greenhouse.io/coupanginternal/jobs/8356963?gh_jid=8356963&amp;utm_source=github>) | Mountain View, USA | $164,000 to $282,000 | 2026-12-02 |
-| The Predictive Index | [AI Operations Engineer (Agentic Workflows)](<https://job-boards.greenhouse.io/predictiveindex/jobs/8962511002?utm_source=github>) | Westwood, Massachusetts | $110,000 to $140,000 | 2026-12-02 |
 | Pipe Technologies | [Data Engineer](<https://job-boards.greenhouse.io/pipetechnologies/jobs/4531128009?utm_source=github>) | Remote, North America | $150,000 to $180,000 | 2026-12-02 |
 | Provectus | [AI Engineer](<https://jobs.lever.co/provectus/02c52b79-5407-49d7-9b48-04971ba647fb?utm_source=github>) | New York | $150,000 to $200,000 | 2026-12-02 |
 | Herald | [AI Engineer](<https://job-boards.greenhouse.io/heraldapi/jobs/5497505008?utm_source=github>) | New York, NY / Brussels, Belgium | $160,000 to $220,000 | 2026-12-02 |
@@ -429,7 +454,6 @@
 | Interface AI | [Applied AI Engineer, Business Automation](<https://jobs.ashbyhq.com/interface-ai/c4d8b111-8084-4e02-86d5-c28591439612?utm_source=github>) | San Francisco |  | 2026-11-28 |
 | Kpler | [Data Engineer (Natural Gas)](<https://jobs.lever.co/kpler/e61ceaf6-c5b2-4eff-a38e-93922cc5d373?utm_source=github>) | United States |  | 2026-11-27 |
 | Lavendo | [Staff Software Engineer, Office Add-ins, Legal AI (SF/NYC/Chicago/Toronto, Hybrid)](<https://jobs.ashbyhq.com/lavendo/ebd57049-1ef2-4be3-9c03-24d1fe32d5b0?utm_source=github>) | San Francisco / New York / Chicago and 1 more | $231,000 to $340,000 | 2026-11-26 |
-| DEPT® | [AI Engineer Traineeship](<https://job-boards.greenhouse.io/dept/jobs/8414501?utm_source=github>) | DTNL, DTUK |  | 2026-11-26 |
 | Patrianna | [Data Engineer](<https://jobs.ashbyhq.com/patrianna/ffeaaefc-63be-4cd3-b2fd-da13cec7ac9d?utm_source=github>) | Georgia / Bulgaria / Poland and 1 more |  | 2026-11-26 |
 | DeepIntent | [Applied AI Engineer](<https://job-boards.greenhouse.io/deepintent/jobs/6268434004?utm_source=github>) | New York, New York | $112,000 to $140,000 | 2026-11-26 |
 | Discord | [Data Engineer](<https://job-boards.greenhouse.io/discord/jobs/8942144002?utm_source=github>) | San Francisco Bay Area | $160,000 to $200,000 | 2026-11-26 |
@@ -508,13 +532,11 @@
 | Armada | [Senior AI Forward Deployment Engineer](<https://job-boards.greenhouse.io/armada/jobs/5477587008?utm_source=github>) | Bellevue Office, Sunset Corporate Campus | $183,632 to $229,540 | 2026-11-23 |
 | Horizon3ai | [Senior AI Engineer, External Attack](<https://jobs.ashbyhq.com/horizon3ai/37c36a27-6297-4507-8480-29da839deffc?utm_source=github>) | US, Remote | $211,846 to $249,230 | 2026-11-23 |
 | Qualified Digital | [Principal Applied AI Engineer / Forward-Deployed Engineer](<https://job-boards.greenhouse.io/qualifieddigital/jobs/5490954008?utm_source=github>) | Chicago, Illinois, United States | $175,000 to $210,000 | 2026-11-23 |
-| Reddit | [Senior Software Engineer, AI &amp; Science Platform](<https://job-boards.greenhouse.io/reddit/jobs/8411613?utm_source=github>) | Remote - United States | $190,800 to $267,100 | 2026-11-23 |
 | Air Space Intelligence | [Machine Learning Engineer](<https://jobs.ashbyhq.com/airspace-intelligence.com/e73bc055-8563-4199-b895-678ccf6b0372?utm_source=github>) | Boston, US |  | 2026-11-23 |
 | Cell Signaling Technology | [AI Engineer](<https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4729448006?utm_source=github>) | DANVERS, MA | $140,000 to $202,000 | 2026-11-23 |
 | Cell Signaling Technology | [Data Engineer III](<https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4729428006?utm_source=github>) | DANVERS, MA | $123,000 to $156,000 | 2026-11-23 |
 | Hyperbolic | [Member of Technical Staff - Inference Infrastructure](<https://jobs.ashbyhq.com/hyperbolic/a7d51b64-c8ef-4386-8b3e-c7b391cfa582?utm_source=github>) | San Francisco, CA | $230,000 to $350,000 | 2026-11-23 |
 | Hyperbolic | [Member of Technical Staff - Inference Optimization](<https://jobs.ashbyhq.com/hyperbolic/9fcd584f-ded7-4abf-ae3a-a740f0b9c782?utm_source=github>) | San Francisco, CA | $230,000 to $350,000 | 2026-11-23 |
-| Airwallex | [Software Engineer, AI Tooling](<https://jobs.ashbyhq.com/airwallex/bd91b283-8de0-41bd-aba4-8cae281808a7?utm_source=github>) | US - San Francisco | $200,000 to $250,000 | 2026-11-23 |
 | Civilgrid | [Senior/Staff Machine Learning Engineer](<https://jobs.ashbyhq.com/civilgrid/826f6522-fc4c-4b2c-aac5-45056c9cb88b?utm_source=github>) | Boston | $149,405 to $246,123 | 2026-11-23 |
 | OpenAI | [Research Engineer / Research Scientist, Post-Training — Collective Alignment (User Signals)](<https://jobs.ashbyhq.com/openai/ce15d226-65db-43f1-98ec-078e96a3a281?utm_source=github>) | San Francisco | $380,000 to $500,000 | 2026-11-22 |
 | Ntt Data Aivista | [Member of Technical Staff - Applied Scientist I \[Reinforcement Learning and Simulation Environments\]](<https://jobs.ashbyhq.com/ntt-data-aivista/6d41b44e-994d-4a71-b018-7a7b7bdedc06?utm_source=github>) | San Francisco Bay Area / Bellevue, WA | $300,000 to $400,000 | 2026-11-22 |
@@ -525,12 +547,10 @@
 | Heartflow | [Senior Research Scientist, Multimodal Deep Learning and Risk Prediction](<https://job-boards.greenhouse.io/heartflowinc/jobs/6263386004?utm_source=github>) | San Francisco, California | $180,000 to $240,000 | 2026-11-21 |
 | Bot Auto | [Software Engineer, Data Infrastructure (C++)](<https://job-boards.greenhouse.io/botauto/jobs/5491569008?utm_source=github>) | Houston, TX |  | 2026-11-21 |
 | Baseten | [Base Labs Research Scientist - RL Environments](<https://jobs.ashbyhq.com/baseten/7dd86198-2132-4620-8c8d-af3dbcdb86e3?utm_source=github>) | San Francisco | $210,000 to $285,000 | 2026-11-20 |
-| Creatoriq | [MLOps / DevOps Engineer – AI Infrastructure](<https://jobs.ashbyhq.com/creatoriq/5ab10a53-1772-470b-aef6-41bf16574412?utm_source=github>) | New York / New Jersey / Los Angeles and 1 more | $121,000 to $155,000 | 2026-11-20 |
 | Temporal | [Staff Software Engineer, AI Foundations (Agent Optimization)](<https://jobs.ashbyhq.com/temporal/4ee99986-77ad-4113-8058-891d5cc7284a?utm_source=github>) | United States (Remote) / New York, New York / San Francisco, California | $169,600 to $278,250 | 2026-11-20 |
 | Faire | [Senior Applied AI/ML Scientist - Retailer Growth](<https://boards.greenhouse.io/faire/jobs/8957560002?gh_jid=8957560002&amp;utm_source=github>) | San Francisco, CA | $211,000 to $290,500 | 2026-11-20 |
 | Strider Technologies | [Principal Data Engineer](<https://jobs.ashbyhq.com/strider-technologies/9990f77f-53d7-46af-a825-0cd093323d76?utm_source=github>) | Tysons Corner, VA |  | 2026-11-20 |
 | Doximity | [Senior Software Engineer, Data Platform](<https://job-boards.greenhouse.io/doximity/jobs/8395571?utm_source=github>) | San Francisco, CA / Remote (U.S.) | $165,000 to $227,000 | 2026-11-20 |
-| G2 | [Principal Applied Scientist](<https://jobs.ashbyhq.com/G2/7ed340bb-ad26-4032-ab2d-34903a7be70c?utm_source=github>) | Remote (US) | $250,000 to $300,000 | 2026-11-20 |
 | Accenture Federal Services | [Data Analytics Data Engineer](<https://boards.greenhouse.io/accenturefederalservices/jobs/4707003006?gh_jid=4707003006&amp;utm_source=github>) | Herndon, VA | $100,200 to $203,400 | 2026-11-20 |
 | Gallatin | [Principal AI Engineer](<https://jobs.ashbyhq.com/gallatin/be929528-505b-4ce7-89bf-e0a7b196bd9a?utm_source=github>) | El Segundo, CA / Washington, D.C. / Austin, TX and 1 more | $240,000 to $310,000 | 2026-11-20 |
 | Blue Sky Innovators | [SI Data Engineering SME](<https://job-boards.greenhouse.io/blueskyinnovators/jobs/5491269008?utm_source=github>) | Chantilly, VA | $85,000 to $185,000 | 2026-11-20 |
@@ -578,10 +598,8 @@
 | Garner Health | [Staff Data Engineer](<https://job-boards.greenhouse.io/garnerhealth/jobs/6265527004?utm_source=github>) | New York City, New York | $256,000 to $287,000 | 2026-11-18 |
 | 2K | [Senior AI Tools Engineer](<https://job-boards.greenhouse.io/2k/jobs/8208872003?utm_source=github>) | San Mateo, California, United States |  | 2026-11-18 |
 | 31st Union | [Senior AI Tools Engineer](<https://job-boards.greenhouse.io/31stunion/jobs/8201831003?utm_source=github>) | San Mateo, California, United States |  | 2026-11-18 |
-| Brightwheel | [Principal AI Software Engineer, Platform](<https://jobs.ashbyhq.com/brightwheel/7ef0532b-77fd-4f79-a6d5-360cc4273f41?utm_source=github>) | United States | $194,000 to $263,000 | 2026-11-18 |
 | Prolific Machines | [Senior Software Engineer, Data Infrastructure](<https://jobs.lever.co/prolific-machines/10441e3a-f731-4230-b8d7-f792daf8cd87?utm_source=github>) | Emeryville, California | $160,000 to $210,000 | 2026-11-18 |
 | RVO Health | [Staff AI Engineer, Internal Tools](<https://job-boards.greenhouse.io/rvohealth/jobs/4755891005?utm_source=github>) | Remote- US / Minneapolis, MN / Charlotte, North Carolina, United States | $170,000 to $200,000 | 2026-11-18 |
-| Abridge | [Member of Technical Staff, Machine Learning](<https://jobs.ashbyhq.com/Abridge/097490e8-48c6-46e3-a0ce-882151fb4fa2?utm_source=github>) | SF Office / NYC Office | $205,000 to $300,000 | 2026-11-18 |
 | Peregrine Technologies | [Applied AI Engineering Lead](<https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4755107005?utm_source=github>) | San Francisco, CA |  | 2026-11-18 |
 | Floqast | [Senior Data Engineer](<https://jobs.lever.co/floqast/d9abbae1-022d-4b08-aa83-b13f54b1e143?utm_source=github>) | San Jose, California | $196,000 to $235,000 | 2026-11-18 |
 | Floqast | [Software Engineer, Data](<https://jobs.lever.co/floqast/da7d871f-57c8-43e0-a974-030a9fc4cf8e?utm_source=github>) | San Jose, California | $123,000 to $200,000 | 2026-11-18 |
@@ -589,7 +607,6 @@
 | Ntt Data Aivista | [Member of Technical Staff I – AI Engineer](<https://jobs.ashbyhq.com/ntt-data-aivista/5cacf98d-6fb3-4dfc-b8c1-9dd615605550?utm_source=github>) | San Francisco Bay Area | $180,000 to $240,000 | 2026-11-18 |
 | Floqast | [Senior Machine Learning Engineer](<https://jobs.lever.co/floqast/4d67a4dd-c2f3-4542-a95a-cd40647d4b07?utm_source=github>) | San Jose, California | $196,000 to $235,000 | 2026-11-18 |
 | Sequen AI | [Staff+ Applied Scientist – Ads Bidding &amp; Optimization](<https://jobs.ashbyhq.com/sequen-ai/7573094c-1134-4230-9fee-086e62b29143?utm_source=github>) | United States | $300,000 to $350,000 | 2026-11-18 |
-| Aura | [Senior Software Engineer, Applied AI](<https://job-boards.greenhouse.io/aura798/jobs/6263723004?utm_source=github>) | Remote USA | $140,000 to $200,000 | 2026-11-18 |
 | 84.51° | [Senior Software Engineer, AI Agents (P345)](<https://job-boards.greenhouse.io/8451/jobs/8948833002?utm_source=github>) | Cincinnati, OH / Chicago, IL | $98,000 to $169,050 | 2026-11-18 |
 | Poshmark | [Sr. Software Engineer, Data Engineering](<https://jobs.ashbyhq.com/poshmark/b71bc1f1-00ad-4b56-9640-555ba550e315?utm_source=github>) | US California (Redwood City) - Office | $137,255 to $193,872 | 2026-11-18 |
 | Granica | [Research Engineer — Post-Training, Mountain View, CA](<https://jobs.ashbyhq.com/granica/7092468a-d68a-4009-807c-a6861f20326c?utm_source=github>) | Bay Area Office | $160,000 to $240,000 | 2026-11-18 |
@@ -614,34 +631,5 @@
 | Parallel Bio | [Member of Technical Staff, Forward Deploy AI Engineer (Staff+ Level)](<https://jobs.ashbyhq.com/parallel-bio/4659ed7c-650b-4075-886b-4ff937a9c438?utm_source=github>) | San Francisco, CA |  | 2026-11-18 |
 | Parallel Bio | [Member of Technical Staff, Full-Stack AI Engineer/Researcher (Staff+ Level)](<https://jobs.ashbyhq.com/parallel-bio/63242b0a-8500-4def-bcaf-976a34cfe04c?utm_source=github>) | San Francisco, CA |  | 2026-11-18 |
 | PlayStation Global | [Data Engineer II, JVM](<https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6252099004?utm_source=github>) | United States, Austin, TX | $150,100 to $225,100 | 2026-11-18 |
-| Gravie | [Software Engineer - AI Native](<https://jobs.ashbyhq.com/gravie/671c4ede-6cfc-43d5-83bd-12865623e0bf?utm_source=github>) | Remote | $106,000 to $141,500 | 2026-11-18 |
+| Gravie | [Software Engineer - AI Native](<https://jobs.ashbyhq.com/gravie/671c4ede-6cfc-43d5-83bd-12865623e0bf?utm_source=github>) | Remote | $113,500 to $151,500 | 2026-11-18 |
 | Benchling | [Data Engineer](<https://jobs.ashbyhq.com/benchling/c97e5668-29ee-4810-b7cc-35331ac123f5?utm_source=github>) | San Francisco, CA | $154,000 to $208,000 | 2026-11-18 |
-| Everops | [Senior DevOps Engineer (AI-Enabled Platform Engineering)](<https://jobs.ashbyhq.com/EverOps/3bf39f8d-09c0-4291-8596-2490a0394faa?utm_source=github>) | Remote |  | 2026-11-17 |
-| 84.51° | [Lead Data Engineer (P3999)](<https://job-boards.greenhouse.io/8451/jobs/8924231002?utm_source=github>) | Cincinnati, OH / Chicago, IL | $125,000 to $207,000 | 2026-11-17 |
-| Zinnia | [Data Engineer III](<https://job-boards.greenhouse.io/zinnia/jobs/4729504006?utm_source=github>) | Alpharetta, GA - Hybrid / Boulder, CO - Hybrid |  | 2026-11-17 |
-| Prove | [Lead Data Engineer](<https://job-boards.greenhouse.io/prove/jobs/6251478004?utm_source=github>) | New York, NY | $175,000 to $200,000 | 2026-11-17 |
-| Honeycomb | [Senior Software Engineer II - Agentic Intelligence](<https://job-boards.greenhouse.io/honeycomb/jobs/5485706008?utm_source=github>) | Remote - United States | $183,340 to $206,000 | 2026-11-17 |
-| Yes Energy | [Data Engineer II](<https://job-boards.greenhouse.io/yesenergy/jobs/5485712008?utm_source=github>) | Boston, Massachusetts, United States, Boulder, Colorado, United States, Chicago, Illinois, United States | $90,000 to $136,000 | 2026-11-17 |
-| Striveworks | [Senior Machine Learning Engineer, Maritime Systems (Secret Clearance Eligible)](<https://job-boards.greenhouse.io/striveworks/jobs/8205749003?utm_source=github>) | Remote / Austin, Texas, United States | $160,000 to $200,000 | 2026-11-17 |
-| Stack AV | [Senior Staff Software Engineer, ML Training Infrastructure](<https://job-boards.greenhouse.io/stackav/jobs/5293721007?utm_source=github>) | Pittsburgh, PA / Remote |  | 2026-11-17 |
-| Public | [Sr Analytics Engineer](<https://job-boards.greenhouse.io/public/jobs/8207578003?utm_source=github>) | New York, New York | $150,000 to $190,000 | 2026-11-17 |
-| The Trade Desk | [Sr AI Software Engineer](<https://job-boards.greenhouse.io/thetradedesk/jobs/5297281007?utm_source=github>) | Bellevue / New York / San Francisco and 2 more | $124,900 to $228,900 | 2026-11-17 |
-| The Trade Desk | [Sr AI Enablement Engineer](<https://job-boards.greenhouse.io/thetradedesk/jobs/5297148007?utm_source=github>) | Bellevue / New York / San Francisco and 2 more | $124,900 to $228,900 | 2026-11-17 |
-| The Trade Desk | [Sr Software Engineer, Agentic Applications](<https://job-boards.greenhouse.io/thetradedesk/jobs/5294149007?utm_source=github>) | Bellevue / New York / Seattle | $124,900 to $228,900 | 2026-11-17 |
-| Marshallreddick | [Senior AI-Native Engineer](<https://jobs.lever.co/marshallreddick/5c430214-42b7-48ed-b175-a7264ef1ec02?utm_source=github>) | Newport Beach, CA | $150,000 to $200,000 | 2026-11-17 |
-| Ramp | [Software Engineer, Backend, AI Ventures](<https://jobs.ashbyhq.com/ramp/3cfbf693-58e3-423f-87a8-a93dbd0839b0?utm_source=github>) | New York, NY (HQ) | $204,000 to $330,000 | 2026-11-17 |
-| Mistral AI | [Research Engineer, Reinforcement Learning Systems](<https://jobs.ashbyhq.com/mistral.ai/74b8a9d7-f014-4a57-86aa-42be4896bf57?utm_source=github>) | Palo Alto |  | 2026-11-17 |
-| Prove | [Senior Software Engineer, Agentic](<https://job-boards.greenhouse.io/prove/jobs/6256215004?utm_source=github>) | United States | $190,000 to $210,000 | 2026-11-17 |
-| Counterpart Health | [Senior Software Engineer, Agentic AI](<https://job-boards.greenhouse.io/counterparthealth/jobs/8395492?utm_source=github>) | Remote - USA | $176,900 to $230,000 | 2026-11-17 |
-| Point72 | [Machine Learning Infrastructure Engineer, Technology](<https://boards.greenhouse.io/point72/jobs/8945315002?gh_jid=8945315002&amp;utm_source=github>) | New York, NY | $180,000 to $300,000 | 2026-11-17 |
-| Plaid | [Staff Machine Learning Engineer - Fraud](<https://jobs.ashbyhq.com/plaid/85cd5d07-9920-45fa-931a-daf8c3558e5b?utm_source=github>) | San Francisco HQ / Seattle Office / New York City Office | $249,120 to $367,920 | 2026-11-17 |
-| Plaid | [Staff Machine Learning Engineer (Research Scientist) - Fraud](<https://jobs.ashbyhq.com/plaid/5e56c0a6-3caa-4255-8c63-95c29cbc2a32?utm_source=github>) | New York City Office / Seattle Office / San Francisco HQ | $249,120 to $367,920 | 2026-11-17 |
-| Clover Health | [Senior Software Engineer, Agentic AI](<https://job-boards.greenhouse.io/cloverhealth/jobs/8395037?utm_source=github>) | Remote - USA | $176,900 to $230,000 | 2026-11-17 |
-| Ellipsis Health | [Lead Data Platform Engineer](<https://jobs.ashbyhq.com/ellipsis-health/8c44835f-2bf7-4976-9004-f3707781cd65?utm_source=github>) | San Francisco - Hybrid | $180,000 to $200,000 | 2026-11-17 |
-| Signalfire | [Applied AI Scientist/Researcher (Senior/Staff) - VC Backed Startups](<https://jobs.ashbyhq.com/SignalFire/afb63c3f-c8b1-4c89-b028-c6db651a25ad?utm_source=github>) | Remote - No Preference / NYC - Hybrid / Bay Area - Hybrid |  | 2026-11-17 |
-| Signalfire | [Data Engineer - VC Backed Startups](<https://jobs.ashbyhq.com/SignalFire/8f9f7233-3f66-4d8a-aa1a-437aa704cb6f?utm_source=github>) | Remote - No Preference / NYC - Hybrid / Bay Area - Hybrid |  | 2026-11-17 |
-| Signalfire | [Principal AI/ML Engineer - VC Backed Startups](<https://jobs.ashbyhq.com/SignalFire/73b9e710-5017-404a-96c7-dbcadb5b472e?utm_source=github>) | Remote - No Preference / NYC - Hybrid / Bay Area - Hybrid | $170,000 to $270,000 | 2026-11-17 |
-| Signalfire | [Founding AI Engineer (Senior/Staff) - VC Backed Startups](<https://jobs.ashbyhq.com/SignalFire/d9197a45-0fcf-4faf-a4cc-cbc1f015f5b7?utm_source=github>) | Remote - No Preference / NYC - Hybrid / Bay Area - Hybrid | $170,000 to $250,000 | 2026-11-17 |
-| Plaid | [Senior Machine Learning Engineer - Fraud](<https://jobs.ashbyhq.com/plaid/e9a9aeab-be90-43f3-b898-63a846cb5777?utm_source=github>) | New York City Office / Seattle Office / San Francisco HQ | $228,960 to $315,360 | 2026-11-17 |
-| Plaid | [Staff Software Engineer - Data Infrastructure](<https://jobs.ashbyhq.com/plaid/127d31ff-3a16-488b-ba01-6e87dbb96957?utm_source=github>) | San Francisco HQ / Seattle Office | $207,600 to $273,600 | 2026-11-17 |
-| Uipath | [Senior Applied Scientist](<https://jobs.ashbyhq.com/uipath/e786c87c-054c-4ad7-a3c1-f8cf75f93c42?utm_source=github>) | Bellevue | $200,000 to $250,000 | 2026-11-17 |

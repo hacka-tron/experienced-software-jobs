@@ -4,8 +4,11 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| CentralReach | [Senior Software Engineer (Mobile)](<https://job-boards.greenhouse.io/centralreach/jobs/4557466009?utm_source=github>) | Remote - US | $160,000 to $180,000 | 2026-12-17 |
+| Fanatics Inc. | [Senior Software Engineer - Mobile/Kotlin](<https://job-boards.greenhouse.io/fanaticsinc/jobs/4558004009?utm_source=github>) | New York, NY, United States | $121,000 to $200,000 | 2026-12-17 |
+| Fanatics Betting &amp; Gaming | [Senior Software Engineer - Mobile/Kotlin REMOTE](<https://job-boards.greenhouse.io/fanaticsfbg/jobs/4555442009?utm_source=github>) | New York, NY, United States | $121,000 to $200,000 | 2026-12-17 |
 | Trust Wallet | [Senior Mobile Engineer (React Native)](<https://jobs.ashbyhq.com/trust-wallet/b9b6b77a-cd08-4063-9a72-bae133875a44?utm_source=github>) | Remote - Global |  | 2026-12-17 |
-| Triumph Arcade | [Senior Software Engineer, Rips (Mobile)](<https://jobs.ashbyhq.com/triumph-arcade/874cc368-e4cf-4922-b6cf-6b67e88ebe40?utm_source=github>) | San Francisco HQ |  | 2026-12-17 |
+| Triumph Arcade | [Senior Software Engineer, Rips (Mobile)](<https://jobs.ashbyhq.com/triumph-arcade/874cc368-e4cf-4922-b6cf-6b67e88ebe40?utm_source=github>) | San Francisco HQ | $200,000 to $400,000 | 2026-12-17 |
 | Beacon Biosignals | [Mobile App Engineer (React Native)](<https://job-boards.greenhouse.io/beaconbiosignals/jobs/4556114009?utm_source=github>) | Boston, MA / Remote | $157,500 to $177,500 | 2026-12-16 |
 | Cape | [Senior Software Engineer, Mobile Core](<https://jobs.ashbyhq.com/Cape/80f1c4de-8597-4ebc-9b02-4c898dac5f28?utm_source=github>) | Hybrid: Arlington, VA | $225,000 to $265,000 | 2026-12-15 |
 | Robinhood | [Senior Android Engineer, Government Products](<https://boards.greenhouse.io/robinhood/jobs/8477816?t=gh_src=&amp;gh_jid=8477816&amp;utm_source=github>) | New York, NY | $196,000 to $230,000 | 2026-12-14 |
@@ -59,7 +62,3 @@
 | Too Lost | [Android Developer](<https://jobs.lever.co/too-lost/f6ee5961-7d55-425d-be19-518ac6cf23e8?utm_source=github>) | Los Angeles | $125,000 to $155,000 | 2026-11-19 |
 | Too Lost | [iOS Developer (Remote)](<https://jobs.lever.co/too-lost/b0735213-4f16-4a7b-8927-15278c313a85?utm_source=github>) | California |  | 2026-11-19 |
 | Too Lost | [iOS Developer](<https://jobs.lever.co/too-lost/87bb7eec-e757-440e-9932-6d265c358c76?utm_source=github>) | Los Angeles | $125,000 to $155,000 | 2026-11-19 |
-| Raya | [Senior iOS Engineer, Core Discovery](<https://jobs.lever.co/raya/c52cccf3-ed3c-42b5-a28d-61ee93e444f7?utm_source=github>) | Remote |  | 2026-11-17 |
-| Branch | [Android Engineer](<https://job-boards.greenhouse.io/branch/jobs/8207537003?utm_source=github>) | Remote, US |  | 2026-11-17 |
-| Zip | [Staff Software Engineer, Mobile (React Native)](<https://jobs.ashbyhq.com/zip/92f999b5-d931-443f-9cbb-f282fe0579b8?utm_source=github>) | San Francisco | $235,000 to $300,000 | 2026-11-17 |
-| Tilthq | [Senior Android Engineer](<https://jobs.ashbyhq.com/tilthq/50b6557b-7da6-4eeb-8f76-a698eb108f8b?utm_source=github>) | Remote - US | $180,000 to $210,000 | 2026-11-17 |

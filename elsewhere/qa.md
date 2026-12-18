@@ -4,16 +4,19 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| 42dot | [Senior SW Test Engineer (IVI OS)](<https://jobs.ashbyhq.com/42dot/bc1606a6-0241-48fd-84a5-fc2974eec454?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-18 |
+| ClickHouse | [Cloud QA Engineer](<https://jobs.ashbyhq.com/clickhouse/f51d6dca-3f98-47a9-bf5e-4bbcdc0e08e6?utm_source=github>) | The Netherlands / Poland / Portugal and 4 more |  | 2026-12-17 |
+| KnowBe4 | [Snr. Software QA Engineer(Located in Bangalore, India)](<https://job-boards.greenhouse.io/knowbe4/jobs/8990595002?utm_source=github>) | Bangalore, Karnataka, India |  | 2026-12-17 |
+| Graphcore | [Senior Software Engineer (ML QA)](<https://job-boards.greenhouse.io/graphcore/jobs/8990212002?utm_source=github>) | London, UK / Cambridge, UK / Bristol, UK |  | 2026-12-17 |
 | Ddn | [QA Architect - Storage](<https://jobs.ashbyhq.com/ddn/568ee65c-3f50-4d75-994a-3392ca4d0996?utm_source=github>) | Pune Office |  | 2026-12-17 |
 | 42dot | [SW Test Engineer (Cluster)](<https://jobs.ashbyhq.com/42dot/eeb0b191-e967-4b0a-9c3a-cee69031dca8?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-17 |
-| 42dot | [SW Test Engineer (Connect)](<https://jobs.ashbyhq.com/42dot/4565cc21-8514-44fa-bb1a-90e89d5f1dcc?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-17 |
+| 42dot | [SW Test Engineer (IVI OS)](<https://jobs.ashbyhq.com/42dot/4565cc21-8514-44fa-bb1a-90e89d5f1dcc?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-17 |
 | 42dot | [SW Test Engineer (App Market)](<https://jobs.ashbyhq.com/42dot/dbb8ef2b-6c9b-4566-baf2-c1385f5f3368?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-17 |
 | 42dot | [SW Test Engineer (Gleo AI)](<https://jobs.ashbyhq.com/42dot/fc1d7229-28a0-4636-bd7f-acff10d2a18b?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-17 |
 | Crypto | [Internal Controls and Testing Analyst (Malta)](<https://jobs.lever.co/crypto/46e45ceb-2a67-40de-bc0a-32e427a2e91f?utm_source=github>) | Saint Julian's, Malta |  | 2026-12-16 |
 | Black Duck Software, Inc. | [Software Engineer - SDET 3](<https://job-boards.greenhouse.io/blackduck/jobs/5512282008?utm_source=github>) | Bengaluru |  | 2026-12-16 |
 | Encora | [Senior QA Engineer SAP](<https://job-boards.greenhouse.io/encora10/jobs/5286454007?utm_source=github>) | Peru |  | 2026-12-15 |
 | Scale army careers | [Automation Engineer (QA &amp; Software)](<https://jobs.ashbyhq.com/Scale%20Army%20Careers/1fbd4ff6-7a97-4956-ab8a-f2c34f359df4?utm_source=github>) | Egypt / Argentina / Nigeria |  | 2026-12-15 |
-| Betsson Group | [Frontend QA Engineer Web 3](<https://job-boards.greenhouse.io/betsson/jobs/8487297?utm_source=github>) | Tallinn / Malta |  | 2026-12-15 |
 | YugabyteDB | [Staff SDET](<https://job-boards.greenhouse.io/yugabyte/jobs/4733962006?utm_source=github>) | India |  | 2026-12-15 |
 | OneTrust | [Senior SE - SDET](<https://job-boards.greenhouse.io/onetrust/jobs/8405044?utm_source=github>) | Bengaluru, India |  | 2026-12-15 |
 | Cyberhaven | [Software Development Engineer in Test](<https://jobs.ashbyhq.com/Cyberhaven/8c1230f6-e5d0-4fd5-aec0-80357eeed459?utm_source=github>) | EU Remote |  | 2026-12-14 |
@@ -21,9 +24,7 @@
 | Ping Identity | [Senior Quality Assurance Engineer](<https://job-boards.greenhouse.io/pingidentity/jobs/8980031002?utm_source=github>) | India - Bangalore |  | 2026-12-14 |
 | Flash | [Senior Quality Automation Engineer](<https://job-boards.greenhouse.io/flash/jobs/5499545008?utm_source=github>) | Santo Domingo, Dominican Republic |  | 2026-12-12 |
 | Encora | [Senior QA Engineer Automation](<https://job-boards.greenhouse.io/encora10/jobs/5315973007?utm_source=github>) | Peru |  | 2026-12-11 |
-| Kraken | [Senior QA Automation Engineer - Consumer](<https://jobs.ashbyhq.com/kraken.com/da9e1aff-3fda-4619-9e59-bbb11702de03?utm_source=github>) | Poland / Brazil / Sweden and 13 more |  | 2026-12-11 |
 | Encora | [Senior QA Automation Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5323893007?utm_source=github>) | Peru |  | 2026-12-10 |
-| Encora | [Senior Performance QA Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5323566007?utm_source=github>) | Peru |  | 2026-12-10 |
 | Junipersquare | [QA Automation Lead (API+UI) - India](<https://jobs.ashbyhq.com/junipersquare/77ca840e-d86e-40f6-8fad-8c0cba12d70f?utm_source=github>) | India |  | 2026-12-10 |
 | Truelogic | [Senior SDET - Real Estate](<https://jobs.ashbyhq.com/truelogic/98a97aeb-8b50-469f-96fb-b6e14ec37c90?utm_source=github>) | LatAm |  | 2026-12-10 |
 | Makai Labs | [Senior QA Engineer](<https://jobs.ashbyhq.com/makai-labs/b0986a43-cc00-4a39-ab4e-dde60ccce83a?utm_source=github>) | Romania / Croatia / Serbia and 2 more |  | 2026-12-09 |
@@ -51,10 +52,11 @@
 | Crypto | [Internal Controls and Testing Analyst (Bulgaria)](<https://jobs.lever.co/crypto/fa048fdc-8daa-4065-aee5-403d784480f8?utm_source=github>) | Sofia |  | 2026-11-27 |
 | Pditechnologies | [Test Automation Engineer](<https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f?utm_source=github>) | Chennai |  | 2026-11-25 |
 | Veeva Systems | [QA Engineer for Mobile (Remote)](<https://jobs.lever.co/veeva/1d0dc58c-05db-43df-aac1-72d32f85d2fc?utm_source=github>) | Portugal - Lisbon |  | 2026-11-25 |
-| Mozilla | [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](<https://job-boards.greenhouse.io/mozilla/jobs/8402874?utm_source=github>) | Remote Canada / Remote Finland / Remote Netherlands and 6 more |  | 2026-11-25 |
+| Mozilla | [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](<https://job-boards.greenhouse.io/mozilla/jobs/8402874?utm_source=github>) | Remote Canada |  | 2026-11-25 |
 | Delinea | [SDET (TESTER ) .Net Developer](<https://jobs.ashbyhq.com/delinea/1c871514-2beb-4395-98b8-90974c91c1af?utm_source=github>) | Mexico City |  | 2026-11-24 |
 | Legion | [Software Development Engineer in Test - Integrations](<https://job-boards.greenhouse.io/legion/jobs/8201621003?utm_source=github>) | Hybrid, Bangalore / Pune, India |  | 2026-11-24 |
 | Legion | [Software Development Engineer in Test - Application Software](<https://job-boards.greenhouse.io/legion/jobs/8210343003?utm_source=github>) | Hybrid, Bangalore / Pune, India |  | 2026-11-24 |
+| Encora | [Senior Performance QA Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5308130007?utm_source=github>) | Peru |  | 2026-11-24 |
 | Capco | [Senior Test Automation Engineer](<https://job-boards.greenhouse.io/capco/jobs/8411472?utm_source=github>) | Poland - Cracow |  | 2026-11-23 |
 | OneTrust | [Senior Quality Engineer - SDET](<https://job-boards.greenhouse.io/onetrust/jobs/8405036?utm_source=github>) | Bengaluru, India |  | 2026-11-23 |
 | ‎ConnectWise | [Software Test Engineer II-2](<https://job-boards.greenhouse.io/connectwise/jobs/4725592005?utm_source=github>) | Pune, IND |  | 2026-11-23 |
@@ -63,6 +65,3 @@
 | Sardine | [QA Automation Engineer](<https://jobs.ashbyhq.com/sardine/4237a126-68f1-495a-b8fc-39f9f59054f1?utm_source=github>) | Japan | $220,000 to $270,000 | 2026-11-18 |
 | Real-Time Innovations | [Performance Engineer](<https://job-boards.greenhouse.io/rti/jobs/8398549?utm_source=github>) | Barcelona, Madrid |  | 2026-11-18 |
 | Lineate | [Senior QA Engineer](<https://job-boards.greenhouse.io/lineate/jobs/8398402?utm_source=github>) | Georgian office / Yerevan, Yerevan, Armenia |  | 2026-11-18 |
-| Litmus | [QA Architect](<https://jobs.ashbyhq.com/litmus/c9cbe26b-0b43-4539-b23b-1f08d31f081d?utm_source=github>) | Toronto, Canada |  | 2026-11-17 |
-| Bluelightconsulting | [QA Manual Tester - Philippines, Remote](<https://jobs.lever.co/bluelightconsulting/20645589-2a78-46bf-8154-572e525ab515?utm_source=github>) | General Santos, Philippines / Zamboanga City, Philippines / Pasay, Metro Manila, Philippines and 15 more |  | 2026-11-17 |
-| Capco | [QA Automation Engineer – SmartBear &amp; Playwright](<https://job-boards.greenhouse.io/capco/jobs/8395501?utm_source=github>) | Canada - Toronto |  | 2026-11-17 |
