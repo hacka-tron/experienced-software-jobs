@@ -4,6 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Thumbtack | [Senior Software Engineer, Design Systems](<https://jobs.ashbyhq.com/thumbtack/19c470f0-2e30-4b2d-9f8d-251d84e615fd?utm_source=github>) | Remote, Ontario / Remote, British Columbia |  | 2026-12-18 |
+| Capco | [Software Engineer (Python, DevOps &amp; UI)](<https://job-boards.greenhouse.io/capco/jobs/8496977?utm_source=github>) | Canada - Toronto |  | 2026-12-18 |
 | Entrata | [Sr. Software Engineer (PHP &amp; React)](<https://jobs.lever.co/entrata/2ba5f6b2-bc88-4d14-a51c-c2b1b08bc281?utm_source=github>) | Pune, India |  | 2026-12-17 |
 | Airwallex | [Senior Software Engineer (Frontend)](<https://jobs.ashbyhq.com/airwallex/39db576a-4c90-4237-8186-5e59c896c022?utm_source=github>) | SG - Singapore |  | 2026-12-17 |
 | EarnIn | [Senior Web Engineer](<https://job-boards.greenhouse.io/earnin/jobs/8496918?utm_source=github>) | Vancouver, Canada |  | 2026-12-16 |
@@ -37,5 +39,3 @@
 | Bluelightconsulting | [Senior Laravel Developer + React - Latin America, Remote](<https://jobs.lever.co/bluelightconsulting/85dad95b-da0d-4d41-ad5a-610bf50a45dd?utm_source=github>) | Santa Cruz, Bolivia / Masaya, Nicaragua / Granada, Nicaragua and 97 more |  | 2026-11-19 |
 | Bluelightconsulting | [Senior Laravel Developer + React - Remote, Latin America](<https://jobs.lever.co/bluelightconsulting/49e23992-2c26-4534-bed3-6c62fa8bea5f?utm_source=github>) | Santa Cruz, Bolivia / Masaya, Nicaragua / Granada, Nicaragua and 97 more |  | 2026-11-19 |
 | Peec | [Senior Frontend Engineer](<https://jobs.ashbyhq.com/peec/6b91aeeb-f051-4f48-8d16-44d3f0a6f186?utm_source=github>) | Berlin |  | 2026-11-19 |
-| Solvd | [Senior Software Engineer (React + Python)](<https://jobs.ashbyhq.com/Solvd/8e2f26d2-dace-4334-84ec-3e2529526486?utm_source=github>) | Argentina / Colombia / Brazil |  | 2026-11-18 |
-| Rover | [Frontend Platform Engineer](<https://jobs.lever.co/rover/f91fa5e0-fa7d-4463-9030-0a3045d6556f?utm_source=github>) | Barcelona |  | 2026-11-18 |

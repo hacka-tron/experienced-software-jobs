@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Thumbtack | [Senior Software Engineer, Design Systems](<https://jobs.ashbyhq.com/thumbtack/60a23d36-7d5e-477a-9db3-2d2872da9f4c?utm_source=github>) | Remote, United States | $210,800 to $272,800 | 2026-12-18 |
 | LangChain | [Senior Frontend Engineer, Enterprise Readiness &amp; Identity](<https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208?utm_source=github>) | San Francisco, CA / New York, NY | $175,000 to $240,000 | 2026-12-17 |
 | Oddball | [Front End Accessibility Engineer](<https://job-boards.greenhouse.io/oddball/jobs/8237487003?utm_source=github>) | Remote | $100,000 to $125,000 | 2026-12-17 |
 | Triumph Arcade | [Senior Software Engineer, Rips (Web)](<https://jobs.ashbyhq.com/triumph-arcade/4c99d4fa-516f-460e-8037-ec2553b6e196?utm_source=github>) | San Francisco HQ | $200,000 to $400,000 | 2026-12-17 |
@@ -24,6 +25,7 @@
 | CallRail | [Web Developer](<https://job-boards.greenhouse.io/callrail/jobs/8476555?utm_source=github>) | Atlanta, GA (Hybrid) |  | 2026-12-11 |
 | Arizent | [Front-End Product Engineer (Developer / UX Engineer)](<https://jobs.ashbyhq.com/arizent/6e0b1349-c994-4b50-b55d-b113bcd26564?utm_source=github>) | new york | $110,000 to $115,000 | 2026-12-10 |
 | Core One | [Front End Developer](<https://job-boards.greenhouse.io/coreone/jobs/8977228002?utm_source=github>) | McLean, VA | $160,000 to $210,000 | 2026-12-10 |
+| Fanatics Collectibles | [Senior Web Engineer (Remote)](<https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4537472009?utm_source=github>) | Dallas, TX, United States / Los Angeles, CA, United States / New York, NY, United States and 2 more | $140,000 to $170,000 | 2026-12-10 |
 | The New York Times | [Lead Front-End Engineer](<https://job-boards.greenhouse.io/thenewyorktimes/jobs/4761328005?utm_source=github>) | New York, NY | $132,000 to $146,000 | 2026-12-07 |
 | Forward | [UI Engineer](<https://job-boards.greenhouse.io/forwardnetworks/jobs/8223929003?utm_source=github>) | Santa Clara | $180,000 to $200,000 | 2026-12-07 |
 | Anthropic | [Frontend Chip Design Engineer](<https://job-boards.greenhouse.io/anthropic/jobs/5500970008?utm_source=github>) | San Francisco, CA | $405,000 to $485,000 | 2026-12-04 |
@@ -48,7 +50,6 @@
 | Vivid Seats | [Software Engineer II (Web)](<https://job-boards.greenhouse.io/vividseatsllc/jobs/5309738007?gh_jid=5309738007&amp;utm_source=github>) | Chicago, IL | $110,000 to $130,000 | 2026-11-30 |
 | Runetech | [Front End Engineer](<https://jobs.ashbyhq.com/runetech/ceada939-401c-4f58-85fc-66fe494b0a84?utm_source=github>) | Rosslyn, VA | $180,000 to $215,000 | 2026-11-30 |
 | Robinhood | [Software Engineer, Web, Government Products](<https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&amp;gh_jid=8355577&amp;utm_source=github>) | Menlo Park, CA / New York, NY | $166,000 to $195,000 | 2026-11-25 |
-| OnBoard | [Senior Frontend Engineer](<https://job-boards.greenhouse.io/onboardmeetings/jobs/6271363004?utm_source=github>) | United States |  | 2026-11-25 |
 | Adaptive Financial Consulting | [Senior Frontend Engineer (React) &#124; Contract &#124; New York City](<https://job-boards.greenhouse.io/adaptivefinancialconsulting/jobs/8401744?utm_source=github>) | New York | $187,200 to $228,800 | 2026-11-25 |
 | The Trade Desk | [Front-End Engineer II - Data Marketplace Experiences](<https://job-boards.greenhouse.io/thetradedesk/jobs/5294066007?utm_source=github>) | New York | $103,200 to $189,200 | 2026-11-24 |
 | Dev Technology | [M365 Front-end Developer, Web Publisher](<https://job-boards.greenhouse.io/devtechnology/jobs/8958794002?utm_source=github>) | Reston, VA | $75,000 to $110,000 | 2026-11-24 |
@@ -67,6 +68,3 @@
 | Accenture Federal Services | [Lead Front End Engineer](<https://boards.greenhouse.io/accenturefederalservices/jobs/4730148006?gh_jid=4730148006&amp;utm_source=github>) | Washington, DC | $109,500 to $224,200 | 2026-11-19 |
 | Netboxlabs | [Senior Frontend Engineer, Foundations](<https://jobs.ashbyhq.com/netboxlabs/b3d5c604-74c9-4e9b-87ca-a63637c535f3?utm_source=github>) | US Remote | $85,000 to $195,000 | 2026-11-19 |
 | Comfy Org | [Senior Software Engineer, Frontend](<https://jobs.ashbyhq.com/comfy-org/c3e0584d-5490-491f-aae4-b5922ef63fd2?utm_source=github>) | San Francisco | $200,000 to $240,000 | 2026-11-19 |
-| Atlas | [Web Engineer](<https://jobs.ashbyhq.com/atlas/09d6d9f2-796f-4e82-9421-4a55f3fbe352?utm_source=github>) | San Francisco / New York | $160,000 to $185,000 | 2026-11-18 |
-| Atomic Invest | [Software Engineer, Front End](<https://jobs.ashbyhq.com/atomic-invest/4c83fd63-1985-43b3-92d1-ce5a98f8a10b?utm_source=github>) | United States |  | 2026-11-18 |
-| Climate Cabinet | [Product Engineer, Data Products &amp; UX - Contract](<https://job-boards.greenhouse.io/climatecabinet/jobs/5299216007?utm_source=github>) | Remote |  | 2026-11-18 |

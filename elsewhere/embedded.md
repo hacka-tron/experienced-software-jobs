@@ -13,4 +13,3 @@
 | Span | [Device - Software Engineer (Firmware)](<https://jobs.ashbyhq.com/span/49e95a7b-944e-4b4c-8a25-2187c092a75d?utm_source=github>) | Bengaluru |  | 2026-11-25 |
 | Humanoid | [Firmware Engineer](<https://jobs.ashbyhq.com/humanoid/98faaec2-7d21-40bb-aee6-14b3c0f85502?utm_source=github>) | UK, London |  | 2026-11-23 |
 | Overview | [Senior Embedded Software Engineer](<https://jobs.ashbyhq.com/overview/efda90bb-59f8-4eba-83c0-45e0de01b21d?utm_source=github>) | Taipei |  | 2026-11-20 |
-| Applied | [Software Integration Engineer, Self-Driving](<https://jobs.ashbyhq.com/applied/0a16ffe2-ee5c-4275-96de-2a24fb8ac2a6?utm_source=github>) | Tokyo |  | 2026-11-18 |

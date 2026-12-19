@@ -4,24 +4,26 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-19 |
+| Voyager Technologies, Inc. | [Embedded Software Engineer – Launch Systems](<https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518781009?utm_source=github>) | Mojave, CA / Long Beach, CA / El Segundo, CA and 1 more | $101,000 to $202,000 | 2026-12-18 |
+| Varda Space Industries | [Senior Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8239284003?gh_jid=8239284003&amp;utm_source=github>) | El Segundo, California, United States | $140,333 to $179,314 | 2026-12-18 |
+| Varda Space Industries | [Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8239283003?gh_jid=8239283003&amp;utm_source=github>) | El Segundo, California, United States | $119,543 to $152,749 | 2026-12-18 |
+| Anduril | [Senior Firmware Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5331505007?gh_jid=5331505007&amp;utm_source=github>) | Goleta, California, United States / Waltham, Massachusetts, United States | $191,000 to $254,000 | 2026-12-18 |
+| Allwyn Corp | [Senior Embedded Engineer](<https://jobs.ashbyhq.com/allwyn-corp/bd8f8e2c-141e-4b4c-9c2a-23fa5be5b824?utm_source=github>) | Allwyn US - Hybrid |  | 2026-12-18 |
 | Pragmatike | [Senior Embedded Engineer (Defence)](<https://jobs.ashbyhq.com/pragmatike/17f08e75-f0cd-46c3-b644-631981c59f0c?utm_source=github>) | Chicago / San Francisco |  | 2026-12-18 |
-| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-18 |
-| Varda Space Industries | [Senior Spacecraft Flight Software Engineer - Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8238328003?gh_jid=8238328003&amp;utm_source=github>) | El Segundo, California, United States | $169,067 to $216,031 | 2026-12-18 |
+| Varda Space Industries | [Senior Spacecraft Flight Software Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8238328003?gh_jid=8238328003&amp;utm_source=github>) | El Segundo, California, United States | $169,067 to $216,031 | 2026-12-18 |
 | Varda Space Industries | [Senior Spacecraft Embedded Software Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8238327003?gh_jid=8238327003&amp;utm_source=github>) | El Segundo, California, United States | $169,067 to $216,031 | 2026-12-18 |
 | Anduril | [Mission Software Engineer, Robotics](<https://boards.greenhouse.io/andurilindustries/jobs/5326088007?gh_jid=5326088007&amp;utm_source=github>) | Costa Mesa, California, United States | $132,000 to $222,000 | 2026-12-17 |
 | Anduril | [Senior Mission Software Engineer, Robotics](<https://boards.greenhouse.io/andurilindustries/jobs/5329100007?gh_jid=5329100007&amp;utm_source=github>) | Costa Mesa, California, United States | $191,000 to $254,000 | 2026-12-17 |
 | Cobot | [Staff Software Engineer, Robotics](<https://jobs.ashbyhq.com/cobot/76b8ef02-e130-43cb-8167-841081f2f1fa?utm_source=github>) | Santa Clara | $225,000 to $250,000 | 2026-12-17 |
 | Zoox | [Senior/Staff Embedded Software Engineer](<https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4?utm_source=github>) | Foster City, CA | $195,000 to $301,000 | 2026-12-17 |
 | Fullspectrumsoftware | [Senior Embedded Software Engineer (Rust, Safety Critical)](<https://jobs.lever.co/fullspectrumsoftware/b1432ee3-bd37-42d9-bfb7-ea22cd648e0b?utm_source=github>) | Westborough, MA | $105,000 to $165,000 | 2026-12-17 |
-| Anduril | [Senior Firmware Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5329214007?gh_jid=5329214007&amp;utm_source=github>) | Waltham, Massachusetts, United States | $191,000 to $254,000 | 2026-12-17 |
 | Kodiak | [Senior Autonomy Software Engineer, Mapping](<https://job-boards.greenhouse.io/kodiak/jobs/4557313009?utm_source=github>) | Mountain View, CA | $170,000 to $210,000 | 2026-12-16 |
 | Cfsenergy | [Embedded Software Engineer](<https://jobs.lever.co/cfsenergy/cf51c819-c886-469c-b7ce-ef235b6494b7?utm_source=github>) | Devens, MA | $107,000 to $160,000 | 2026-12-16 |
 | Formic | [Full Stack Software Engineer - Robotics](<https://job-boards.greenhouse.io/formic/jobs/4736745006?utm_source=github>) | Chicago, IL / Bolingbrook, IL | $140,000 to $165,000 | 2026-12-16 |
 | Antares | [Senior-Staff Controls Software Engineer](<https://jobs.ashbyhq.com/Antares/58a0d059-f569-47d8-9209-5b1695ef9a7a?utm_source=github>) | Los Angeles | $175,000 to $260,000 | 2026-12-16 |
 | Apex Technology Inc | [Senior Flight Software Engineer](<https://jobs.ashbyhq.com/apex-technology-inc/35aa168e-d00f-439a-80a7-745412201aaf?utm_source=github>) | Seattle, WA / Los Angeles | $205,000 to $300,000 | 2026-12-16 |
 | Whisper Aero | [Senior Embedded Systems Engineer](<https://job-boards.greenhouse.io/whisperaero/jobs/5511877008?utm_source=github>) | Nashville, Tennessee, United States |  | 2026-12-15 |
-| Varda Space Industries | [Mission Operations and Autonomy Engineer, Re-Entry Spacecraft](<https://job-boards.greenhouse.io/vardaspace/jobs/8235760003?gh_jid=8235760003&amp;utm_source=github>) | El Segundo, California, United States | $119,543 to $152,749 | 2026-12-15 |
-| Varda Space Industries | [Senior Mission Operations and Autonomy Engineer, Re-Entry Spacecraft](<https://job-boards.greenhouse.io/vardaspace/jobs/8235758003?gh_jid=8235758003&amp;utm_source=github>) | El Segundo, California, United States | $140,333 to $179,314 | 2026-12-15 |
 | Havocai | [Ground Vehicle Autonomy Integration Engineer](<https://jobs.ashbyhq.com/havocai/2c0229a0-d1f8-4a81-8d8d-ca4c7d05e2c8?utm_source=github>) | Austin | $150,000 to $215,000 | 2026-12-15 |
 | 42dot | [Sr. Staff Firmware Engineer](<https://jobs.ashbyhq.com/42dot/0526a425-cec6-45cf-bb4c-9dfa043b1f9f?utm_source=github>) | Sunnyvale, United States | $189,240 to $266,760 | 2026-12-15 |
 | Anduril | [Senior Embedded Software Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5131161007?gh_jid=5131161007&amp;utm_source=github>) | Fort Collins, Colorado, United States | $144,000 to $217,000 | 2026-12-14 |
@@ -76,12 +78,12 @@
 | LeoLabs, Inc. | [Embedded Software Engineer-PIPELINE](<https://job-boards.greenhouse.io/leolabsinc/jobs/4525481009?utm_source=github>) | Menlo Park, California |  | 2026-12-03 |
 | Quantum Space | [Flight Software Engineer III](<https://job-boards.greenhouse.io/quantumspacellc/jobs/4532643009?utm_source=github>) | Rockville, MD | $125,000 to $175,000 | 2026-12-03 |
 | Anduril | [Senior Embedded Software Engineer, Secure Communications](<https://boards.greenhouse.io/andurilindustries/jobs/5313723007?gh_jid=5313723007&amp;utm_source=github>) | Reston, Virginia, United States | $167,000 to $222,000 | 2026-12-03 |
-| Brightmachines | [Staff Software Engineer, Robotics - Smart Robotics](<https://jobs.lever.co/brightmachines/19f36a1d-e42b-4f55-bfd5-9c4426b1d1fc?utm_source=github>) | Burlingame, California | $220,000 to $260,000 | 2026-12-03 |
+| Brightmachines | [Principal Robotics Software Engineer](<https://jobs.lever.co/brightmachines/19f36a1d-e42b-4f55-bfd5-9c4426b1d1fc?utm_source=github>) | Burlingame, California | $250,000 to $300,000 | 2026-12-03 |
 | Woven By Toyota | [Embedded Software Engineer, Vehicle Software Platform](<https://jobs.lever.co/woven-by-toyota/0742d839-d0c5-4d77-b42c-bd1aa4c0c051?utm_source=github>) | Ann Arbor, MI |  | 2026-12-02 |
 | Astro Mechanica | [Principal Flight Software Engineer](<https://jobs.ashbyhq.com/Astro-Mechanica/fda3b623-ab32-4d55-9f1d-7978fd1ea4c8?utm_source=github>) | San Francisco | $220,000 to $270,000 | 2026-12-02 |
 | Mendaera, Inc. | [Senior Software Engineer - Robotics &amp; Sensor Integration](<https://job-boards.greenhouse.io/mendaerainc/jobs/6278993004?utm_source=github>) | San Mateo, CA | $180,000 to $192,000 | 2026-12-02 |
 | Latitude AI | [Senior Software Engineer - Machine Learning - Learned Autonomy Behavior](<https://job-boards.greenhouse.io/latitude/jobs/8439533?utm_source=github>) | Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote | $184,160 to $276,240 | 2026-12-02 |
-| Ōura | [Staff Firmware Engineer](<https://job-boards.greenhouse.io/oura/jobs/4526393009?utm_source=github>) | Hybrid - San Francisco, California |  | 2026-12-02 |
+| Ōura | [Staff Firmware Engineer](<https://job-boards.greenhouse.io/oura/jobs/4526393009?utm_source=github>) | Hybrid - San Francisco, California | $200,000 to $235,000 | 2026-12-02 |
 | Momentus Space LLC | [Flight Software Engineer](<https://job-boards.greenhouse.io/momentus/jobs/6277107004?utm_source=github>) | San Jose, CA, United States | $140,000 to $175,000 | 2026-12-02 |
 | SpaceX | [Flight Software Engineer (Starlink Mobile)](<https://boards.greenhouse.io/spacex/jobs/8966270002?gh_jid=8966270002&amp;utm_source=github>) | Redmond, WA | $145,000 to $200,000 | 2026-12-01 |
 | STR | [Autonomy Algorithms Lead Software Engineer](<https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4733122006?utm_source=github>) | Woburn, MA / Arlington, VA | $175,000 to $220,000 | 2026-12-01 |
@@ -135,5 +137,3 @@
 | Rocket Lab Corporation | [Principal Flight Software Engineer](<https://job-boards.greenhouse.io/rocketlab/jobs/8204047003?utm_source=github>) | Littleton, CO | $150,000 to $225,000 | 2026-11-19 |
 | Rocket Lab Corporation | [Senior Flight Software Engineer II](<https://job-boards.greenhouse.io/rocketlab/jobs/8204049003?utm_source=github>) | Littleton, CO | $131,000 to $190,000 | 2026-11-19 |
 | Astera Labs | [Principal Firmware Engineer (PCIe)](<https://job-boards.greenhouse.io/asteralabs/jobs/4756285005?utm_source=github>) | San Jose, California, United States | $185,000 to $240,000 | 2026-11-19 |
-| Two Six Technologies | [Lead Embedded Software Engineer](<https://job-boards.greenhouse.io/twosixtechnologies/jobs/6264455004?utm_source=github>) | Arlington, Virginia | $165,909 to $248,864 | 2026-11-18 |
-| May Mobility | [Autonomy Controls Engineer](<https://job-boards.greenhouse.io/maymobility/jobs/8919889002?utm_source=github>) | Ann Arbor, MI - Hybrid | $150,000 to $200,000 | 2026-11-18 |

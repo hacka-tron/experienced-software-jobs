@@ -4,6 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Encora | [Senior QA Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5310616007?utm_source=github>) | Peru |  | 2026-12-18 |
+| Everpure | [SDET, Portworx](<https://job-boards.greenhouse.io/purestorage/jobs/8354808?utm_source=github>) | Bangalore, India |  | 2026-12-18 |
 | 42dot | [Senior SW Test Engineer (IVI OS)](<https://jobs.ashbyhq.com/42dot/bc1606a6-0241-48fd-84a5-fc2974eec454?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-18 |
 | ClickHouse | [Cloud QA Engineer](<https://jobs.ashbyhq.com/clickhouse/f51d6dca-3f98-47a9-bf5e-4bbcdc0e08e6?utm_source=github>) | The Netherlands / Poland / Portugal and 4 more |  | 2026-12-17 |
 | KnowBe4 | [Snr. Software QA Engineer(Located in Bangalore, India)](<https://job-boards.greenhouse.io/knowbe4/jobs/8990595002?utm_source=github>) | Bangalore, Karnataka, India |  | 2026-12-17 |
@@ -21,16 +23,13 @@
 | OneTrust | [Senior SE - SDET](<https://job-boards.greenhouse.io/onetrust/jobs/8405044?utm_source=github>) | Bengaluru, India |  | 2026-12-15 |
 | Cyberhaven | [Software Development Engineer in Test](<https://jobs.ashbyhq.com/Cyberhaven/8c1230f6-e5d0-4fd5-aec0-80357eeed459?utm_source=github>) | EU Remote |  | 2026-12-14 |
 | Span | [QA Engineer](<https://jobs.ashbyhq.com/span/925037d5-9ecf-4d39-bedf-1269d92e6784?utm_source=github>) | Bengaluru |  | 2026-12-14 |
-| Ping Identity | [Senior Quality Assurance Engineer](<https://job-boards.greenhouse.io/pingidentity/jobs/8980031002?utm_source=github>) | India - Bangalore |  | 2026-12-14 |
 | Flash | [Senior Quality Automation Engineer](<https://job-boards.greenhouse.io/flash/jobs/5499545008?utm_source=github>) | Santo Domingo, Dominican Republic |  | 2026-12-12 |
 | Encora | [Senior QA Engineer Automation](<https://job-boards.greenhouse.io/encora10/jobs/5315973007?utm_source=github>) | Peru |  | 2026-12-11 |
 | Encora | [Senior QA Automation Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5323893007?utm_source=github>) | Peru |  | 2026-12-10 |
-| Junipersquare | [QA Automation Lead (API+UI) - India](<https://jobs.ashbyhq.com/junipersquare/77ca840e-d86e-40f6-8fad-8c0cba12d70f?utm_source=github>) | India |  | 2026-12-10 |
 | Truelogic | [Senior SDET - Real Estate](<https://jobs.ashbyhq.com/truelogic/98a97aeb-8b50-469f-96fb-b6e14ec37c90?utm_source=github>) | LatAm |  | 2026-12-10 |
 | Makai Labs | [Senior QA Engineer](<https://jobs.ashbyhq.com/makai-labs/b0986a43-cc00-4a39-ab4e-dde60ccce83a?utm_source=github>) | Romania / Croatia / Serbia and 2 more |  | 2026-12-09 |
 | Ivanti | [Senior Software Developer in Test](<https://job-boards.greenhouse.io/a3c41b8b71eff8c4/jobs/8230025003?utm_source=github>) | India |  | 2026-12-09 |
 | GitLab | [Quality Assurance Engineer](<https://job-boards.greenhouse.io/gitlab/jobs/8970804002?utm_source=github>) | Bangalore, India |  | 2026-12-09 |
-| Capco | [Liquidity -Data Tester](<https://job-boards.greenhouse.io/capco/jobs/8410728?utm_source=github>) | India |  | 2026-12-09 |
 | Graphcore | [Senior QA Engineer](<https://job-boards.greenhouse.io/graphcore/jobs/8976158002?utm_source=github>) | Gdańsk, Pomeranian Voivodeship, Poland |  | 2026-12-09 |
 | eClinical Solutions | [Principal Performance Test Engineer](<https://job-boards.greenhouse.io/eclinicalsolutions/jobs/5318316007?utm_source=github>) | Bangalore, Karnataka, India |  | 2026-12-09 |
 | Flash | [Quality Automation Engineer](<https://job-boards.greenhouse.io/flash/jobs/5499531008?utm_source=github>) | Santo Domingo, Dominican Republic |  | 2026-12-08 |
@@ -38,7 +37,6 @@
 | Zocdoc | [SDET](<https://job-boards.greenhouse.io/zocdoc/jobs/8435210?utm_source=github>) | Pune, Maharashtra, India |  | 2026-12-07 |
 | Netgear | [QA Automation Engineer](<https://jobs.ashbyhq.com/netgear/43f54f9e-60d3-4117-926f-8eab939c4fb2?utm_source=github>) | Bengaluru, India |  | 2026-12-07 |
 | Capco | [QA Lead - Insurance Technology](<https://job-boards.greenhouse.io/capco/jobs/8438258?utm_source=github>) | Canada - Toronto |  | 2026-12-03 |
-| Conga | [Staff Quality Assurance Engineer](<https://job-boards.greenhouse.io/conga/jobs/5312755007?utm_source=github>) | India - Ahmedabad |  | 2026-12-02 |
 | OneTrust | [Staff SDET Engineer](<https://job-boards.greenhouse.io/onetrust/jobs/8405052?utm_source=github>) | Bengaluru, India |  | 2026-12-02 |
 | Epic Kids Inc. | [QA Engineer](<https://job-boards.greenhouse.io/epickids/jobs/8221864003?utm_source=github>) | Remote, India |  | 2026-12-01 |
 | Betsson Group | [Player Management - Backend QA Engineer](<https://job-boards.greenhouse.io/betsson/jobs/8385624?utm_source=github>) | Athens |  | 2026-12-01 |
@@ -62,6 +60,3 @@
 | ‎ConnectWise | [Software Test Engineer II-2](<https://job-boards.greenhouse.io/connectwise/jobs/4725592005?utm_source=github>) | Pune, IND |  | 2026-11-23 |
 | Allego | [QA Engineer](<https://job-boards.greenhouse.io/allego/jobs/4517650009?utm_source=github>) | Newcastle, UK - Remote |  | 2026-11-20 |
 | 42dot | [Test Automation Engineer (IVI System)](<https://jobs.ashbyhq.com/42dot/4f02df84-c864-40c2-ac21-b99656c2e1c7?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-11-19 |
-| Sardine | [QA Automation Engineer](<https://jobs.ashbyhq.com/sardine/4237a126-68f1-495a-b8fc-39f9f59054f1?utm_source=github>) | Japan | $220,000 to $270,000 | 2026-11-18 |
-| Real-Time Innovations | [Performance Engineer](<https://job-boards.greenhouse.io/rti/jobs/8398549?utm_source=github>) | Barcelona, Madrid |  | 2026-11-18 |
-| Lineate | [Senior QA Engineer](<https://job-boards.greenhouse.io/lineate/jobs/8398402?utm_source=github>) | Georgian office / Yerevan, Yerevan, Armenia |  | 2026-11-18 |

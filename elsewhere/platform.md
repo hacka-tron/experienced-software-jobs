@@ -4,6 +4,19 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Gen Digital | [Senior Principle MLOps Engineer](<https://jobs.ashbyhq.com/gen-digital/28f5e139-8444-42e9-93bd-0d877d4e5c8f?utm_source=github>) | MYS - Kuala Lumpur |  | 2026-12-19 |
+| Xero | [Senior Engineer - Payments Platform](<https://jobs.ashbyhq.com/xero/eb3d3503-d79b-4970-bcff-a125dcef9e4a?utm_source=github>) | CAN: Vancouver (333 Seymour St) |  | 2026-12-19 |
+| Sony Music Global Job Board | [Senior DevOps Engineer - PDEGO](<https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8989930002?utm_source=github>) | Europe, Estonia, Tallinn / UK &amp; Ireland, United Kingdom, London |  | 2026-12-18 |
+| Xero | [Lead Engineer - Payments Platform](<https://jobs.ashbyhq.com/xero/868044e5-fdde-44c9-9586-2f0c98e41fdf?utm_source=github>) | CAN: Vancouver (333 Seymour St) |  | 2026-12-18 |
+| Volta | [Site Reliability Engineer (Palo Alto)](<https://jobs.ashbyhq.com/volta/a9543e8b-7007-4e01-a054-669ff381d46a?utm_source=github>) | Ireland - Dublin | $189,000 to $246,000 | 2026-12-18 |
+| Delinea | [Senior Cloud Engineer - Governance](<https://jobs.ashbyhq.com/delinea/dc91bf3a-0a63-44fe-a92c-c5d4ad1fa7bf?utm_source=github>) | Home Office (United Kingdom) |  | 2026-12-18 |
+| Sonarsource | [Senior Site Reliability Engineer - Code Security](<https://jobs.lever.co/sonarsource/ab957b3d-53c0-447e-882d-0962e9e89631?utm_source=github>) | Geneva |  | 2026-12-18 |
+| Xero | [Senior Software Engineer - Payments Platform](<https://jobs.ashbyhq.com/xero/afd1cac9-edbf-4d8f-a850-dfe346f53d65?utm_source=github>) | CAN: Vancouver (333 Seymour St) |  | 2026-12-18 |
+| Capco | [Software Engineer (Python, DevOps &amp; UI)](<https://job-boards.greenhouse.io/capco/jobs/8496977?utm_source=github>) | Canada - Toronto |  | 2026-12-18 |
+| Capco | [DevOps Engineer (Python &amp; CI/CD)](<https://job-boards.greenhouse.io/capco/jobs/8496926?utm_source=github>) | Canada - Toronto |  | 2026-12-18 |
+| Everpure | [Senior Analytics Platform Engineer (React)](<https://job-boards.greenhouse.io/purestorage/jobs/8440467?utm_source=github>) | Bangalore, India |  | 2026-12-18 |
+| OKX | [Senior/Staff Software Engineer, Liquidity Platform, Risk &amp; Analytics](<https://job-boards.greenhouse.io/okx/jobs/8238432003?utm_source=github>) | Hong Kong, Hong Kong SAR |  | 2026-12-18 |
+| Planet | [Senior Software Engineer, Platform](<https://job-boards.greenhouse.io/planetlabs/jobs/8433222?utm_source=github>) | Graz, Austria / Ljubljana, Slovenia / Canada, Remote |  | 2026-12-18 |
 | DeepIntent | [Senior Platform Engineer, DevOps](<https://job-boards.greenhouse.io/deepintent/jobs/6292913004?utm_source=github>) | Banja Luka, Bosnia and Herzegovina and Belgrade, Serbia |  | 2026-12-18 |
 | Cohere | [Software Engineer, Product Infrastructure — Performance and Scalability](<https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91?utm_source=github>) | Canada / Toronto |  | 2026-12-18 |
 | Cohere | [Software Engineer, Product Infrastructure — Reliability &amp; Observability](<https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c?utm_source=github>) | Toronto / Canada |  | 2026-12-18 |
@@ -11,7 +24,7 @@
 | Cohere | [Forward Deployed Engineer, Infrastructure Specialist (Public Sector)](<https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0?utm_source=github>) | Ottawa / Canada |  | 2026-12-18 |
 | Encora | [Senior DevOps Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5325825007?utm_source=github>) | Latin America / Costa Rica |  | 2026-12-17 |
 | Encora | [DevSecOps Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5325822007?utm_source=github>) | Latin America |  | 2026-12-17 |
-| Creatoriq | [Release Engineer](<https://jobs.ashbyhq.com/creatoriq/fa3f74a4-1f89-4f35-8a1b-5f5e757e2298?utm_source=github>) | Warsaw |  | 2026-12-17 |
+| Creatoriq | [Staff Software Engineer, Release Engineering](<https://jobs.ashbyhq.com/creatoriq/fa3f74a4-1f89-4f35-8a1b-5f5e757e2298?utm_source=github>) | Warsaw |  | 2026-12-17 |
 | Take-Two Interactive Software, Inc. | [FinOps Cloud Engineer II](<https://job-boards.greenhouse.io/taketwo/jobs/8438373?utm_source=github>) | Dublin, Ireland |  | 2026-12-17 |
 | Onapsis | [Senior Cloud Engineer](<https://job-boards.greenhouse.io/onapsis/jobs/8990203002?utm_source=github>) | Bucharest, Bucharest, Romania |  | 2026-12-17 |
 | Graphcore | [Senior DevOps Engineer](<https://job-boards.greenhouse.io/graphcore/jobs/8988104002?utm_source=github>) | Gdańsk, Pomeranian Voivodeship, Poland |  | 2026-12-17 |
@@ -27,12 +40,9 @@
 | Santex | [Senior DevOps Engineer](<https://job-boards.greenhouse.io/santex/jobs/8989322002?utm_source=github>) | Argentina / Perú |  | 2026-12-16 |
 | Celonis | [Senior Deployment Engineer - Brazil Market](<https://job-boards.greenhouse.io/celonis/jobs/8236825003?gh_jid=8236825003&amp;utm_source=github>) | Madrid, Spain |  | 2026-12-16 |
 | Truelogic | [Senior DevOps Engineer (Canada Based) - Digital Marketing](<https://jobs.ashbyhq.com/truelogic/5d1be4de-ee4f-4686-818b-92a93f01880b?utm_source=github>) | Canada |  | 2026-12-16 |
-| GitLab | [Site Reliability Engineer, Infrastructure Platforms — (Intermediate to Staff)](<https://job-boards.greenhouse.io/gitlab/jobs/8989026002?utm_source=github>) | Remote, Poland |  | 2026-12-16 |
 | Celonis | [Senior Deployment Engineer - LATAM](<https://job-boards.greenhouse.io/celonis/jobs/8236857003?gh_jid=8236857003&amp;utm_source=github>) | Madrid, Spain |  | 2026-12-16 |
 | Backblaze | [Site Reliability Engineer II](<https://job-boards.greenhouse.io/backblaze/jobs/5499232008?utm_source=github>) | Remote - Colombia / Remote - Costa Rica / Remote - Mexico |  | 2026-12-16 |
 | Encora | [Site Reliability Engineer (SRE)](<https://job-boards.greenhouse.io/encora10/jobs/5328422007?utm_source=github>) | Campinas |  | 2026-12-16 |
-| Black Duck Software, Inc. | [SRE 3 / ProdOps 3](<https://job-boards.greenhouse.io/blackduck/jobs/5503469008?utm_source=github>) | Bengaluru |  | 2026-12-16 |
-| Snowflake | [Senior Cloud Infrastructure Engineer](<https://jobs.ashbyhq.com/snowflake/4458a3a8-1ccf-49a4-8887-cebd537151ec?utm_source=github>) | IN-Pune |  | 2026-12-16 |
 | Verisign | [Site Reliability Engineer - Kubernetes](<https://job-boards.greenhouse.io/verisign/jobs/8235764003?utm_source=github>) | Villars-sur-Glâne,Fribourg,Switzerland |  | 2026-12-16 |
 | Take-Two Interactive Software, Inc. | [Observability Engineer II](<https://job-boards.greenhouse.io/taketwo/jobs/8412063?utm_source=github>) | Bangalore, Karnataka, India |  | 2026-12-16 |
 | Obsidian Security | [Senior Platform Engineer - Agentic SDLC](<https://job-boards.greenhouse.io/obsidiansecurity/jobs/5512189008?utm_source=github>) | Taipei, Taiwan / Sydney, New South Wales, Australia |  | 2026-12-15 |
@@ -74,7 +84,6 @@
 | LiveKit | [Staff Infrastructure Engineer](<https://jobs.ashbyhq.com/livekit/d9d5afc8-12f1-4943-a19c-f2b3359c1760?utm_source=github>) | North America / EMEA | $135,000 to $250,000 | 2026-12-10 |
 | Capco | [Cloud Security Test Automation Engineer](<https://job-boards.greenhouse.io/capco/jobs/8474290?utm_source=github>) | Canada - Toronto |  | 2026-12-10 |
 | Delinea | [Site Reliability Engineer](<https://jobs.ashbyhq.com/delinea/7dd9a58f-e4ab-4d8c-9810-de5161d1ebad?utm_source=github>) | Home Office (Philippines) |  | 2026-12-10 |
-| Xero | [Senior Software Engineer - Payments Platform](<https://jobs.ashbyhq.com/xero/49fc0d24-4d4e-4dc8-a857-53c9665fe5a3?utm_source=github>) | CAN: Vancouver (333 Seymour St) |  | 2026-12-09 |
 | Tide | [Senior Staff Software Engineer, Agentic Platform](<https://job-boards.greenhouse.io/tide/jobs/8229886003?utm_source=github>) | United Kingdom |  | 2026-12-09 |
 | Robots and Pencils | [Senior Platform Developer](<https://job-boards.greenhouse.io/robotsandpencils/jobs/5493959008?utm_source=github>) | Remote, Canada |  | 2026-12-09 |
 | Backblaze | [Observability Systems Engineer](<https://job-boards.greenhouse.io/backblaze/jobs/5492167008?utm_source=github>) | Remote-Serbia |  | 2026-12-09 |
@@ -82,23 +91,19 @@
 | Triple Whale | [Senior DevSecOps Engineer](<https://job-boards.greenhouse.io/triplewhale/jobs/5506292008?utm_source=github>) | Jerusalem, Israel (Hybrid) |  | 2026-12-09 |
 | O Group | [DevOps方向-Staff Engineer](<https://job-boards.greenhouse.io/ogroup/jobs/8229534003?utm_source=github>) | 深圳 |  | 2026-12-09 |
 | ElevenLabs | [Internal Developer Experience Engineer](<https://jobs.ashbyhq.com/ElevenLabs/3de30992-2ee2-442e-9f9d-67955eb1e104?utm_source=github>) | London / Croatia / Hungary and 5 more |  | 2026-12-09 |
-| Zeta | [Site Reliability Engineer- II](<https://jobs.lever.co/zeta/4348c6d2-1d2e-487e-ba16-ea48881de935?utm_source=github>) | Mumbai / Bangalore |  | 2026-12-09 |
+| Zeta | [Site Reliability Engineer- II](<https://jobs.lever.co/zeta/4348c6d2-1d2e-487e-ba16-ea48881de935?utm_source=github>) | Mumbai |  | 2026-12-09 |
 | Nortal | [(EG0086) Semi Senior DevOps Engineer - Talent Connection](<https://job-boards.greenhouse.io/nortal/jobs/5318038007?utm_source=github>) | Latin America |  | 2026-12-09 |
 | Tech Holding | [Senior DevOps Engineer (Azure &amp; Windows) &#124; Hybrid, GDL](<https://job-boards.greenhouse.io/techholding/jobs/4761966005?utm_source=github>) | Guadalajara, Jalisco, Mexico |  | 2026-12-09 |
 | Emerald AI | [Senior Site Reliability Engineer](<https://jobs.ashbyhq.com/emerald-ai/9ebd48e8-c2fb-4357-905e-54a8b8962736?utm_source=github>) | Gurugram, India |  | 2026-12-08 |
 | Amperesand | [Software Engineer II, DevOps / Infrastructure](<https://job-boards.greenhouse.io/amperesand/jobs/4541302009?utm_source=github>) | Singapore |  | 2026-12-08 |
-| Provenirinc | [DevOps Engineer (EKS, Grafana, Kubernetes &amp; Terraform)](<https://jobs.ashbyhq.com/ProvenirInc/c05a9c4f-fbf9-471f-b069-a6514a370a39?utm_source=github>) | Bengaluru |  | 2026-12-08 |
 | Neuralconcept | [Platform Deployment Engineer (APAC)](<https://jobs.ashbyhq.com/neuralconcept/151008a9-abed-4c20-b63a-42935239de5a?utm_source=github>) | Seoul, Korea |  | 2026-12-08 |
 | Xero | [Senior Engineer - Developer Productivity](<https://jobs.ashbyhq.com/xero/2fef1851-1d04-4796-b7c0-d434d8646542?utm_source=github>) | NZ: Auckland: Xero 4 (96 St Georges Bay Rd, Level 2 &amp; 3) / AU: Melbourne: (260 Burwood Rd) |  | 2026-12-08 |
 | Firmus Technologies | [Senior Software Engineer, Observability](<https://job-boards.greenhouse.io/firmus/jobs/5495362008?utm_source=github>) | Sydney, New South Wales, Australia |  | 2026-12-07 |
 | Guardsquare | [Senior DevOps Engineer](<https://job-boards.greenhouse.io/guardsquare/jobs/8456937?utm_source=github>) | Leuven (BE) |  | 2026-12-07 |
-| Grafana Labs | [Senior Software Engineer - Platform InfraSec &#124; Canada &#124; Remote](<https://job-boards.greenhouse.io/grafanalabs/jobs/6281744004?utm_source=github>) | Canada (Remote) |  | 2026-12-07 |
 | Ivalua | [Senior DevOps Software Engineer – CI/CD Platform (H/F)](<https://boards.greenhouse.io/ivalua/jobs/8455896?gh_jid=8455896&amp;utm_source=github>) | Massy - France |  | 2026-12-07 |
 | Nexxen | [Senior Platform AI Engineer](<https://jobs.ashbyhq.com/nexxen/2c291707-eb72-439f-881c-ea33a2394e2d?utm_source=github>) | Tel Aviv, Israel |  | 2026-12-06 |
 | Datarails | [Senior DevOps Engineer](<https://job-boards.greenhouse.io/datarails/jobs/4536691009?utm_source=github>) | Tel Aviv-Yafo, Tel Aviv District, Israel |  | 2026-12-06 |
-| GitLab | [Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)](<https://job-boards.greenhouse.io/gitlab/jobs/8973337002?utm_source=github>) | Remote, Canada |  | 2026-12-04 |
 | GitLab | [Senior Staff SRE, Architecture Engineering: Hosted Runners](<https://job-boards.greenhouse.io/gitlab/jobs/8973240002?utm_source=github>) | Remote, Canada / Remote, United Kingdom |  | 2026-12-04 |
-| Xero | [Senior Engineer - Payments Platform](<https://jobs.ashbyhq.com/xero/dbfe67e0-a445-4e0d-b604-7364d6061f75?utm_source=github>) | CAN: Vancouver (333 Seymour St) |  | 2026-12-04 |
 | Maintainx | [Senior AI Platform Developer](<https://jobs.ashbyhq.com/maintainx/93d1f85f-0b8a-4916-9051-2f437cf5c4e2?utm_source=github>) | Canada / Montreal / Toronto |  | 2026-12-04 |
 | Vclusterlabs | [Senior Platform Engineer, Agentic Infrastructure](<https://jobs.ashbyhq.com/vClusterLabs/3df7de11-f93a-49b7-91fb-e7998492bf9e?utm_source=github>) | EMEA |  | 2026-12-04 |
 | Supabase | [Software Engineer, Observability - Logging (Japan, Singapore)](<https://jobs.ashbyhq.com/supabase/58bdebab-b544-41df-8c25-de6c7ba60723?utm_source=github>) | Remote, APAC |  | 2026-12-04 |
@@ -161,9 +166,7 @@
 | Supabase | [Platform Engineer - Database](<https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9?utm_source=github>) | Remote, EMEA |  | 2026-11-26 |
 | Sensor Tower | [Data Reliability Engineer](<https://jobs.ashbyhq.com/sensor-tower/5fa2bc6f-9731-4d7c-adf0-a03256418b2b?utm_source=github>) | Beijing, China |  | 2026-11-26 |
 | OKX | [Staff / Senior Staff Engineer, BOSS Operation Platform](<https://job-boards.greenhouse.io/okx/jobs/8217522003?utm_source=github>) | Hong Kong, Hong Kong SAR / Singapore, Singapore |  | 2026-11-26 |
-| Xero | [Lead Engineer - Payments Platform](<https://jobs.ashbyhq.com/xero/51afdd9b-0e43-499a-8abf-b38c20492be8?utm_source=github>) | CAN: Vancouver (333 Seymour St) |  | 2026-11-26 |
 | Goteleport | [Senior Site Reliability Engineer - AUS](<https://jobs.ashbyhq.com/goteleport/7ed1ea74-5e23-46af-91e0-0b94d822ea2b?utm_source=github>) | Australia (Remote) |  | 2026-11-25 |
-| Planet | [Senior Software Engineer, Platform](<https://job-boards.greenhouse.io/planetlabs/jobs/8396492?utm_source=github>) | Canada, Remote |  | 2026-11-25 |
 | Pragmatike | [Senior Site Reliability Engineer (Remote)](<https://jobs.ashbyhq.com/pragmatike/eb7b6f20-9562-4fd8-97bf-0f8377bcd688?utm_source=github>) | Armenia / Latvia / Spain and 7 more |  | 2026-11-25 |
 | Span | [Platform Infrastructure / Site Reliability Engineer](<https://jobs.ashbyhq.com/span/6235dab9-a4b4-4c6b-941e-2f7ed7195493?utm_source=github>) | Bengaluru |  | 2026-11-25 |
 | Zscaler | [Staff Production Engineer (SRE / Dev-Python)](<https://job-boards.greenhouse.io/zscaler/jobs/5271551007?utm_source=github>) | Bangalore, IND |  | 2026-11-25 |
@@ -206,14 +209,3 @@
 | Tenstorrent | [Infrastructure Operations Engineer / SRE](<https://job-boards.greenhouse.io/tenstorrent/jobs/5291289007?utm_source=github>) | Gdańsk, Pomeranian Voivodeship, Poland / Warszawa, Masovian Voivodeship, Poland / Belgrade, Serbia |  | 2026-11-19 |
 | Everpure | [Sr. Java/Kotlin Software Engineer, Everpure Resilience](<https://job-boards.greenhouse.io/purestorage/jobs/8402163?utm_source=github>) | Prague, Czech Republic |  | 2026-11-19 |
 | DeepIntent | [Site Reliability Engineer - Security](<https://job-boards.greenhouse.io/deepintent/jobs/6265171004?utm_source=github>) | Pune, India |  | 2026-11-19 |
-| Trener Robotics | [Senior Software Engineer, Edge Platform - Product](<https://jobs.ashbyhq.com/trener-robotics/b355f8b5-5dae-4c8d-8a20-60a062f4b280?utm_source=github>) | Trondheim, Norway |  | 2026-11-18 |
-| Decagon | [Agent Deployment Engineer - Spanish &amp; Portuguese Speaking](<https://jobs.ashbyhq.com/decagon/5069134e-6af9-4274-9b81-c8e394bd7b6f?utm_source=github>) | São Paulo |  | 2026-11-18 |
-| ClickHouse | [Senior Software Engineer - Cloud Partner Integrations](<https://jobs.ashbyhq.com/clickhouse/5be47330-6fe8-4bd9-968f-fccda175f9f9?utm_source=github>) | The Netherlands | $155,000 to $238,000 | 2026-11-18 |
-| Maintainx | [Principal Platform Engineer, Quality Platform](<https://jobs.ashbyhq.com/maintainx/1653cd87-1c16-4228-89fc-646dba224b68?utm_source=github>) | Toronto / Montreal |  | 2026-11-18 |
-| Antithesis | [Staff Infrastructure Engineer](<https://jobs.ashbyhq.com/antithesis/664db60f-4282-4bcb-a534-83f89d1a5515?utm_source=github>) | London, UK |  | 2026-11-18 |
-| ClickHouse | [Senior Software Engineer - Cloud Infrastructure - (Canada Remote)](<https://jobs.ashbyhq.com/clickhouse/2fdde21b-48de-419f-96e6-b0016c7133e1?utm_source=github>) | Canada |  | 2026-11-18 |
-| Rent the Runway | [Site Reliability Engineer III - Observability](<https://job-boards.greenhouse.io/renttherunway/jobs/8398745?utm_source=github>) | Galway, Ireland |  | 2026-11-18 |
-| Thought Machine | [Forward Deployed Engineer - Infrastructure](<https://jobs.ashbyhq.com/thought-machine/68dbde3e-e21c-47e8-8eaa-87d721eba8d2?utm_source=github>) | Singapore |  | 2026-11-18 |
-| Airwallex | [Engineering Lead, Lending Platform](<https://jobs.ashbyhq.com/airwallex/9557ef8e-b2a2-4897-9900-ac1f45428643?utm_source=github>) | SG - Singapore |  | 2026-11-18 |
-| Rover | [Frontend Platform Engineer](<https://jobs.lever.co/rover/f91fa5e0-fa7d-4463-9030-0a3045d6556f?utm_source=github>) | Barcelona |  | 2026-11-18 |
-| ArmorCode Inc. | [Senior DevOps Engineer](<https://job-boards.greenhouse.io/armorcode/jobs/5299215007?utm_source=github>) | Gurugram |  | 2026-11-18 |
