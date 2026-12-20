@@ -198,14 +198,3 @@
 | Redwood Software | [Infrastructure Engineer](<https://job-boards.greenhouse.io/redwoodsoftware/jobs/4467058009?utm_source=github>) | Hyderabad, Telangana, India |  | 2026-11-20 |
 | Everpure | [Member of Technical Staff - Senior DevOps Engineer](<https://job-boards.greenhouse.io/purestorage/jobs/8401469?utm_source=github>) | Bangalore, India |  | 2026-11-20 |
 | Buildkite | [Senior Engineer Platform/On Prem](<https://job-boards.greenhouse.io/buildkite/jobs/5490274008?utm_source=github>) | ANZ Region |  | 2026-11-20 |
-| Welcome to the Jungle | [AI Applied Engineering – Platform Engineer Manager](<https://job-boards.greenhouse.io/artefactjobs/jobs/8953306002?utm_source=github>) | 9th arrondissement of Paris, 75009, Paris, France |  | 2026-11-19 |
-| LinkedIn Job Wrapping | [AI Applied Engineering – Platform Engineer Manager](<https://job-boards.greenhouse.io/artefactlinkedin/jobs/8953300002?utm_source=github>) | 9th arrondissement of Paris, 75009, Paris, France |  | 2026-11-19 |
-| Artefact | [Platform Engineer](<https://job-boards.greenhouse.io/artefact/jobs/8951742002?utm_source=github>) | 9th arrondissement of Paris, 75009, Paris, France |  | 2026-11-19 |
-| Welcome to the Jungle | [CDI - Senior Platform Engineer - Paris](<https://job-boards.greenhouse.io/artefactjobs/jobs/8952987002?utm_source=github>) | 9th arrondissement of Paris, 75009, Paris, France |  | 2026-11-19 |
-| LinkedIn Job Wrapping | [CDI - Senior Platform Engineer - Paris](<https://job-boards.greenhouse.io/artefactlinkedin/jobs/8952986002?utm_source=github>) | 9th arrondissement of Paris, 75009, Paris, France |  | 2026-11-19 |
-| Rivian and Volkswagen Group Technologies | [Staff Software Engineer, Vehicle Access Cloud](<https://jobs.ashbyhq.com/rivianvw.tech/b853acbd-afc8-4a52-8a96-6bc937f18670?utm_source=github>) | Vancouver, British Columbia |  | 2026-11-19 |
-| Lwolf | [Cloud Engineer](<https://jobs.lever.co/lwolf/318db67b-f058-4312-b401-df8ecacca300?utm_source=github>) | Toronto, ON (Remote) |  | 2026-11-19 |
-| Adaptive Financial Consulting | [Senior DevOps/SRE - Low Latency Financial Services Expert](<https://job-boards.greenhouse.io/adaptivefinancialconsulting/jobs/8402002?utm_source=github>) | Montreal |  | 2026-11-19 |
-| Tenstorrent | [Infrastructure Operations Engineer / SRE](<https://job-boards.greenhouse.io/tenstorrent/jobs/5291289007?utm_source=github>) | Gdańsk, Pomeranian Voivodeship, Poland / Warszawa, Masovian Voivodeship, Poland / Belgrade, Serbia |  | 2026-11-19 |
-| Everpure | [Sr. Java/Kotlin Software Engineer, Everpure Resilience](<https://job-boards.greenhouse.io/purestorage/jobs/8402163?utm_source=github>) | Prague, Czech Republic |  | 2026-11-19 |
-| DeepIntent | [Site Reliability Engineer - Security](<https://job-boards.greenhouse.io/deepintent/jobs/6265171004?utm_source=github>) | Pune, India |  | 2026-11-19 |

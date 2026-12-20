@@ -4,7 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
-| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-19 |
+| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-20 |
 | Voyager Technologies, Inc. | [Embedded Software Engineer – Launch Systems](<https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518781009?utm_source=github>) | Mojave, CA / Long Beach, CA / El Segundo, CA and 1 more | $101,000 to $202,000 | 2026-12-18 |
 | Varda Space Industries | [Senior Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8239284003?gh_jid=8239284003&amp;utm_source=github>) | El Segundo, California, United States | $140,333 to $179,314 | 2026-12-18 |
 | Varda Space Industries | [Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8239283003?gh_jid=8239283003&amp;utm_source=github>) | El Segundo, California, United States | $119,543 to $152,749 | 2026-12-18 |
@@ -131,9 +131,3 @@
 | Span | [Embedded Linux Software Engineer, XFRA](<https://jobs.ashbyhq.com/span/188ca2dc-8d38-490e-9496-82d7f9d33f92?utm_source=github>) | San Francisco | $175,000 to $230,000 | 2026-11-20 |
 | Astera Labs | [Senior Firmware Engineer](<https://job-boards.greenhouse.io/asteralabs/jobs/4756283005?utm_source=github>) | San Jose, California, United States | $135,000 to $170,000 | 2026-11-20 |
 | BETA Technologies | [Senior Embedded Software Engineer, Airborne Software](<https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4516119009?utm_source=github>) | South Burlington, Vermont, United States | $145,000 to $165,000 | 2026-11-20 |
-| Wayve | [Senior Software Engineer - Sensor Systems, Robot Software](<https://jobs.ashbyhq.com/wayve/7706d2b1-2d19-4b88-b1ac-845e7ef17f3c?utm_source=github>) | Sunnyvale, California USA | $200,000 to $250,000 | 2026-11-19 |
-| Torc Robotics | [Autonomy Software Integration Engineer II](<https://job-boards.greenhouse.io/torcrobotics/jobs/8945038002?utm_source=github>) | Fort Worth, Texas | $139,000 to $166,800 | 2026-11-19 |
-| Picogrid | [Bolt-On Autonomy Engineering Lead](<https://jobs.ashbyhq.com/picogrid/e5555c47-c0b2-4de0-ae63-a9470019dcda?utm_source=github>) | El Segundo, CA | $200,000 to $280,000 | 2026-11-19 |
-| Rocket Lab Corporation | [Principal Flight Software Engineer](<https://job-boards.greenhouse.io/rocketlab/jobs/8204047003?utm_source=github>) | Littleton, CO | $150,000 to $225,000 | 2026-11-19 |
-| Rocket Lab Corporation | [Senior Flight Software Engineer II](<https://job-boards.greenhouse.io/rocketlab/jobs/8204049003?utm_source=github>) | Littleton, CO | $131,000 to $190,000 | 2026-11-19 |
-| Astera Labs | [Principal Firmware Engineer (PCIe)](<https://job-boards.greenhouse.io/asteralabs/jobs/4756285005?utm_source=github>) | San Jose, California, United States | $185,000 to $240,000 | 2026-11-19 |

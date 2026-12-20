@@ -117,5 +117,3 @@
 | Lovable | [Senior Security Engineer, Cloud](<https://jobs.ashbyhq.com/lovable/6cda61dd-7c40-453e-9f75-7fd199c06f02?utm_source=github>) | Stockholm |  | 2026-11-23 |
 | Coupang Internal | [Staff Security Architect](<https://boards.greenhouse.io/coupanginternal/jobs/8336135?gh_jid=8336135&amp;utm_source=github>) | Bengaluru |  | 2026-11-23 |
 | Ashby | [Senior Security Engineer - Corporate Security](<https://jobs.ashbyhq.com/Ashby/e1032adf-e8ac-4285-ac91-cdadcdf4e7c6?utm_source=github>) | Remote - European Union / United Kingdom |  | 2026-11-20 |
-| Axi | [Senior Security Engineer](<https://job-boards.greenhouse.io/axicorpfinancialservicesptyltd/jobs/5295914007?utm_source=github>) | Bangalore, India |  | 2026-11-19 |
-| DeepIntent | [Senior Software Engineer, Security](<https://job-boards.greenhouse.io/deepintent/jobs/6265124004?utm_source=github>) | Pune, India |  | 2026-11-19 |

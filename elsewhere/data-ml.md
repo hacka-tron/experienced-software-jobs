@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Clera | [Founding Engineer (Full-Stack/AI)](<https://jobs.ashbyhq.com/Clera/45011361-e049-4a5d-b279-653c4c2d936f?utm_source=github>) | Munich |  | 2026-12-19 |
 | Qube Research &amp; Technologies | [Machine Learning Research Scientist](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8990584002?utm_source=github>) | London |  | 2026-12-19 |
 | Gen Digital | [Senior Principle MLOps Engineer](<https://jobs.ashbyhq.com/gen-digital/28f5e139-8444-42e9-93bd-0d877d4e5c8f?utm_source=github>) | MYS - Kuala Lumpur |  | 2026-12-19 |
 | Grailbio | [Staff Software Development Engineer - Enterprise AI Platform #5069](<https://jobs.lever.co/grailbio/42cb139f-e35c-4fd9-a134-c59854ca9db1?utm_source=github>) | London, UK |  | 2026-12-19 |
@@ -91,7 +92,6 @@
 | Xero | [Senior Engineer - AI Platform](<https://jobs.ashbyhq.com/xero/c76dedbe-8de2-40ff-895a-fd34ebf3a855?utm_source=github>) | AU: Melbourne: (260 Burwood Rd) |  | 2026-12-13 |
 | Hinge Health | [Senior AI Scientist](<https://jobs.ashbyhq.com/hinge-health/079f06a3-e524-4aad-8420-4f6cc84c176a?utm_source=github>) | Montreal |  | 2026-12-13 |
 | Clera | [Software Engineer, Voice AI / Backend](<https://jobs.ashbyhq.com/Clera/b16be2e1-17f7-4392-92cc-c22ecf854e56?utm_source=github>) | Berlin |  | 2026-12-13 |
-| Clera | [Founding AI Engineer](<https://jobs.ashbyhq.com/Clera/1aa33133-1243-432f-b41c-ad50c61b2ea7?utm_source=github>) | Berlin |  | 2026-12-13 |
 | Cohere Health | [Sr. Applied Scientist](<https://job-boards.greenhouse.io/coherehealth/jobs/8232388003?utm_source=github>) | Hyderabad, Telangana, India |  | 2026-12-12 |
 | Scale army careers | [AI-Native Full-Stack Developer](<https://jobs.ashbyhq.com/Scale%20Army%20Careers/f920dd2b-7418-49e6-9142-437f777eebee?utm_source=github>) | Egypt / Argentina / Nigeria |  | 2026-12-11 |
 | Scale army careers | [Senior AI Engineer - Resource Navigation &amp; Agent Systems](<https://jobs.ashbyhq.com/Scale%20Army%20Careers/1d613d92-a3db-4ad8-8814-81e08fc6571f?utm_source=github>) | Egypt / Argentina / Nigeria |  | 2026-12-11 |
@@ -255,11 +255,3 @@
 | Welcome to the Jungle | [CDI - Senior AI Engineer - Paris](<https://job-boards.greenhouse.io/artefactjobs/jobs/8956073002?utm_source=github>) | 9th arrondissement of Paris, 75009, Paris, France |  | 2026-11-20 |
 | LinkedIn Job Wrapping | [CDI - Senior AI Engineer - Paris](<https://job-boards.greenhouse.io/artefactlinkedin/jobs/8956072002?utm_source=github>) | 9th arrondissement of Paris, 75009, Paris, France |  | 2026-11-20 |
 | Emergence AI | [Senior AI Engineer](<https://job-boards.greenhouse.io/emergenceai/jobs/4514510009?utm_source=github>) | Bengaluru, India |  | 2026-11-20 |
-| Welcome to the Jungle | [AI Applied Engineering – Platform Engineer Manager](<https://job-boards.greenhouse.io/artefactjobs/jobs/8953306002?utm_source=github>) | 9th arrondissement of Paris, 75009, Paris, France |  | 2026-11-19 |
-| LinkedIn Job Wrapping | [AI Applied Engineering – Platform Engineer Manager](<https://job-boards.greenhouse.io/artefactlinkedin/jobs/8953300002?utm_source=github>) | 9th arrondissement of Paris, 75009, Paris, France |  | 2026-11-19 |
-| Artefact | [Context &amp; Analytics Engineer](<https://job-boards.greenhouse.io/artefact/jobs/8951571002?utm_source=github>) | 9th arrondissement of Paris, 75009, Paris, France |  | 2026-11-19 |
-| Welcome to the Jungle | [CDI - Senior Context &amp; Analytics Engineer - Paris](<https://job-boards.greenhouse.io/artefactjobs/jobs/8952111002?utm_source=github>) | 9th arrondissement of Paris, 75009, Paris, France |  | 2026-11-19 |
-| LinkedIn Job Wrapping | [CDI - Senior Context &amp; Analytics Engineer - Paris](<https://job-boards.greenhouse.io/artefactlinkedin/jobs/8952109002?utm_source=github>) | 9th arrondissement of Paris, 75009, Paris, France |  | 2026-11-19 |
-| Mythic | [Principal Deep ISP AI/ML Engineer: Sensors](<https://jobs.lever.co/mythic-ai.com/07a9017f-3261-41bc-b183-88ef2cfadec5?utm_source=github>) | Israel |  | 2026-11-19 |
-| Intellishore | [Senior AI Product Engineer](<https://job-boards.greenhouse.io/intellishoredk/jobs/8204889003?utm_source=github>) | Zürich |  | 2026-11-19 |
-| DeepIntent | [AI/ML Engineer](<https://job-boards.greenhouse.io/deepintent/jobs/6263851004?utm_source=github>) | Pune, India |  | 2026-11-19 |

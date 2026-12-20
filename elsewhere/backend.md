@@ -4,17 +4,18 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Xero | [Senior Software Engineer, Data-In](<https://jobs.ashbyhq.com/xero/782f66b8-4b24-4c50-b9e5-16684e5956ab?utm_source=github>) | CAN: Vancouver (333 Seymour St) |  | 2026-12-19 |
+| Xero | [Senior Software Engineer - Reporting &amp; Insights](<https://jobs.ashbyhq.com/xero/c182a8b2-d16c-49e8-83b5-986dcf924e12?utm_source=github>) | CAN: Vancouver (333 Seymour St) |  | 2026-12-19 |
+| Xero | [Senior Software Engineer](<https://jobs.ashbyhq.com/xero/5898f73b-3063-41ef-a38f-3c8b3db4cbf4?utm_source=github>) | CAN: Vancouver (333 Seymour St) |  | 2026-12-19 |
+| Egen | [Lead Python Developer ( GCP)](<https://jobs.lever.co/egen/caac82de-cfba-4018-824c-1ef13dece705?utm_source=github>) | Hyderabad |  | 2026-12-19 |
 | Superhuman platform inc | [Product Engineer, Fullstack](<https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/2d8ec59e-d1aa-4841-8eb4-98a5a9dab1af?utm_source=github>) | Hub - Toronto |  | 2026-12-18 |
 | Mattermost | [Senior Software Engineer, GTM Engineering](<https://job-boards.greenhouse.io/mattermost/jobs/5515856008?utm_source=github>) | Ontario, Canada |  | 2026-12-18 |
 | Spin | [IC3 - Software Engineer Backend](<https://job-boards.greenhouse.io/spin/jobs/4765484005?utm_source=github>) | México |  | 2026-12-18 |
 | Zapier | [Sr. Backend Engineer](<https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8?utm_source=github>) | India |  | 2026-12-18 |
-| Xero | [Senior Software Engineer](<https://jobs.ashbyhq.com/xero/5898f73b-3063-41ef-a38f-3c8b3db4cbf4?utm_source=github>) | CAN: Vancouver (333 Seymour St) |  | 2026-12-18 |
 | Oscilar | [Senior Software Engineer - Backend (India)](<https://jobs.ashbyhq.com/oscilar/faf61d88-4f89-4023-bb61-bbbd4cdcf780?utm_source=github>) | Remote - India |  | 2026-12-18 |
 | Xona Space | [Backend Software Developer](<https://jobs.ashbyhq.com/xona-space/ff2f2b99-9e25-45c2-b650-fd2ee5cd0672?utm_source=github>) | Montreal, Canada |  | 2026-12-18 |
 | Affirm | [Senior Software Engineer, Backend (Code Standards)](<https://job-boards.greenhouse.io/affirm/jobs/8230080003?utm_source=github>) | Remote Canada |  | 2026-12-18 |
-| Xero | [Senior Software Engineer - Reporting &amp; Insights](<https://jobs.ashbyhq.com/xero/c182a8b2-d16c-49e8-83b5-986dcf924e12?utm_source=github>) | CAN: Vancouver (333 Seymour St) |  | 2026-12-18 |
 | EarnIn | [Senior Software Engineer](<https://job-boards.greenhouse.io/earnin/jobs/8498601?utm_source=github>) | Bengaluru, India |  | 2026-12-18 |
-| Xero | [Senior Software Engineer, Data-In](<https://jobs.ashbyhq.com/xero/782f66b8-4b24-4c50-b9e5-16684e5956ab?utm_source=github>) | CAN: Vancouver (333 Seymour St) |  | 2026-12-18 |
 | Twilio | [Software Engineer (L2) Supernetwork](<https://job-boards.greenhouse.io/twilio/jobs/8494651?utm_source=github>) | Remote - Estonia |  | 2026-12-18 |
 | Resend | [Software Engineer](<https://jobs.ashbyhq.com/resend/4b01be56-1d0e-4ca0-9b49-2dfafeeb5617?utm_source=github>) | Europe | $140,000 to $200,000 | 2026-12-18 |
 | Mistral AI | [Applied AI, Senior/Staff Forward Deployed Machine Learning Engineer - Toronto](<https://jobs.ashbyhq.com/mistral.ai/c6bd7235-a82f-410c-abe4-50acb9f83bd2?utm_source=github>) | Toronto |  | 2026-12-18 |
@@ -25,6 +26,8 @@
 | Nabla | [Senior back-end engineer](<https://jobs.ashbyhq.com/nabla/0a9c916b-52dc-4f1f-8fcc-b07816429a48?utm_source=github>) | Paris office |  | 2026-12-18 |
 | The Trade Desk | [Senior Software Engineer - DataProc](<https://job-boards.greenhouse.io/thetradedesk/jobs/5331100007?utm_source=github>) | London |  | 2026-12-18 |
 | The Exploration Company | [Senior Full Stack Engineer](<https://jobs.ashbyhq.com/the-exploration-company/acab705c-f6a9-4537-bc95-0b9d2acff642?utm_source=github>) | Bordeaux, France |  | 2026-12-18 |
+| 8th Light | [Principal Software Engineer (Hybrid)](<https://job-boards.greenhouse.io/8thlightrebuild/jobs/8238603003?utm_source=github>) | London, England, United Kingdom |  | 2026-12-18 |
+| 8th Light | [Lead Software Engineer (Hybrid)](<https://job-boards.greenhouse.io/8thlightrebuild/jobs/8238602003?utm_source=github>) | London, England, United Kingdom |  | 2026-12-18 |
 | Truelogic | [Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - LATAM](<https://jobs.ashbyhq.com/truelogic/943e2781-8670-4038-a653-6fd3b336be24?utm_source=github>) | LatAm |  | 2026-12-18 |
 | DEPT® | [Senior Software Engineer](<https://job-boards.greenhouse.io/dept/jobs/8500450?utm_source=github>) | Croatia / United Kingdom |  | 2026-12-18 |
 | Uipath | [Senior Software Engineer](<https://jobs.ashbyhq.com/uipath/29457535-d1ac-4ecd-b5d5-c5448a6da1b1?utm_source=github>) | Bucharest / Bangalore |  | 2026-12-18 |
@@ -90,7 +93,6 @@
 | Zscaler | [Sr. Staff Software Development Engineer](<https://job-boards.greenhouse.io/zscaler/jobs/5298611007?utm_source=github>) | Singapore, SGP / Bangalore, IND |  | 2026-12-15 |
 | Skylo | [Senior Software Engineer, Network Intelligence](<https://jobs.ashbyhq.com/skylo/fbd512b6-17c0-452c-86dd-afdc38d1d341?utm_source=github>) | Bangalore, India |  | 2026-12-15 |
 | Qube Research &amp; Technologies | [Quantitative Developer - C++](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8986581002?utm_source=github>) | London |  | 2026-12-15 |
-| Razorpay Software Private Limited | [Lead Software Development Engineer](<https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764674005?utm_source=github>) | Bengaluru |  | 2026-12-15 |
 | Opengov | [Sr. Software Engineer (Full Stack)](<https://jobs.ashbyhq.com/opengov/014e94e9-6d67-47f4-aa89-5661cab5ee56?utm_source=github>) | India / Pune |  | 2026-12-15 |
 | Point72 | [Software Engineer, Trading And Compliance Technology](<https://boards.greenhouse.io/point72/jobs/8415878002?gh_jid=8415878002&amp;utm_source=github>) | Warsaw |  | 2026-12-15 |
 | Patrianna | [AI Full Stack Engineer](<https://jobs.ashbyhq.com/patrianna/6c4bc413-fd91-49a7-8886-c53ce23decd9?utm_source=github>) | Poland / Georgia / Bulgaria and 2 more |  | 2026-12-15 |
@@ -393,29 +395,3 @@
 | Everpure | [Member of Technical staff, Backend (Product Security)](<https://job-boards.greenhouse.io/purestorage/jobs/8382538?utm_source=github>) | Bangalore, India |  | 2026-11-20 |
 | HighLevel | [Lead Engineer Fullstack (Affiliate Manager &amp; Loyalty Program)](<https://jobs.lever.co/gohighlevel/13731bd7-f2e5-4017-a512-651edfc155c4?utm_source=github>) | India |  | 2026-11-20 |
 | Temus | [Full-Stack Engineer](<https://job-boards.greenhouse.io/temus/jobs/5490250008?utm_source=github>) | Singapore |  | 2026-11-20 |
-| Tech Holding | [Senior (or Lead) Software Engineer (Java, Spring Boot) &#124; GDL, MX](<https://job-boards.greenhouse.io/techholding/jobs/4756298005?utm_source=github>) | Guadalajara, Jalisco, Mexico |  | 2026-11-19 |
-| Nubank | [Lead Software Engineer - Mexico City](<https://jobs.ashbyhq.com/nubank/48037d52-16dc-4944-b045-d4e1a97136cc?utm_source=github>) | Ciudad de México |  | 2026-11-19 |
-| 1Password | [Senior Developer, Customer-Facing R&amp;D (Apono)](<https://jobs.ashbyhq.com/1password/db80d7f9-6359-44e3-ab63-ab37b647f029?utm_source=github>) | Tel Aviv, Israel |  | 2026-11-19 |
-| 1Password | [Staff Developer (Apono)](<https://jobs.ashbyhq.com/1password/334119cb-274f-4b74-931f-f04aa2475e2d?utm_source=github>) | Tel Aviv, Israel |  | 2026-11-19 |
-| 1Password | [Senior Developer (Apono)](<https://jobs.ashbyhq.com/1password/a9dff498-a28d-490a-9c04-d57e4df967b8?utm_source=github>) | Tel Aviv, Israel |  | 2026-11-19 |
-| Brillio 2 | [ThoughtSpot Developer - R01574048](<https://jobs.lever.co/brillio-2/838ed6e3-532d-4871-bcf9-a15313cede99?utm_source=github>) | Bangalore, Karnataka, India |  | 2026-11-19 |
-| SoundCloud | [Senior Backend Engineer - Media Streaming](<https://job-boards.greenhouse.io/soundcloud71/jobs/8952140002?utm_source=github>) | Berlin |  | 2026-11-19 |
-| Zuora | [Senior Software Engineer](<https://boards.greenhouse.io/zuora/jobs/8387886?gh_jid=8387886&amp;utm_source=github>) | Beijing Shi, China |  | 2026-11-19 |
-| Fanatics Commerce | [Senior Software Engineer(Backend)](<https://job-boards.greenhouse.io/fanaticscommerce/jobs/4480063009?utm_source=github>) | Hyderabad, India |  | 2026-11-19 |
-| Airwallex | [Senior Software Engineer, Airi](<https://jobs.ashbyhq.com/airwallex/7a0f1270-e18a-41c0-b5fc-8efee5d11926?utm_source=github>) | UK - London |  | 2026-11-19 |
-| Everpure | [System Software Engineer (Golang/Java)](<https://job-boards.greenhouse.io/purestorage/jobs/8402414?utm_source=github>) | Prague, Czech Republic |  | 2026-11-19 |
-| Everpure | [Backend Engineer, Secrets Management (C++/Java)](<https://job-boards.greenhouse.io/purestorage/jobs/8402288?utm_source=github>) | Prague, Czech Republic |  | 2026-11-19 |
-| Kraken | [Software Engineer II - Rust - Pro](<https://jobs.ashbyhq.com/kraken.com/225dd840-3938-4fe4-84cd-cca280efafc2?utm_source=github>) | Brazil / Peru / Sweden and 14 more |  | 2026-11-19 |
-| Affirm | [Software Engineer II, Full stack (Open Banking)](<https://job-boards.greenhouse.io/affirm/jobs/8197543003?utm_source=github>) | Remote UK |  | 2026-11-19 |
-| Everpure | [Java Software Engineer](<https://job-boards.greenhouse.io/purestorage/jobs/8378714?utm_source=github>) | Prague, Czech Republic |  | 2026-11-19 |
-| The Trade Desk | [Software Engineer II, DataProc](<https://job-boards.greenhouse.io/thetradedesk/jobs/5301677007?utm_source=github>) | London |  | 2026-11-19 |
-| Addepar | [Sr. Software Engineer, Full Stack (EDI)](<https://job-boards.greenhouse.io/addepar1/jobs/8951136002?utm_source=github>) | Edinburgh, UK |  | 2026-11-19 |
-| Capco | [Java Engineer - Enterprise Data Platform](<https://job-boards.greenhouse.io/capco/jobs/8401843?utm_source=github>) | Poland - Cracow |  | 2026-11-19 |
-| Coderio | [Sr Backend &amp; Platform Engineer](<https://jobs.lever.co/coderio/b23321f2-5418-4cec-a273-4a49a7d1abd0?utm_source=github>) | Argentina |  | 2026-11-19 |
-| Robinhood | [Software Engineer, Trust &amp; Safety](<https://boards.greenhouse.io/robinhood/jobs/8383140?t=gh_src=&amp;gh_jid=8383140&amp;utm_source=github>) | London, UK |  | 2026-11-19 |
-| Mimica | [Senior/Lead Python Engineer](<https://jobs.ashbyhq.com/mimica/41660ce4-c2b6-4632-9015-ab0f64bc8021?utm_source=github>) | Remote Anywhere |  | 2026-11-19 |
-| Doxel | [Full Stack Software Engineer, India](<https://jobs.lever.co/doxel/7f6b2263-f6f3-4c85-8bbf-6238bc017e5c?utm_source=github>) | Bengaluru, Karnataka |  | 2026-11-19 |
-| Mozilla | [Staff Software Engineer, Windows/Enterprise](<https://job-boards.greenhouse.io/mozilla/jobs/8395647?utm_source=github>) | Remote Spain / Remote Netherlands / Remote Sweden and 4 more |  | 2026-11-19 |
-| Orderful | [Senior Software Engineer](<https://jobs.ashbyhq.com/orderful/cdf74e0a-15c6-46ae-ad0d-4a78d3cb2565?utm_source=github>) | Canada |  | 2026-11-19 |
-| 42dot | [Data Engineer (Data Governance &amp; Analytics)](<https://jobs.ashbyhq.com/42dot/70c5a672-9bd9-4195-a305-245b578a35dc?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-11-19 |
-| Re-Leased | [Senior Software Engineer](<https://job-boards.greenhouse.io/released/jobs/8208917003?utm_source=github>) | New Zealand |  | 2026-11-19 |

@@ -81,6 +81,3 @@
 | Ekohealth | [Senior Firmware QA Engineer](<https://jobs.lever.co/ekohealth/31649e44-cdf5-4976-8c5c-f9843977e3cd?utm_source=github>) | Emeryville, CA | $136,000 to $152,400 | 2026-11-20 |
 | Capco | [Quality Assurance Analyst](<https://job-boards.greenhouse.io/capco/jobs/8406201?utm_source=github>) | US - Dallas |  | 2026-11-20 |
 | Helion | [Senior Systems Performance Engineer](<https://jobs.ashbyhq.com/helion/962980a9-d166-495d-92c3-4a74b5c33476?utm_source=github>) | Everett, WA | $182,000 to $214,000 | 2026-11-20 |
-| TTC Global | [QA Engineer](<https://job-boards.greenhouse.io/ttcglobal/jobs/8952540002?utm_source=github>) | United States | $124,800 to $156,000 | 2026-11-19 |
-| Monster Energy | [Quality Assurance Analyst](<https://job-boards.greenhouse.io/monsterenergy/jobs/4510824009?utm_source=github>) | USA - Corona, CA | $86,250 to $115,000 | 2026-11-19 |
-| LeoLabs, Inc. | [Quality Assurance Automation Engineer](<https://job-boards.greenhouse.io/leolabsinc/jobs/4514019009?utm_source=github>) | Remote (U.S.) |  | 2026-11-19 |

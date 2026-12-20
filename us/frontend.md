@@ -17,7 +17,7 @@
 | Fanatics Collectibles | [Staff Frontend Engineer, Platform (Remote)](<https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4508436009?utm_source=github>) | Los Angeles, CA, United States | $171,760 to $215,000 | 2026-12-15 |
 | Union Tech | [UI/UX Product Design Engineer](<https://jobs.ashbyhq.com/union-tech/da3a533b-cb62-405a-9b93-83c765331140?utm_source=github>) | Dallas, TX |  | 2026-12-14 |
 | Outset | [Frontend Software Engineer](<https://jobs.ashbyhq.com/outset/9aa84548-cab6-44b2-8bed-2627f234262f?utm_source=github>) | San Francisco | $160,000 to $300,000 | 2026-12-14 |
-| GRVTY | [Web Developer](<https://job-boards.greenhouse.io/grvty/jobs/4551287009?utm_source=github>) | Tysons, Virginia, United States / McLean, Virginia, United States | $150,000 to $250,000 | 2026-12-14 |
+| GRVTY | [Web Developer](<https://job-boards.greenhouse.io/grvty/jobs/4551287009?utm_source=github>) | Tysons, Virginia, United States | $150,000 to $250,000 | 2026-12-14 |
 | Perk | [Senior Frontend Software Engineer](<https://jobs.ashbyhq.com/Perk/fd3ebc30-90fc-4eb5-a58a-2516c1f1b073?utm_source=github>) | Boston | $140,000 to $185,000 | 2026-12-14 |
 | Clera | [Senior Front-end Engineer](<https://jobs.ashbyhq.com/Clera/398311b7-592a-41ae-b18f-024c82935e9d?utm_source=github>) | remote | $100,000 | 2026-12-13 |
 | Censys | [Senior Staff Frontend Engineer](<https://job-boards.greenhouse.io/censys/jobs/8983324002?utm_source=github>) | Remote (US/Canada) | $225,000 to $260,000 | 2026-12-11 |
@@ -25,7 +25,6 @@
 | CallRail | [Web Developer](<https://job-boards.greenhouse.io/callrail/jobs/8476555?utm_source=github>) | Atlanta, GA (Hybrid) |  | 2026-12-11 |
 | Arizent | [Front-End Product Engineer (Developer / UX Engineer)](<https://jobs.ashbyhq.com/arizent/6e0b1349-c994-4b50-b55d-b113bcd26564?utm_source=github>) | new york | $110,000 to $115,000 | 2026-12-10 |
 | Core One | [Front End Developer](<https://job-boards.greenhouse.io/coreone/jobs/8977228002?utm_source=github>) | McLean, VA | $160,000 to $210,000 | 2026-12-10 |
-| Fanatics Collectibles | [Senior Web Engineer (Remote)](<https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4537472009?utm_source=github>) | Dallas, TX, United States / Los Angeles, CA, United States / New York, NY, United States and 2 more | $140,000 to $170,000 | 2026-12-10 |
 | The New York Times | [Lead Front-End Engineer](<https://job-boards.greenhouse.io/thenewyorktimes/jobs/4761328005?utm_source=github>) | New York, NY | $132,000 to $146,000 | 2026-12-07 |
 | Forward | [UI Engineer](<https://job-boards.greenhouse.io/forwardnetworks/jobs/8223929003?utm_source=github>) | Santa Clara | $180,000 to $200,000 | 2026-12-07 |
 | Anthropic | [Frontend Chip Design Engineer](<https://job-boards.greenhouse.io/anthropic/jobs/5500970008?utm_source=github>) | San Francisco, CA | $405,000 to $485,000 | 2026-12-04 |
@@ -61,10 +60,3 @@
 | WorkOS | [Design Engineer, Web](<https://jobs.ashbyhq.com/workos/7514f6d4-4408-484b-90f7-450b2deeccee?utm_source=github>) | United States &amp; Canada | $170,000 to $220,000 | 2026-11-20 |
 | Baseten | [Web Engineer](<https://jobs.ashbyhq.com/baseten/8a989ccd-57d6-4015-bf79-2b28444e1e85?utm_source=github>) | San Francisco / New York | $200,000 to $240,000 | 2026-11-20 |
 | Kira | [Software Engineer (Frontend Focus)](<https://jobs.ashbyhq.com/kira/dcda6f09-1818-43e2-b2f5-e24d116339a8?utm_source=github>) | New York / San Francisco | $165,000 to $195,000 | 2026-11-20 |
-| Plenful | [Staff Frontend UX Platform Engineer](<https://jobs.ashbyhq.com/plenful/7b2336f9-c3ba-4b16-a39e-d8e56df1e6ce?utm_source=github>) | San Francisco, CA / Seattle, WA | $168,000 to $237,500 | 2026-11-19 |
-| Mercor | [Member of Technical Staff, Annotation UI](<https://jobs.ashbyhq.com/mercor/c684bdad-93b0-4811-82e5-926457db2daa?utm_source=github>) | San Francisco | $250,000 to $400,000 | 2026-11-19 |
-| Bluelightconsulting | [Senior Laravel Developer + React - Latin America, Remote](<https://jobs.lever.co/bluelightconsulting/fbecd395-456b-40a2-a361-4fdb03bf58ac?utm_source=github>) | Mexicali, Baja California, Mexico |  | 2026-11-19 |
-| Bluelightconsulting | [Senior Laravel Developer + React - Remote, Latin America](<https://jobs.lever.co/bluelightconsulting/e271dbad-7c8c-45ae-84f9-379d78879e10?utm_source=github>) | Mexicali, Baja California, Mexico |  | 2026-11-19 |
-| Accenture Federal Services | [Lead Front End Engineer](<https://boards.greenhouse.io/accenturefederalservices/jobs/4730148006?gh_jid=4730148006&amp;utm_source=github>) | Washington, DC | $109,500 to $224,200 | 2026-11-19 |
-| Netboxlabs | [Senior Frontend Engineer, Foundations](<https://jobs.ashbyhq.com/netboxlabs/b3d5c604-74c9-4e9b-87ca-a63637c535f3?utm_source=github>) | US Remote | $85,000 to $195,000 | 2026-11-19 |
-| Comfy Org | [Senior Software Engineer, Frontend](<https://jobs.ashbyhq.com/comfy-org/c3e0584d-5490-491f-aae4-b5922ef63fd2?utm_source=github>) | San Francisco | $200,000 to $240,000 | 2026-11-19 |

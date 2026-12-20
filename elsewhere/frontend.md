@@ -36,6 +36,3 @@
 | Legion | [Frontend Engineer](<https://job-boards.greenhouse.io/legion/jobs/8046897003?utm_source=github>) | Hybrid, Bucharest, Romania |  | 2026-11-24 |
 | Uipath | [Senior Software Engineer- UI Automation](<https://jobs.ashbyhq.com/uipath/92db530d-7c96-4ef0-8d22-cb59b01179bf?utm_source=github>) | Bucharest |  | 2026-11-23 |
 | Doxel | [Software Engineer Frontend, India](<https://jobs.lever.co/doxel/c007d574-006b-475d-a9ee-7ddc07ad1fc7?utm_source=github>) | Bengaluru, Karnataka |  | 2026-11-21 |
-| Bluelightconsulting | [Senior Laravel Developer + React - Latin America, Remote](<https://jobs.lever.co/bluelightconsulting/85dad95b-da0d-4d41-ad5a-610bf50a45dd?utm_source=github>) | Santa Cruz, Bolivia / Masaya, Nicaragua / Granada, Nicaragua and 97 more |  | 2026-11-19 |
-| Bluelightconsulting | [Senior Laravel Developer + React - Remote, Latin America](<https://jobs.lever.co/bluelightconsulting/49e23992-2c26-4534-bed3-6c62fa8bea5f?utm_source=github>) | Santa Cruz, Bolivia / Masaya, Nicaragua / Granada, Nicaragua and 97 more |  | 2026-11-19 |
-| Peec | [Senior Frontend Engineer](<https://jobs.ashbyhq.com/peec/6b91aeeb-f051-4f48-8d16-44d3f0a6f186?utm_source=github>) | Berlin |  | 2026-11-19 |

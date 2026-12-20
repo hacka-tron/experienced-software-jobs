@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Clera | [Senior Mobile Engineer](<https://jobs.ashbyhq.com/Clera/28be9874-f93e-45f5-a2c4-1c6ec24fc82e?utm_source=github>) | remote | $120,000 | 2026-12-19 |
 | CentralReach | [Senior Software Engineer (Mobile)](<https://job-boards.greenhouse.io/centralreach/jobs/4557466009?utm_source=github>) | Remote - US | $160,000 to $180,000 | 2026-12-17 |
 | Fanatics Inc. | [Senior Software Engineer - Mobile/Kotlin](<https://job-boards.greenhouse.io/fanaticsinc/jobs/4558004009?utm_source=github>) | New York, NY, United States | $121,000 to $200,000 | 2026-12-17 |
 | Fanatics Betting &amp; Gaming | [Senior Software Engineer - Mobile/Kotlin REMOTE](<https://job-boards.greenhouse.io/fanaticsfbg/jobs/4555442009?utm_source=github>) | New York, NY, United States | $121,000 to $200,000 | 2026-12-17 |
@@ -20,7 +21,6 @@
 | Robinhood | [Android Engineer, Crypto Core Trading](<https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&amp;gh_jid=8477674&amp;utm_source=github>) | Menlo Park, CA | $128,000 to $150,000 | 2026-12-14 |
 | Robinhood | [iOS Engineer II, Government Products](<https://boards.greenhouse.io/robinhood/jobs/8477846?t=gh_src=&amp;gh_jid=8477846&amp;utm_source=github>) | Menlo Park, CA | $166,000 to $195,000 | 2026-12-14 |
 | Mirage | [Software Engineer, iOS](<https://jobs.ashbyhq.com/mirage/ae1d4c72-7e9a-491b-bc8b-babffe19f48a?utm_source=github>) | Union Square, New York City | $175,000 to $300,000 | 2026-12-14 |
-| Clera | [Senior Mobile Engineer](<https://jobs.ashbyhq.com/Clera/a41143de-0d5c-4b7b-ab3d-37204bc5034a?utm_source=github>) | remote |  | 2026-12-12 |
 | Beaconai | [Software Engineer, iOS/Mobile](<https://jobs.ashbyhq.com/beaconai/6d770e63-7839-4116-8258-b61cbe32544d?utm_source=github>) | San Carlos - Hybrid | $135,000 to $168,000 | 2026-12-12 |
 | Beaconai | [Senior Software Engineer, iOS/Mobile](<https://jobs.ashbyhq.com/beaconai/411cd030-7db3-4327-ae39-ecfe40fefcd3?utm_source=github>) | San Carlos - Hybrid | $173,000 to $215,000 | 2026-12-12 |
 | Beaconai | [Staff Software Engineer, iOS/Mobile](<https://jobs.ashbyhq.com/beaconai/40521292-7222-4b18-96f0-2ff4e87c5897?utm_source=github>) | San Carlos - Hybrid | $215,000 to $235,000 | 2026-12-12 |
@@ -55,9 +55,3 @@
 | onX | [Senior Android Engineer - Offroad](<https://job-boards.greenhouse.io/onxmaps/jobs/4730737006?utm_source=github>) | Austin, Texas, United States / Bozeman, Montana, United States / Denver, Colorado, United States and 6 more | $146,000 to $182,000 | 2026-11-20 |
 | Grindr llc | [Staff Software Engineer, Android](<https://jobs.ashbyhq.com/Grindr%20LLC/0ad0276e-220e-4005-8cb7-80238723c003?utm_source=github>) | Palo Alto | $190,000 to $254,000 | 2026-11-20 |
 | Scout Motors | [Sr. Software Engineer (Android)-Digital Products](<https://job-boards.greenhouse.io/scoutmotors/jobs/5300760007?utm_source=github>) | San Ramon, California, United States / Charlotte, North Carolina, United States | $154,000 to $187,000 | 2026-11-20 |
-| Verkada | [Senior iOS Engineer](<https://job-boards.greenhouse.io/verkada/jobs/5302088007?utm_source=github>) | San Mateo, CA United States | $150,000 to $260,000 | 2026-11-19 |
-| Too Lost | [Android Developer (Remote)](<https://jobs.lever.co/too-lost/ce35256c-feb3-4f2f-ad31-b722fe9150ab?utm_source=github>) | California |  | 2026-11-19 |
-| Maintainx | [Senior Principal Software Developer, Mobile Platform](<https://jobs.ashbyhq.com/maintainx/071b3101-a3f0-4dca-b180-4874fac6b1f5?utm_source=github>) | San Francisco | $190,000 to $300,000 | 2026-11-19 |
-| Too Lost | [Android Developer](<https://jobs.lever.co/too-lost/f6ee5961-7d55-425d-be19-518ac6cf23e8?utm_source=github>) | Los Angeles | $125,000 to $155,000 | 2026-11-19 |
-| Too Lost | [iOS Developer (Remote)](<https://jobs.lever.co/too-lost/b0735213-4f16-4a7b-8927-15278c313a85?utm_source=github>) | California |  | 2026-11-19 |
-| Too Lost | [iOS Developer](<https://jobs.lever.co/too-lost/87bb7eec-e757-440e-9932-6d265c358c76?utm_source=github>) | Los Angeles | $125,000 to $155,000 | 2026-11-19 |

@@ -22,7 +22,3 @@
 | Span | [Mobile Engineer](<https://jobs.ashbyhq.com/span/f881172d-44c8-4629-ad74-0bada9554620?utm_source=github>) | Bengaluru |  | 2026-11-25 |
 | Patrianna | [Staff Mobile Native Engineer](<https://jobs.ashbyhq.com/patrianna/3074ac57-398e-4931-b95a-9de8a9d0f259?utm_source=github>) | Poland / Georgia / Bulgaria and 1 more |  | 2026-11-25 |
 | Patrianna | [Lead React Native Engineer](<https://jobs.ashbyhq.com/patrianna/ebbdbeff-4cb6-4e44-88cd-039d61e5a774?utm_source=github>) | Poland / Georgia / Bulgaria and 1 more |  | 2026-11-24 |
-| Too Lost | [Android Developer (Iceland)](<https://jobs.lever.co/too-lost/4fe2aa4b-31ee-4ec0-b7f0-e4ce820d114c?utm_source=github>) | Reykjavik |  | 2026-11-19 |
-| Too Lost | [iOS Developer (Iceland)](<https://jobs.lever.co/too-lost/63cdb128-5d25-43d3-b4d5-0d77867ab107?utm_source=github>) | Reykjavik |  | 2026-11-19 |
-| Eightsleep | [Android Mobile Software Engineer (Milan)](<https://jobs.ashbyhq.com/eightsleep/8cac7e1b-99ce-46da-8d2a-a0eac5831ecd?utm_source=github>) | Milan / Italy |  | 2026-11-19 |
-| Gen Digital | [Principal Software Engineer - Mobile](<https://jobs.ashbyhq.com/gen-digital/949fbc77-bcdb-4a21-aefc-140ff8aa1dc3?utm_source=github>) | CZE - Prague |  | 2026-11-19 |
