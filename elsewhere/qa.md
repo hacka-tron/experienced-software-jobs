@@ -58,4 +58,3 @@
 | Capco | [Senior Test Automation Engineer](<https://job-boards.greenhouse.io/capco/jobs/8411472?utm_source=github>) | Poland - Cracow |  | 2026-11-23 |
 | OneTrust | [Senior Quality Engineer - SDET](<https://job-boards.greenhouse.io/onetrust/jobs/8405036?utm_source=github>) | Bengaluru, India |  | 2026-11-23 |
 | ‎ConnectWise | [Software Test Engineer II-2](<https://job-boards.greenhouse.io/connectwise/jobs/4725592005?utm_source=github>) | Pune, IND |  | 2026-11-23 |
-| Allego | [QA Engineer](<https://job-boards.greenhouse.io/allego/jobs/4517650009?utm_source=github>) | Newcastle, UK - Remote |  | 2026-11-20 |

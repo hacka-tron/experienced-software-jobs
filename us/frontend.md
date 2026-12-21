@@ -51,12 +51,8 @@
 | Robinhood | [Software Engineer, Web, Government Products](<https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&amp;gh_jid=8355577&amp;utm_source=github>) | Menlo Park, CA / New York, NY | $166,000 to $195,000 | 2026-11-25 |
 | Adaptive Financial Consulting | [Senior Frontend Engineer (React) &#124; Contract &#124; New York City](<https://job-boards.greenhouse.io/adaptivefinancialconsulting/jobs/8401744?utm_source=github>) | New York | $187,200 to $228,800 | 2026-11-25 |
 | The Trade Desk | [Front-End Engineer II - Data Marketplace Experiences](<https://job-boards.greenhouse.io/thetradedesk/jobs/5294066007?utm_source=github>) | New York | $103,200 to $189,200 | 2026-11-24 |
-| Dev Technology | [M365 Front-end Developer, Web Publisher](<https://job-boards.greenhouse.io/devtechnology/jobs/8958794002?utm_source=github>) | Reston, VA | $75,000 to $110,000 | 2026-11-24 |
 | Gradial | [Staff Software Engineer, Web or Email Infrastructure](<https://job-boards.greenhouse.io/gradial/jobs/4519628009?utm_source=github>) | Seattle, WA | $175,000 to $265,000 | 2026-11-23 |
 | Redhorsecorp | [Web Developer](<https://jobs.lever.co/redhorsecorp/35b8d11f-837c-4f39-b103-1a389929df92?utm_source=github>) | Washington, DC | $180,000 to $200,000 | 2026-11-23 |
 | The Trade Desk | [Front-End Engineer II - Reporting](<https://job-boards.greenhouse.io/thetradedesk/jobs/5303374007?utm_source=github>) | Bellevue | $103,200 to $189,200 | 2026-11-23 |
 | Sardine | [Web SDK Engineer](<https://jobs.ashbyhq.com/sardine/192008b1-8041-441c-9182-ef90e03531af?utm_source=github>) | United States / Poland / Canada | $170,000 to $220,000 | 2026-11-23 |
 | Accenture Federal Services | [ServiceNow UI/UX Developer](<https://boards.greenhouse.io/accenturefederalservices/jobs/4707673006?gh_jid=4707673006&amp;utm_source=github>) | Herndon, VA | $100,200 to $203,400 | 2026-11-23 |
-| WorkOS | [Design Engineer, Web](<https://jobs.ashbyhq.com/workos/7514f6d4-4408-484b-90f7-450b2deeccee?utm_source=github>) | United States &amp; Canada | $170,000 to $220,000 | 2026-11-20 |
-| Baseten | [Web Engineer](<https://jobs.ashbyhq.com/baseten/8a989ccd-57d6-4015-bf79-2b28444e1e85?utm_source=github>) | San Francisco / New York | $200,000 to $240,000 | 2026-11-20 |
-| Kira | [Software Engineer (Frontend Focus)](<https://jobs.ashbyhq.com/kira/dcda6f09-1818-43e2-b2f5-e24d116339a8?utm_source=github>) | New York / San Francisco | $165,000 to $195,000 | 2026-11-20 |

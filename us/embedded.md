@@ -4,7 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
-| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-20 |
+| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-21 |
 | Voyager Technologies, Inc. | [Embedded Software Engineer – Launch Systems](<https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518781009?utm_source=github>) | Mojave, CA / Long Beach, CA / El Segundo, CA and 1 more | $101,000 to $202,000 | 2026-12-18 |
 | Varda Space Industries | [Senior Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8239284003?gh_jid=8239284003&amp;utm_source=github>) | El Segundo, California, United States | $140,333 to $179,314 | 2026-12-18 |
 | Varda Space Industries | [Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8239283003?gh_jid=8239283003&amp;utm_source=github>) | El Segundo, California, United States | $119,543 to $152,749 | 2026-12-18 |
@@ -22,7 +22,8 @@
 | Cfsenergy | [Embedded Software Engineer](<https://jobs.lever.co/cfsenergy/cf51c819-c886-469c-b7ce-ef235b6494b7?utm_source=github>) | Devens, MA | $107,000 to $160,000 | 2026-12-16 |
 | Formic | [Full Stack Software Engineer - Robotics](<https://job-boards.greenhouse.io/formic/jobs/4736745006?utm_source=github>) | Chicago, IL / Bolingbrook, IL | $140,000 to $165,000 | 2026-12-16 |
 | Antares | [Senior-Staff Controls Software Engineer](<https://jobs.ashbyhq.com/Antares/58a0d059-f569-47d8-9209-5b1695ef9a7a?utm_source=github>) | Los Angeles | $175,000 to $260,000 | 2026-12-16 |
-| Apex Technology Inc | [Senior Flight Software Engineer](<https://jobs.ashbyhq.com/apex-technology-inc/35aa168e-d00f-439a-80a7-745412201aaf?utm_source=github>) | Seattle, WA / Los Angeles | $205,000 to $300,000 | 2026-12-16 |
+| Apex Technology Inc | [Senior Software Engineer, Embedded](<https://jobs.ashbyhq.com/apex-technology-inc/083b0d8a-2fb3-41c6-a50c-d75cc05e48db?utm_source=github>) | Seattle, WA | $205,000 to $300,000 | 2026-12-16 |
+| Apex Technology Inc | [Senior Flight Software Engineer](<https://jobs.ashbyhq.com/apex-technology-inc/35aa168e-d00f-439a-80a7-745412201aaf?utm_source=github>) | Seattle, WA | $205,000 to $300,000 | 2026-12-16 |
 | Whisper Aero | [Senior Embedded Systems Engineer](<https://job-boards.greenhouse.io/whisperaero/jobs/5511877008?utm_source=github>) | Nashville, Tennessee, United States |  | 2026-12-15 |
 | Havocai | [Ground Vehicle Autonomy Integration Engineer](<https://jobs.ashbyhq.com/havocai/2c0229a0-d1f8-4a81-8d8d-ca4c7d05e2c8?utm_source=github>) | Austin | $150,000 to $215,000 | 2026-12-15 |
 | 42dot | [Sr. Staff Firmware Engineer](<https://jobs.ashbyhq.com/42dot/0526a425-cec6-45cf-bb4c-9dfa043b1f9f?utm_source=github>) | Sunnyvale, United States | $189,240 to $266,760 | 2026-12-15 |
@@ -109,6 +110,7 @@
 | Echo Neurotechnologies | [Firmware Engineer](<https://job-boards.greenhouse.io/echo/jobs/4523285009?utm_source=github>) | San Francisco, CA | $165,000 to $181,000 | 2026-11-30 |
 | Apex Technology Inc | [Senior Flight Software Engineer (TS Cleared)](<https://jobs.ashbyhq.com/apex-technology-inc/8f4c8b31-10f8-440d-815b-1ec028ba1081?utm_source=github>) | Los Angeles | $205,000 to $300,000 | 2026-11-27 |
 | Apex Technology Inc | [Flight Software Engineer](<https://jobs.ashbyhq.com/apex-technology-inc/4cabd6f4-8b6e-48cc-9554-5943c1df04bb?utm_source=github>) | Los Angeles / Seattle, WA | $140,000 to $200,000 | 2026-11-27 |
+| Apex Technology Inc | [Software Engineer, Embedded](<https://jobs.ashbyhq.com/apex-technology-inc/3fcb723d-da79-4b36-847b-541d613b19d5?utm_source=github>) | Los Angeles / Seattle, WA | $140,000 to $200,000 | 2026-11-27 |
 | SpaceX | [Software Engineer, Flight Software (Starship)](<https://boards.greenhouse.io/spacex/jobs/8963079002?gh_jid=8963079002&amp;utm_source=github>) | Cape Canaveral, FL / Hawthorne, CA / Starbase, TX |  | 2026-11-25 |
 | Anduril | [Flight Software Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5309020007?gh_jid=5309020007&amp;utm_source=github>) | Atlanta, Georgia, United States | $165,000 to $219,000 | 2026-11-25 |
 | Northwoodspace | [Senior Embedded Software Engineer](<https://jobs.ashbyhq.com/northwoodspace/2335ff09-1f4f-435c-ae6c-3b75eb2ffbdf?utm_source=github>) | Torrance, CA | $142,000 to $240,000 | 2026-11-25 |
@@ -128,6 +130,3 @@
 | Noda AI | [Senior Edge Autonomy Engineer](<https://jobs.ashbyhq.com/noda-ai/b1f9fd63-d3a1-42a9-aede-487a100faed3?utm_source=github>) | Austin |  | 2026-11-23 |
 | Aeva | [Principal Embedded Software Engineer](<https://jobs.lever.co/aeva/b852976f-c78c-4aaf-942a-58cd2e8a5d06?utm_source=github>) | Mountain View, CA | $181,300 to $245,300 | 2026-11-23 |
 | Verkada | [Senior Embedded Engineer - Intercom](<https://job-boards.greenhouse.io/verkada/jobs/5304458007?utm_source=github>) | San Mateo, CA United States | $200,000 to $300,000 | 2026-11-21 |
-| Span | [Embedded Linux Software Engineer, XFRA](<https://jobs.ashbyhq.com/span/188ca2dc-8d38-490e-9496-82d7f9d33f92?utm_source=github>) | San Francisco | $175,000 to $230,000 | 2026-11-20 |
-| Astera Labs | [Senior Firmware Engineer](<https://job-boards.greenhouse.io/asteralabs/jobs/4756283005?utm_source=github>) | San Jose, California, United States | $135,000 to $170,000 | 2026-11-20 |
-| BETA Technologies | [Senior Embedded Software Engineer, Airborne Software](<https://job-boards.greenhouse.io/betatechnologiesinc/jobs/4516119009?utm_source=github>) | South Burlington, Vermont, United States | $145,000 to $165,000 | 2026-11-20 |

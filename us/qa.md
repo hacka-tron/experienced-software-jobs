@@ -77,7 +77,3 @@
 | Litellm | [Performance Engineer, Load Testing](<https://jobs.ashbyhq.com/litellm/88e821ac-6a98-446e-829e-2188c0e67f64?utm_source=github>) | San Francisco |  | 2026-11-23 |
 | Pickle Robot | [Senior Software Quality Assurance Engineer](<https://jobs.lever.co/picklerobot/eed4ba70-2055-43f9-a57d-3fb5f6a2a897?utm_source=github>) | Charlestown, MA | $128,000 to $166,000 | 2026-11-23 |
 | Testlio | [Remote Software Tester (Freelance) &#124; Test AT&amp;T U-verse &amp; Cox](<https://job-boards.greenhouse.io/testlio/jobs/8410174?utm_source=github>) | United States |  | 2026-11-22 |
-| Zimperium | [QA Automation Engineer (SDET) - Dallas, TX Only (Hybrid)](<https://jobs.lever.co/zimperium/45e09048-ca09-4d15-ba2e-cddb451e7e41?utm_source=github>) | Dallas, Texas |  | 2026-11-20 |
-| Ekohealth | [Senior Firmware QA Engineer](<https://jobs.lever.co/ekohealth/31649e44-cdf5-4976-8c5c-f9843977e3cd?utm_source=github>) | Emeryville, CA | $136,000 to $152,400 | 2026-11-20 |
-| Capco | [Quality Assurance Analyst](<https://job-boards.greenhouse.io/capco/jobs/8406201?utm_source=github>) | US - Dallas |  | 2026-11-20 |
-| Helion | [Senior Systems Performance Engineer](<https://jobs.ashbyhq.com/helion/962980a9-d166-495d-92c3-4a74b5c33476?utm_source=github>) | Everett, WA | $182,000 to $214,000 | 2026-11-20 |

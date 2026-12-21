@@ -4,6 +4,10 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Takealot Group | [Mr D - Senior Cloud Security Engineer](<https://job-boards.greenhouse.io/takealotgroup/jobs/8497501?utm_source=github>) | Cape Town |  | 2026-12-21 |
+| takealot.com | [Mr D - Senior Cloud Security Engineer](<https://job-boards.greenhouse.io/takealotcom/jobs/8497419?utm_source=github>) | Cape Town |  | 2026-12-21 |
+| takealot.com | [MR D - Senior Application Security (AppSec) Engineer](<https://job-boards.greenhouse.io/takealotcom/jobs/8497544?utm_source=github>) | Cape Town |  | 2026-12-21 |
+| Takealot Group | [MR D - Senior Application Security (AppSec) Engineer](<https://job-boards.greenhouse.io/takealotgroup/jobs/8497543?utm_source=github>) | Cape Town |  | 2026-12-21 |
 | Resend | [Security Engineer, Platform](<https://jobs.ashbyhq.com/resend/8c290ac4-22b4-4072-86e0-b6f5a97213d6?utm_source=github>) | Europe | $140,000 to $160,000 | 2026-12-18 |
 | Fin | [Senior Application Security Engineer](<https://job-boards.greenhouse.io/intercom/jobs/8500728?utm_source=github>) | London, England / Dublin, Ireland |  | 2026-12-18 |
 | Shift Technology | [Security Engineer - AppSec and IAM](<https://job-boards.greenhouse.io/shifttechnology/jobs/8238507003?utm_source=github>) | France - Paris / France - Remote |  | 2026-12-18 |
@@ -116,4 +120,3 @@
 | Weight Watchers | [Senior Security Engineer, Offensive Security &amp; Remediation](<https://job-boards.greenhouse.io/ww/jobs/5493422008?utm_source=github>) | Canada - Remote | $160,000 to $185,000 | 2026-11-24 |
 | Lovable | [Senior Security Engineer, Cloud](<https://jobs.ashbyhq.com/lovable/6cda61dd-7c40-453e-9f75-7fd199c06f02?utm_source=github>) | Stockholm |  | 2026-11-23 |
 | Coupang Internal | [Staff Security Architect](<https://boards.greenhouse.io/coupanginternal/jobs/8336135?gh_jid=8336135&amp;utm_source=github>) | Bengaluru |  | 2026-11-23 |
-| Ashby | [Senior Security Engineer - Corporate Security](<https://jobs.ashbyhq.com/Ashby/e1032adf-e8ac-4285-ac91-cdadcdf4e7c6?utm_source=github>) | Remote - European Union / United Kingdom |  | 2026-11-20 |

@@ -52,6 +52,3 @@
 | SpaceX | [Sr. Mobile Android Engineer](<https://boards.greenhouse.io/spacex/jobs/8956011002?gh_jid=8956011002&amp;utm_source=github>) | New York City, NY / Palo Alto, CA | $180,000 to $330,000 | 2026-11-30 |
 | SpaceX | [Sr. Mobile iOS Engineer](<https://boards.greenhouse.io/spacex/jobs/8959327002?gh_jid=8959327002&amp;utm_source=github>) | New York City, NY / Palo Alto, CA | $180,000 to $330,000 | 2026-11-30 |
 | Mesh | [Staff Mobile Engineer](<https://job-boards.greenhouse.io/mesh/jobs/5494766008?utm_source=github>) | United States | $200,000 to $240,000 | 2026-11-25 |
-| onX | [Senior Android Engineer - Offroad](<https://job-boards.greenhouse.io/onxmaps/jobs/4730737006?utm_source=github>) | Austin, Texas, United States / Bozeman, Montana, United States / Denver, Colorado, United States and 6 more | $146,000 to $182,000 | 2026-11-20 |
-| Grindr llc | [Staff Software Engineer, Android](<https://jobs.ashbyhq.com/Grindr%20LLC/0ad0276e-220e-4005-8cb7-80238723c003?utm_source=github>) | Palo Alto | $190,000 to $254,000 | 2026-11-20 |
-| Scout Motors | [Sr. Software Engineer (Android)-Digital Products](<https://job-boards.greenhouse.io/scoutmotors/jobs/5300760007?utm_source=github>) | San Ramon, California, United States / Charlotte, North Carolina, United States | $154,000 to $187,000 | 2026-11-20 |

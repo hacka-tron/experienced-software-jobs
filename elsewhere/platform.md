@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Protex ai | [Lead Site Reliability Engineer](<https://jobs.ashbyhq.com/Protex%20AI/0cbbb9ff-04d8-4b0e-af6a-ce4e7be1e2e7?utm_source=github>) | Dublin |  | 2026-12-20 |
 | Gen Digital | [Senior Principle MLOps Engineer](<https://jobs.ashbyhq.com/gen-digital/28f5e139-8444-42e9-93bd-0d877d4e5c8f?utm_source=github>) | MYS - Kuala Lumpur |  | 2026-12-19 |
 | Xero | [Senior Engineer - Payments Platform](<https://jobs.ashbyhq.com/xero/eb3d3503-d79b-4970-bcff-a125dcef9e4a?utm_source=github>) | CAN: Vancouver (333 Seymour St) |  | 2026-12-19 |
 | Sony Music Global Job Board | [Senior DevOps Engineer - PDEGO](<https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8989930002?utm_source=github>) | Europe, Estonia, Tallinn / UK &amp; Ireland, United Kingdom, London |  | 2026-12-18 |
@@ -43,6 +44,7 @@
 | Celonis | [Senior Deployment Engineer - LATAM](<https://job-boards.greenhouse.io/celonis/jobs/8236857003?gh_jid=8236857003&amp;utm_source=github>) | Madrid, Spain |  | 2026-12-16 |
 | Backblaze | [Site Reliability Engineer II](<https://job-boards.greenhouse.io/backblaze/jobs/5499232008?utm_source=github>) | Remote - Colombia / Remote - Costa Rica / Remote - Mexico |  | 2026-12-16 |
 | Encora | [Site Reliability Engineer (SRE)](<https://job-boards.greenhouse.io/encora10/jobs/5328422007?utm_source=github>) | Campinas |  | 2026-12-16 |
+| Black Duck Software, Inc. | [SRE 3 / ProdOps 3](<https://job-boards.greenhouse.io/blackduck/jobs/5503469008?utm_source=github>) | Bengaluru |  | 2026-12-16 |
 | Verisign | [Site Reliability Engineer - Kubernetes](<https://job-boards.greenhouse.io/verisign/jobs/8235764003?utm_source=github>) | Villars-sur-Glâne,Fribourg,Switzerland |  | 2026-12-16 |
 | Take-Two Interactive Software, Inc. | [Observability Engineer II](<https://job-boards.greenhouse.io/taketwo/jobs/8412063?utm_source=github>) | Bangalore, Karnataka, India |  | 2026-12-16 |
 | Obsidian Security | [Senior Platform Engineer - Agentic SDLC](<https://job-boards.greenhouse.io/obsidiansecurity/jobs/5512189008?utm_source=github>) | Taipei, Taiwan / Sydney, New South Wales, Australia |  | 2026-12-15 |
@@ -189,12 +191,3 @@
 | Parallelwireless | [Sr. CI DevOps Engineer](<https://jobs.lever.co/parallelwireless/18793812-eb0b-498d-871b-b71a7c9ca3bf?utm_source=github>) | Kfar Saba |  | 2026-11-23 |
 | Capco | [Platform &amp; DevOps Engineer](<https://job-boards.greenhouse.io/capco/jobs/8405591?utm_source=github>) | India - Bengaluru |  | 2026-11-23 |
 | Egen | [Lead Cloud Infrastructure Engineer (GCP)](<https://jobs.lever.co/egen/44a23422-2040-4937-8e24-f4a916beb229?utm_source=github>) | Hyderabad |  | 2026-11-21 |
-| Onebrief | [Staff Site Reliability Engineer (Wiesbaden, Germany) - Relocation Provided](<https://jobs.ashbyhq.com/onebrief/ccf54cfc-ec1a-478d-beb0-0ee1128ebeea?utm_source=github>) | Wiesbaden, Germany | $205,000 to $250,000 | 2026-11-20 |
-| Encora | [Senior Snowflake Platform &amp; Data Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5300497007?utm_source=github>) | Colombia |  | 2026-11-20 |
-| Makai Labs | [Senior Azure Platform / DevOps Engineer](<https://jobs.ashbyhq.com/makai-labs/4b8e073e-1a6b-4ada-8b9f-d3ac1dd26cf1?utm_source=github>) | Argentina / Peru / Brazil and 4 more |  | 2026-11-20 |
-| Jane | [Senior Developer - Platform (Developer Operations)](<https://jobs.ashbyhq.com/jane/d0906871-c131-4324-9122-92b68a8e103c?utm_source=github>) | Canada |  | 2026-11-20 |
-| Twelve Labs | [Senior Platform Engineer](<https://jobs.ashbyhq.com/twelve-labs/aa6111e1-c44a-4123-8a14-dc7d2b402fb7?utm_source=github>) | Seoul, South Korea |  | 2026-11-20 |
-| The Trade Desk | [Software Engineer II, Observability](<https://job-boards.greenhouse.io/thetradedesk/jobs/5302971007?utm_source=github>) | Sydney |  | 2026-11-20 |
-| Redwood Software | [Infrastructure Engineer](<https://job-boards.greenhouse.io/redwoodsoftware/jobs/4467058009?utm_source=github>) | Hyderabad, Telangana, India |  | 2026-11-20 |
-| Everpure | [Member of Technical Staff - Senior DevOps Engineer](<https://job-boards.greenhouse.io/purestorage/jobs/8401469?utm_source=github>) | Bangalore, India |  | 2026-11-20 |
-| Buildkite | [Senior Engineer Platform/On Prem](<https://job-boards.greenhouse.io/buildkite/jobs/5490274008?utm_source=github>) | ANZ Region |  | 2026-11-20 |
