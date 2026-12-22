@@ -4,6 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Loadsmart | [Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](<https://jobs.lever.co/loadsmart/d1b8ea20-ff3c-45a2-a254-b342b9a48787?utm_source=github>) | São Paulo / Remote |  | 2026-12-21 |
+| PlayStation Global | [Senior UI &amp; Tools Programmer (6 months)](<https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6302101004?utm_source=github>) | United Kingdom, London |  | 2026-12-21 |
 | Thumbtack | [Senior Software Engineer, Design Systems](<https://jobs.ashbyhq.com/thumbtack/19c470f0-2e30-4b2d-9f8d-251d84e615fd?utm_source=github>) | Remote, Ontario / Remote, British Columbia |  | 2026-12-18 |
 | Capco | [Software Engineer (Python, DevOps &amp; UI)](<https://job-boards.greenhouse.io/capco/jobs/8496977?utm_source=github>) | Canada - Toronto |  | 2026-12-18 |
 | Entrata | [Sr. Software Engineer (PHP &amp; React)](<https://jobs.lever.co/entrata/2ba5f6b2-bc88-4d14-a51c-c2b1b08bc281?utm_source=github>) | Pune, India |  | 2026-12-17 |
@@ -20,7 +22,6 @@
 | Capco | [Frontend Developer - Angular / React (Mid-Level)](<https://job-boards.greenhouse.io/capco/jobs/8462240?utm_source=github>) | UK - Glasgow |  | 2026-12-08 |
 | Truelogic | [Lead Front-end Engineer (Javascript) - (HYBRID) - Digital Agency - Bogota, Colombia](<https://jobs.ashbyhq.com/truelogic/82b75a36-dd9e-40b5-8c2e-b3cf3a2f0e46?utm_source=github>) | Bogota |  | 2026-12-07 |
 | Truelogic | [Lead Front-end Engineer (Javascript - Creative) - (HYBRID) - Digital Agency - Bogota, Colombia](<https://jobs.ashbyhq.com/truelogic/c9460733-7e0d-4442-afd1-73e9dfbc6b52?utm_source=github>) | LatAm |  | 2026-12-07 |
-| Capco | [Front-End Developer – AI Integration](<https://job-boards.greenhouse.io/capco/jobs/8447744?utm_source=github>) | Canada - Toronto |  | 2026-12-04 |
 | OKX | [Senior / Staff Engineer, Frontend Liquidity Platform](<https://job-boards.greenhouse.io/okx/jobs/8225270003?utm_source=github>) | Hong Kong, Hong Kong SAR |  | 2026-12-04 |
 | Airwallex | [Senior Software Engineer, Frontend, Growth](<https://jobs.ashbyhq.com/airwallex/5642930e-1399-4470-b3b7-6115e7112ead?utm_source=github>) | SG - Singapore |  | 2026-12-04 |
 | Capco | [Principal Frontend Developer - React](<https://job-boards.greenhouse.io/capco/jobs/8441633?utm_source=github>) | UK - London |  | 2026-12-03 |
@@ -35,4 +36,3 @@
 | ‎ConnectWise | [Senior Front-End Engineer II](<https://job-boards.greenhouse.io/connectwise/jobs/4755744005?utm_source=github>) | Pune |  | 2026-11-25 |
 | Legion | [Frontend Engineer](<https://job-boards.greenhouse.io/legion/jobs/8046897003?utm_source=github>) | Hybrid, Bucharest, Romania |  | 2026-11-24 |
 | Uipath | [Senior Software Engineer- UI Automation](<https://jobs.ashbyhq.com/uipath/92db530d-7c96-4ef0-8d22-cb59b01179bf?utm_source=github>) | Bucharest |  | 2026-11-23 |
-| Doxel | [Software Engineer Frontend, India](<https://jobs.lever.co/doxel/c007d574-006b-475d-a9ee-7ddc07ad1fc7?utm_source=github>) | Bengaluru, Karnataka |  | 2026-11-21 |

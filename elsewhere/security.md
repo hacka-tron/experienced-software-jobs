@@ -4,6 +4,14 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Airwallex | [Staff Application Security Engineer](<https://jobs.ashbyhq.com/airwallex/b545cf27-0fa0-4a39-bfeb-ab5c78c9e7ae?utm_source=github>) | AU - Melbourne |  | 2026-12-22 |
+| Zip Co Limited | [Lead Product Security Engineer](<https://job-boards.greenhouse.io/zipcolimited/jobs/4736038006?utm_source=github>) | Melbourne / Sydney |  | 2026-12-21 |
+| Block Labs | [Staff Offensive Security Engineer](<https://jobs.ashbyhq.com/block-labs/282c0882-119a-45d4-9b66-ccc4d7b54280?utm_source=github>) | Portugal / Georgia / Greece and 15 more |  | 2026-12-21 |
+| Xsolla | [Incident and Security Operations Engineer](<https://jobs.lever.co/xsolla/932b44de-90a6-4633-a4cf-e82836298d04?utm_source=github>) | Berlin, Germany |  | 2026-12-21 |
+| GitLab | [Staff Software Engineer, Security Platform: Dependency Firewall and Build Security](<https://job-boards.greenhouse.io/gitlab/jobs/8977395002?utm_source=github>) | Remote, Poland |  | 2026-12-21 |
+| GitLab | [Senior Software Engineer (Go), Security Platform: Secrets Manager](<https://job-boards.greenhouse.io/gitlab/jobs/8977372002?utm_source=github>) | Remote, Poland |  | 2026-12-21 |
+| GitLab | [Staff Software Engineer (Go), Security Platform: Secrets Manager](<https://job-boards.greenhouse.io/gitlab/jobs/8977328002?utm_source=github>) | Remote, Poland |  | 2026-12-21 |
+| Lendbuzz | [SecOps Engineer](<https://jobs.lever.co/lendbuzz/4fee3813-cfe2-4eda-8c09-84ac47998198?utm_source=github>) | Tel Aviv |  | 2026-12-21 |
 | Takealot Group | [Mr D - Senior Cloud Security Engineer](<https://job-boards.greenhouse.io/takealotgroup/jobs/8497501?utm_source=github>) | Cape Town |  | 2026-12-21 |
 | takealot.com | [Mr D - Senior Cloud Security Engineer](<https://job-boards.greenhouse.io/takealotcom/jobs/8497419?utm_source=github>) | Cape Town |  | 2026-12-21 |
 | takealot.com | [MR D - Senior Application Security (AppSec) Engineer](<https://job-boards.greenhouse.io/takealotcom/jobs/8497544?utm_source=github>) | Cape Town |  | 2026-12-21 |

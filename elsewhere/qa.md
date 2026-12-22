@@ -4,8 +4,12 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Dun &amp; Bradstreet | [Software Engineer II -QA (R-20206)](<https://jobs.lever.co/dnb/e9deeb62-e89c-434b-a620-cb6b373a8551?utm_source=github>) | Hyderabad - India |  | 2026-12-22 |
+| Ping Identity | [Software Quality Assurance Engineer II](<https://job-boards.greenhouse.io/pingidentity/jobs/8990958002?utm_source=github>) | India - Bangalore |  | 2026-12-22 |
+| Graphcore | [Staff Software Engineer in Test - Firmware &amp; Systems](<https://job-boards.greenhouse.io/graphcore/jobs/8988070002?utm_source=github>) | Gdańsk, Pomeranian Voivodeship, Poland |  | 2026-12-21 |
 | Encora | [Senior QA Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5310616007?utm_source=github>) | Peru |  | 2026-12-18 |
 | Everpure | [SDET, Portworx](<https://job-boards.greenhouse.io/purestorage/jobs/8354808?utm_source=github>) | Bangalore, India |  | 2026-12-18 |
+| Graphcore | [Senior Software Engineer in Test - Firmware &amp; Systems](<https://job-boards.greenhouse.io/graphcore/jobs/8990177002?utm_source=github>) | Bristol, UK / Gdańsk, Pomeranian Voivodeship, Poland |  | 2026-12-18 |
 | 42dot | [Senior SW Test Engineer (IVI OS)](<https://jobs.ashbyhq.com/42dot/bc1606a6-0241-48fd-84a5-fc2974eec454?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-18 |
 | ClickHouse | [Cloud QA Engineer](<https://jobs.ashbyhq.com/clickhouse/f51d6dca-3f98-47a9-bf5e-4bbcdc0e08e6?utm_source=github>) | The Netherlands / Poland / Portugal and 4 more |  | 2026-12-17 |
 | KnowBe4 | [Snr. Software QA Engineer(Located in Bangalore, India)](<https://job-boards.greenhouse.io/knowbe4/jobs/8990595002?utm_source=github>) | Bangalore, Karnataka, India |  | 2026-12-17 |

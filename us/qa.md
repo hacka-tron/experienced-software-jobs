@@ -4,6 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Zencastr | [QA Engineer](<https://jobs.ashbyhq.com/zencastr/b1b7edc4-729d-4ce7-8e17-c5d56998ac9a?utm_source=github>) | United States |  | 2026-12-22 |
+| Accenture Federal Services | [Test Automation Engineer](<https://boards.greenhouse.io/accenturefederalservices/jobs/4737883006?gh_jid=4737883006&amp;utm_source=github>) | Washington, DC | $94,000 to $178,700 | 2026-12-21 |
 | CHAOS Industries | [Senior Software Quality Engineer](<https://job-boards.greenhouse.io/chaosindustries/jobs/5330611007?utm_source=github>) | El Segundo, California, United States | $140,000 to $210,000 | 2026-12-19 |
 | PlayStation Global | [Sr. SDET (Contractor)](<https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6301877004?utm_source=github>) | United States, Aliso Viejo, CA / United States, San Mateo, CA |  | 2026-12-18 |
 | Tactile Medical | [Senior Software Quality Design Assurance Engineer](<https://job-boards.greenhouse.io/tactilemedical/jobs/4544525009?utm_source=github>) | Minneapolis, Minnesota | $93,600 to $131,040 | 2026-12-18 |

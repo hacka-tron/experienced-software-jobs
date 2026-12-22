@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Stone - Linkedin | [SOFTWARE ENGINEER Pleno C# com React.](<https://job-boards.greenhouse.io/stone/jobs/8238790003?utm_source=github>) | Remoto |  | 2026-12-21 |
 | Thumbtack | [Senior Software Engineer, Design Systems](<https://jobs.ashbyhq.com/thumbtack/60a23d36-7d5e-477a-9db3-2d2872da9f4c?utm_source=github>) | Remote, United States | $210,800 to $272,800 | 2026-12-18 |
 | LangChain | [Senior Frontend Engineer, Enterprise Readiness &amp; Identity](<https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208?utm_source=github>) | San Francisco, CA / New York, NY | $175,000 to $240,000 | 2026-12-17 |
 | Oddball | [Front End Accessibility Engineer](<https://job-boards.greenhouse.io/oddball/jobs/8237487003?utm_source=github>) | Remote | $100,000 to $125,000 | 2026-12-17 |
@@ -31,8 +32,6 @@
 | Sparksoft Corporation | [UI Developer](<https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5315943007?utm_source=github>) | Remote/Hybrid if local to Maryland |  | 2026-12-03 |
 | Ibility | [Web Developer (Cold Fusion)](<https://jobs.lever.co/ibility/8d69b257-2bb7-43be-a954-950028f34f21?utm_source=github>) | Washington DC |  | 2026-12-03 |
 | Poshmark | [Staff Software Engineer, Web](<https://jobs.ashbyhq.com/poshmark/b85cce7a-9349-46e2-954f-710db8ac0eb9?utm_source=github>) | US California (Redwood City) - Office | $155,900 to $261,100 | 2026-12-03 |
-| SpaceX | [RF Front-End Module Design Engineer (RFIC Engineering)](<https://boards.greenhouse.io/spacex/jobs/8970010002?gh_jid=8970010002&amp;utm_source=github>) | Redmond, WA | $145,000 to $200,000 | 2026-12-03 |
-| SpaceX | [Sr. RF Front-End Module Design Engineer (RFIC Engineering)](<https://boards.greenhouse.io/spacex/jobs/8961321002?gh_jid=8961321002&amp;utm_source=github>) | Redmond, WA | $165,000 to $270,000 | 2026-12-02 |
 | Esper | [Lead Frontend Engineer](<https://jobs.lever.co/esper/b63de53d-a595-44d3-80b5-041e1135c9d3?utm_source=github>) | Austin, Texas |  | 2026-12-02 |
 | Redhorsecorp | [Front-End Developer (Microsoft 365/O365)](<https://jobs.lever.co/redhorsecorp/3d17b742-5f9e-4dd7-8816-1935c765a64d?utm_source=github>) | Alexandria, VA | $130,000 to $150,000 | 2026-12-02 |
 | OpenAI | [Frontend Software Engineer, Dots](<https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981?utm_source=github>) | New York City | $347,000 to $385,000 | 2026-12-02 |

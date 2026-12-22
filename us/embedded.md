@@ -4,12 +4,19 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
-| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-21 |
+| Aerovect | [Embedded Linux Software Engineer](<https://jobs.ashbyhq.com/AeroVect/579ecbe0-fd54-4d55-8e4b-c0762b29ecfb?utm_source=github>) | Atlanta - Onsite |  | 2026-12-22 |
+| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-22 |
+| Katalyst Space Technologies | [Embedded Systems Engineer II](<https://job-boards.greenhouse.io/katalyst/jobs/6301586004?utm_source=github>) | Broomfield, Colorado, United States | $115,000 to $150,000 | 2026-12-21 |
+| Figure | [Firmware Engineer](<https://job-boards.greenhouse.io/figureai/jobs/4737891006?utm_source=github>) | San Jose, CA | $160,000 to $250,000 | 2026-12-21 |
+| Base Power | [Embedded Software Engineer, Platform](<https://jobs.ashbyhq.com/base-power/2fd9d020-3f75-4ea1-bdd7-1fb5d7723ebc?utm_source=github>) | Austin, TX |  | 2026-12-21 |
+| Base Power | [Embedded Software Engineer, Microcontrollers](<https://jobs.ashbyhq.com/base-power/77b3a098-6728-4e3b-a2ea-a99249e30ef0?utm_source=github>) | Austin, TX |  | 2026-12-21 |
+| Base Power | [Embedded Software Engineer](<https://jobs.ashbyhq.com/base-power/85775865-f676-47b5-85e4-a7b4237f837c?utm_source=github>) | Austin, TX |  | 2026-12-21 |
+| Pickle Robot | [Simulation Software Engineer – Robotics Platform](<https://jobs.lever.co/picklerobot/eb8cd96f-e38d-472f-aba8-60c7ec79bbda?utm_source=github>) | Charlestown, MA | $134,000 to $174,000 | 2026-12-21 |
+| Neurophos | [Staff Linux Kernel Driver Engineer](<https://jobs.ashbyhq.com/neurophos/0904993f-6b1c-49e5-a484-64acbd09e5f6?utm_source=github>) | Austin, Texas / Sunnyvale, California | $210,000 to $260,000 | 2026-12-21 |
 | Voyager Technologies, Inc. | [Embedded Software Engineer – Launch Systems](<https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518781009?utm_source=github>) | Mojave, CA / Long Beach, CA / El Segundo, CA and 1 more | $101,000 to $202,000 | 2026-12-18 |
 | Varda Space Industries | [Senior Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8239284003?gh_jid=8239284003&amp;utm_source=github>) | El Segundo, California, United States | $140,333 to $179,314 | 2026-12-18 |
 | Varda Space Industries | [Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8239283003?gh_jid=8239283003&amp;utm_source=github>) | El Segundo, California, United States | $119,543 to $152,749 | 2026-12-18 |
 | Anduril | [Senior Firmware Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5331505007?gh_jid=5331505007&amp;utm_source=github>) | Goleta, California, United States / Waltham, Massachusetts, United States | $191,000 to $254,000 | 2026-12-18 |
-| Allwyn Corp | [Senior Embedded Engineer](<https://jobs.ashbyhq.com/allwyn-corp/bd8f8e2c-141e-4b4c-9c2a-23fa5be5b824?utm_source=github>) | Allwyn US - Hybrid |  | 2026-12-18 |
 | Pragmatike | [Senior Embedded Engineer (Defence)](<https://jobs.ashbyhq.com/pragmatike/17f08e75-f0cd-46c3-b644-631981c59f0c?utm_source=github>) | Chicago / San Francisco |  | 2026-12-18 |
 | Varda Space Industries | [Senior Spacecraft Flight Software Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8238328003?gh_jid=8238328003&amp;utm_source=github>) | El Segundo, California, United States | $169,067 to $216,031 | 2026-12-18 |
 | Varda Space Industries | [Senior Spacecraft Embedded Software Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8238327003?gh_jid=8238327003&amp;utm_source=github>) | El Segundo, California, United States | $169,067 to $216,031 | 2026-12-18 |
@@ -18,7 +25,7 @@
 | Cobot | [Staff Software Engineer, Robotics](<https://jobs.ashbyhq.com/cobot/76b8ef02-e130-43cb-8167-841081f2f1fa?utm_source=github>) | Santa Clara | $225,000 to $250,000 | 2026-12-17 |
 | Zoox | [Senior/Staff Embedded Software Engineer](<https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4?utm_source=github>) | Foster City, CA | $195,000 to $301,000 | 2026-12-17 |
 | Fullspectrumsoftware | [Senior Embedded Software Engineer (Rust, Safety Critical)](<https://jobs.lever.co/fullspectrumsoftware/b1432ee3-bd37-42d9-bfb7-ea22cd648e0b?utm_source=github>) | Westborough, MA | $105,000 to $165,000 | 2026-12-17 |
-| Kodiak | [Senior Autonomy Software Engineer, Mapping](<https://job-boards.greenhouse.io/kodiak/jobs/4557313009?utm_source=github>) | Mountain View, CA | $170,000 to $210,000 | 2026-12-16 |
+| Kodiak | [Senior Autonomy Software Engineer, Mapping](<https://job-boards.greenhouse.io/kodiak/jobs/4557313009?utm_source=github>) | Mountain View, CA | $170,000 to $220,000 | 2026-12-16 |
 | Cfsenergy | [Embedded Software Engineer](<https://jobs.lever.co/cfsenergy/cf51c819-c886-469c-b7ce-ef235b6494b7?utm_source=github>) | Devens, MA | $107,000 to $160,000 | 2026-12-16 |
 | Formic | [Full Stack Software Engineer - Robotics](<https://job-boards.greenhouse.io/formic/jobs/4736745006?utm_source=github>) | Chicago, IL / Bolingbrook, IL | $140,000 to $165,000 | 2026-12-16 |
 | Antares | [Senior-Staff Controls Software Engineer](<https://jobs.ashbyhq.com/Antares/58a0d059-f569-47d8-9209-5b1695ef9a7a?utm_source=github>) | Los Angeles | $175,000 to $260,000 | 2026-12-16 |
@@ -53,9 +60,6 @@
 | Cowboyspace | [Flight Software Engineer](<https://jobs.ashbyhq.com/cowboyspace/0599e3f2-5178-4135-bbeb-65a5ca70bef6?utm_source=github>) | Kent, Washington | $200,000 to $250,000 | 2026-12-09 |
 | Cowboyspace | [Controls Software Engineer, Pointing &amp; Tracking](<https://jobs.ashbyhq.com/cowboyspace/c56cca8f-dc8e-4752-a804-f092e784e664?utm_source=github>) | San Carlos, California | $170,000 to $192,000 | 2026-12-09 |
 | Lunar Energy | [Senior Firmware Engineer - Communications](<https://job-boards.greenhouse.io/lunarenergy/jobs/6285213004?utm_source=github>) | Mountain View, CA | $120,000 to $175,000 | 2026-12-09 |
-| Base Power | [Embedded Software Engineer, Platform](<https://jobs.ashbyhq.com/base-power/2fd9d020-3f75-4ea1-bdd7-1fb5d7723ebc?utm_source=github>) | Austin, TX |  | 2026-12-09 |
-| Base Power | [Embedded Software Engineer, Microcontrollers](<https://jobs.ashbyhq.com/base-power/77b3a098-6728-4e3b-a2ea-a99249e30ef0?utm_source=github>) | Austin, TX |  | 2026-12-09 |
-| Base Power | [Embedded Software Engineer](<https://jobs.ashbyhq.com/base-power/85775865-f676-47b5-85e4-a7b4237f837c?utm_source=github>) | Austin, TX |  | 2026-12-09 |
 | Espace | [Senior Embedded Software Engineer — GNC Flight Software](<https://jobs.lever.co/espace/179fe960-6771-4ec0-b131-95b9fa6def94?utm_source=github>) | Santa Clara, CA | $150,000 to $220,000 | 2026-12-08 |
 | Zoox | [Staff Software Engineer – Cloud &amp; Embedded Systems Configuration](<https://jobs.lever.co/zoox/4c616be1-4d0c-42fc-9413-cc78b2f8df20?utm_source=github>) | Foster City, CA | $250,000 to $315,000 | 2026-12-08 |
 | Dyna Robotics | [Robotics Software Engineer, Onboard Runtime](<https://jobs.ashbyhq.com/dyna-robotics/1cc046ce-32d7-43ad-bfea-a97214de9837?utm_source=github>) | Redwood City, CA | $210,000 to $320,000 | 2026-12-08 |
@@ -129,4 +133,3 @@
 | Rocket Lab Corporation | [Senior Embedded Software Engineer II](<https://job-boards.greenhouse.io/rocketlab/jobs/8214283003?utm_source=github>) | Chantilly, VA / Tucson, AZ | $143,300 to $214,850 | 2026-11-23 |
 | Noda AI | [Senior Edge Autonomy Engineer](<https://jobs.ashbyhq.com/noda-ai/b1f9fd63-d3a1-42a9-aede-487a100faed3?utm_source=github>) | Austin |  | 2026-11-23 |
 | Aeva | [Principal Embedded Software Engineer](<https://jobs.lever.co/aeva/b852976f-c78c-4aaf-942a-58cd2e8a5d06?utm_source=github>) | Mountain View, CA | $181,300 to $245,300 | 2026-11-23 |
-| Verkada | [Senior Embedded Engineer - Intercom](<https://job-boards.greenhouse.io/verkada/jobs/5304458007?utm_source=github>) | San Mateo, CA United States | $200,000 to $300,000 | 2026-11-21 |

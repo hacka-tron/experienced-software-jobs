@@ -42,7 +42,7 @@
 | Amplitude | [Staff Software Engineer - iOS SDK](<https://jobs.ashbyhq.com/amplitude/2d340e56-22d9-43bf-ae7d-b2fd68335928?utm_source=github>) | San Francisco |  | 2026-12-04 |
 | Tubi | [Senior Software Engineer, iOS](<https://job-boards.greenhouse.io/tubitv/jobs/8444183?utm_source=github>) | San Francisco, CA (Hybrid) | $186,400 to $266,300 | 2026-12-03 |
 | Healthie | [Staff Engineer, Mobile](<https://job-boards.greenhouse.io/healthie/jobs/4533088009?utm_source=github>) | Remote | $190,000 to $220,000 | 2026-12-03 |
-| Profound | [Member of Technical Staff, iOS Design Engineer](<https://jobs.ashbyhq.com/Profound/465048e8-dff0-4cb9-8e08-3d6d6140555e?utm_source=github>) | New York, New York / San Francisco, California / Buenos Aires, Argentina | $120,000 to $250,000 | 2026-12-02 |
+| Profound | [Member of Technical Staff, Mobile Product Design](<https://jobs.ashbyhq.com/Profound/465048e8-dff0-4cb9-8e08-3d6d6140555e?utm_source=github>) | New York, New York / San Francisco, California / Buenos Aires, Argentina | $120,000 to $250,000 | 2026-12-02 |
 | Raya | [Senior iOS Engineer, Core Engagement](<https://jobs.lever.co/raya/0288e077-25b5-480a-8579-d9e8cb1c757c?utm_source=github>) | Remote |  | 2026-12-02 |
 | Slash Financial | [Staff Software Engineer (IOS React Native)](<https://jobs.ashbyhq.com/slash-financial/13d5039b-dda6-45aa-9e3f-915ab204492d?utm_source=github>) | San Francisco Office | $250,000 to $500,000 | 2026-12-02 |
 | SentiLink | [Founding Mobile Software Engineer](<https://jobs.ashbyhq.com/sentilink/0ccde7e2-654c-4a86-ab82-d74eb445582c?utm_source=github>) | United States | $210,000 to $240,000 | 2026-12-01 |

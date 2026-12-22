@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Noto | [Senior Mobile Engineer (React Native)](<https://jobs.ashbyhq.com/noto/512f5a58-2923-4de7-995d-4d853c290bf5?utm_source=github>) | Bogotá, Colombia |  | 2026-12-22 |
 | Gen Digital | [Senior Principal Software Engineer - Mobile Platforms](<https://jobs.ashbyhq.com/gen-digital/420ad769-516d-4e3b-b910-81ac36ae63c4?utm_source=github>) | IRL - Dublin |  | 2026-12-16 |
 | Via | [Senior iOS Engineer](<https://job-boards.greenhouse.io/via/jobs/8987957002?utm_source=github>) | Tel Aviv |  | 2026-12-16 |
 | Via | [Senior Android Engineer](<https://job-boards.greenhouse.io/via/jobs/8987956002?utm_source=github>) | Tel Aviv |  | 2026-12-16 |
@@ -20,4 +21,3 @@
 | Takealot Group | [Senior Android Software Engineer](<https://job-boards.greenhouse.io/takealotgroup/jobs/8429250?utm_source=github>) | Cape Town |  | 2026-11-30 |
 | Span | [Mobile Engineer](<https://jobs.ashbyhq.com/span/f881172d-44c8-4629-ad74-0bada9554620?utm_source=github>) | Bengaluru |  | 2026-11-25 |
 | Patrianna | [Staff Mobile Native Engineer](<https://jobs.ashbyhq.com/patrianna/3074ac57-398e-4931-b95a-9de8a9d0f259?utm_source=github>) | Poland / Georgia / Bulgaria and 1 more |  | 2026-11-25 |
-| Patrianna | [Lead React Native Engineer](<https://jobs.ashbyhq.com/patrianna/ebbdbeff-4cb6-4e44-88cd-039d61e5a774?utm_source=github>) | Poland / Georgia / Bulgaria and 1 more |  | 2026-11-24 |
