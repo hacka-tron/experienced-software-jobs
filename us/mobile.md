@@ -4,12 +4,13 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Wispr Flow | [Mobile Product Engineer, Android](<https://jobs.ashbyhq.com/wispr-flow/68e31179-ef11-496a-8f12-795fe4a2f8ef?utm_source=github>) | San Francisco | $220,000 to $350,000 | 2026-12-22 |
 | Clera | [Senior Mobile Engineer](<https://jobs.ashbyhq.com/Clera/28be9874-f93e-45f5-a2c4-1c6ec24fc82e?utm_source=github>) | remote | $120,000 | 2026-12-19 |
 | CentralReach | [Senior Software Engineer (Mobile)](<https://job-boards.greenhouse.io/centralreach/jobs/4557466009?utm_source=github>) | Remote - US | $160,000 to $180,000 | 2026-12-17 |
 | Fanatics Inc. | [Senior Software Engineer - Mobile/Kotlin](<https://job-boards.greenhouse.io/fanaticsinc/jobs/4558004009?utm_source=github>) | New York, NY, United States | $121,000 to $200,000 | 2026-12-17 |
 | Fanatics Betting &amp; Gaming | [Senior Software Engineer - Mobile/Kotlin REMOTE](<https://job-boards.greenhouse.io/fanaticsfbg/jobs/4555442009?utm_source=github>) | New York, NY, United States | $121,000 to $200,000 | 2026-12-17 |
 | Trust Wallet | [Senior Mobile Engineer (React Native)](<https://jobs.ashbyhq.com/trust-wallet/b9b6b77a-cd08-4063-9a72-bae133875a44?utm_source=github>) | Remote - Global |  | 2026-12-17 |
-| Triumph Arcade | [Senior Software Engineer, Rips (Mobile)](<https://jobs.ashbyhq.com/triumph-arcade/874cc368-e4cf-4922-b6cf-6b67e88ebe40?utm_source=github>) | San Francisco HQ | $200,000 to $400,000 | 2026-12-17 |
+| Triumph Arcade | [Senior Software Engineer (Mobile)](<https://jobs.ashbyhq.com/triumph-arcade/874cc368-e4cf-4922-b6cf-6b67e88ebe40?utm_source=github>) | San Francisco HQ | $200,000 to $400,000 | 2026-12-17 |
 | Beacon Biosignals | [Mobile App Engineer (React Native)](<https://job-boards.greenhouse.io/beaconbiosignals/jobs/4556114009?utm_source=github>) | Boston, MA / Remote | $157,500 to $177,500 | 2026-12-16 |
 | Cape | [Senior Software Engineer, Mobile Core](<https://jobs.ashbyhq.com/Cape/80f1c4de-8597-4ebc-9b02-4c898dac5f28?utm_source=github>) | Hybrid: New York, NY | $225,000 to $265,000 | 2026-12-15 |
 | Robinhood | [Senior Android Engineer, Government Products](<https://boards.greenhouse.io/robinhood/jobs/8477816?t=gh_src=&amp;gh_jid=8477816&amp;utm_source=github>) | New York, NY | $196,000 to $230,000 | 2026-12-14 |
@@ -32,7 +33,6 @@
 | StockX | [Senior Software Engineer, iOS - Discovery, Research &amp; Catalog](<https://job-boards.greenhouse.io/stockx/jobs/8979078002?utm_source=github>) | Detroit, MI | $120,000 to $130,000 | 2026-12-09 |
 | Toshiba Global Commerce Solutions | [Software Engineer IV- Mobile Development](<https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5301813007?utm_source=github>) | Durham, NC |  | 2026-12-09 |
 | Verisoul | [Software Engineer, Native iOS and Android](<https://jobs.ashbyhq.com/verisoul/d238f6a5-8a2d-4a06-984c-f6b4510467af?utm_source=github>) | Austin | $160,000 to $220,000 | 2026-12-09 |
-| Boulevard | [Staff Software Engineer, Native Mobile](<https://job-boards.greenhouse.io/boulevard/jobs/4732689006?utm_source=github>) | Remote - USA | $223,500 to $263,000 | 2026-12-08 |
 | Reddit | [Senior Android Engineer, Android Platform](<https://job-boards.greenhouse.io/reddit/jobs/8318903?utm_source=github>) | Remote - United States | $190,800 to $267,100 | 2026-12-08 |
 | Outsmart | [Principal Mobile Engineer](<https://jobs.ashbyhq.com/Outsmart/89211bea-9415-4805-8f9f-863b3021482b?utm_source=github>) | Lehi Office / Los Angeles Office / San Francisco Office | $180,000 to $290,000 | 2026-12-08 |
 | Whop | [Member of Technical Staff — Android](<https://jobs.ashbyhq.com/whop/37bbe0c0-c2a1-4fd1-8895-42541e1020a3?utm_source=github>) | Palo Alto, CA |  | 2026-12-07 |

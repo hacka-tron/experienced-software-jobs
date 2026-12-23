@@ -4,6 +4,10 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Accenture Federal Services | [Performance and Automated Testing Lead](<https://boards.greenhouse.io/accenturefederalservices/jobs/4738144006?gh_jid=4738144006&amp;utm_source=github>) | Washington, DC | $94,000 to $187,600 | 2026-12-23 |
+| Prevail | [Quality Assurance Engineer](<https://job-boards.greenhouse.io/prevail/jobs/5518922008?utm_source=github>) | United States - Remote | $85,000 to $115,000 | 2026-12-22 |
+| Aypa Power | [Sr. Performance Engineer](<https://job-boards.greenhouse.io/aypapower/jobs/5514425008?utm_source=github>) | United States |  | 2026-12-22 |
+| Heron Power | [Product Test Engineer, Energy Storage Applications](<https://jobs.ashbyhq.com/heron-power/f85ae781-85fe-409c-b115-756aa37013ac?utm_source=github>) | Scotts Valley | $140,000 to $185,000 | 2026-12-22 |
 | Zencastr | [QA Engineer](<https://jobs.ashbyhq.com/zencastr/b1b7edc4-729d-4ce7-8e17-c5d56998ac9a?utm_source=github>) | United States |  | 2026-12-22 |
 | Accenture Federal Services | [Test Automation Engineer](<https://boards.greenhouse.io/accenturefederalservices/jobs/4737883006?gh_jid=4737883006&amp;utm_source=github>) | Washington, DC | $94,000 to $178,700 | 2026-12-21 |
 | CHAOS Industries | [Senior Software Quality Engineer](<https://job-boards.greenhouse.io/chaosindustries/jobs/5330611007?utm_source=github>) | El Segundo, California, United States | $140,000 to $210,000 | 2026-12-19 |
@@ -19,7 +23,6 @@
 | Protolabs | [Senior Software Quality Engineer](<https://jobs.lever.co/protolabs/bbe38382-a369-46de-a7cb-88d5b51d0ad0?utm_source=github>) | Maple Plain, MN | $114,300 to $171,500 | 2026-12-16 |
 | Discord | [QA Automation Engineer, Oracle ERP](<https://job-boards.greenhouse.io/discord/jobs/8987422002?utm_source=github>) | San Francisco Bay Area / Remote (U.S.) | $156,000 to $175,500 | 2026-12-15 |
 | Rewards Network | [QA Engineer (Hybrid)](<https://job-boards.greenhouse.io/rewardsnetwork/jobs/5327662007?utm_source=github>) | Chicago, IL | $121,000 to $132,000 | 2026-12-15 |
-| FormativGroup | [Guidewire PolicyCenter QA Engineer](<https://job-boards.greenhouse.io/formativgroup/jobs/4554791009?utm_source=github>) | Remote/US - Full - Time | $114,400 to $135,200 | 2026-12-15 |
 | Standardbots | [Manual QA Tester (Contract 3+ months)](<https://jobs.ashbyhq.com/StandardBots/f2863bb6-6938-4906-be71-31de9cf3fe2d?utm_source=github>) | Glen Cove, NY |  | 2026-12-15 |
 | T1energy | [Incoming Quality Assurance Engineer, G2](<https://jobs.ashbyhq.com/t1energy/d0cce200-3a43-42e6-8930-0e8de16fe814?utm_source=github>) | Rockdale, TX |  | 2026-12-14 |
 | Sphinx Defense | [Senior Software Test Automation Engineer](<https://job-boards.greenhouse.io/sphinxdefense/jobs/5509764008?utm_source=github>) | Colorado Springs, CO | $160,000 to $185,000 | 2026-12-14 |
@@ -61,7 +64,6 @@
 | Natera | [Senior Software Engineer, Test Automation](<https://job-boards.greenhouse.io/natera/jobs/6272204004?utm_source=github>) | US Remote |  | 2026-12-01 |
 | Deepgram | [SDET, Agentic AI (Desktop Apps)](<https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc?utm_source=github>) | USA - Remote | $180,000 to $250,000 | 2026-12-01 |
 | Toshiba Global Commerce Solutions | [Software Test Engineer IV](<https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5307163007?utm_source=github>) | Durham, NC |  | 2026-12-01 |
-| Heron Power | [Product Test Engineer, Energy Storage Applications](<https://jobs.ashbyhq.com/heron-power/f85ae781-85fe-409c-b115-756aa37013ac?utm_source=github>) | Scotts Valley | $140,000 to $185,000 | 2026-12-01 |
 | Upscale AI | [Principal QA Engineer](<https://jobs.lever.co/upscale-ai/241afb2d-21cf-4e5b-b6a4-d4a96bc42666?utm_source=github>) | US - Santa Clara, CA | $235,000 to $256,000 | 2026-12-01 |
 | Fantom Corporation | [Automated Test Engineer](<https://jobs.lever.co/fantom-corporation/d2f8886b-a55c-4a57-b0d2-85ec673874b3?utm_source=github>) | Chantilly, VA |  | 2026-12-01 |
 | Rivian and Volkswagen Group Technologies | [Senior Software Quality Engineer](<https://jobs.ashbyhq.com/rivianvw.tech/05be8faa-9d0d-428f-aa10-cd914e33b9b1?utm_source=github>) | Irvine, California | $135,100 to $185,500 | 2026-12-01 |
@@ -71,11 +73,9 @@
 | Echo Neurotechnologies | [Software Quality Engineer](<https://job-boards.greenhouse.io/echo/jobs/4523300009?utm_source=github>) | San Francisco, CA | $133,000 to $148,400 | 2026-11-30 |
 | Echo Neurotechnologies | [Senior Software Quality Engineer (Cloud)](<https://job-boards.greenhouse.io/echo/jobs/4523304009?utm_source=github>) | San Francisco, CA | $155,000 to $195,000 | 2026-11-30 |
 | Testlio | [Website &amp; App Tester &#124; Testeur d'applications (Remote, Freelance)](<https://job-boards.greenhouse.io/testlio/jobs/8419601?utm_source=github>) | Monaco |  | 2026-11-26 |
-| SimpliSafe | [QA Analyst](<https://job-boards.greenhouse.io/simplisafe/jobs/8415724?utm_source=github>) | Richmond, VA | $35,693 to $47,590 | 2026-11-25 |
 | Oddball | [QA/Test Engineer](<https://job-boards.greenhouse.io/oddball/jobs/8216752003?utm_source=github>) | Remote | $90,000 to $120,000 | 2026-11-25 |
 | Veeva Systems | [Software Engineer in Test](<https://jobs.lever.co/veeva/48dd28f0-4bb2-4c20-bab5-d5e1ba61ef22?utm_source=github>) | California - Pleasanton | $75,000 to $150,000 | 2026-11-24 |
 | Saronic | [Quality Assurance Engineer](<https://jobs.ashbyhq.com/saronic/1ef2c166-09df-4eaf-9070-b41fe271e5b5?utm_source=github>) | Austin, TX |  | 2026-11-24 |
 | PlayStation Global | [Software Development Engineer in Test II](<https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269318004?utm_source=github>) | United States, San Diego, CA / United States, San Mateo, CA |  | 2026-11-24 |
 | Litellm | [Performance Engineer, Load Testing](<https://jobs.ashbyhq.com/litellm/88e821ac-6a98-446e-829e-2188c0e67f64?utm_source=github>) | San Francisco |  | 2026-11-23 |
 | Pickle Robot | [Senior Software Quality Assurance Engineer](<https://jobs.lever.co/picklerobot/eed4ba70-2055-43f9-a57d-3fb5f6a2a897?utm_source=github>) | Charlestown, MA | $128,000 to $166,000 | 2026-11-23 |
-| Testlio | [Remote Software Tester (Freelance) &#124; Test AT&amp;T U-verse &amp; Cox](<https://job-boards.greenhouse.io/testlio/jobs/8410174?utm_source=github>) | United States |  | 2026-11-22 |

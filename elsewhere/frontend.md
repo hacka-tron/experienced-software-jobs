@@ -4,6 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Coderio | [Sr Frontend Engineer](<https://jobs.lever.co/coderio/7e9200e6-5d9f-462d-a6f9-906540d51d5a?utm_source=github>) | Argentina |  | 2026-12-22 |
+| Uipath | [Senior Front End Engineer, StudioWeb](<https://jobs.ashbyhq.com/uipath/114d4c7a-e02e-4ab1-8e92-6961fa3ac281?utm_source=github>) | Bucharest |  | 2026-12-22 |
 | Loadsmart | [Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](<https://jobs.lever.co/loadsmart/d1b8ea20-ff3c-45a2-a254-b342b9a48787?utm_source=github>) | São Paulo / Remote |  | 2026-12-21 |
 | PlayStation Global | [Senior UI &amp; Tools Programmer (6 months)](<https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6302101004?utm_source=github>) | United Kingdom, London |  | 2026-12-21 |
 | Thumbtack | [Senior Software Engineer, Design Systems](<https://jobs.ashbyhq.com/thumbtack/19c470f0-2e30-4b2d-9f8d-251d84e615fd?utm_source=github>) | Remote, Ontario / Remote, British Columbia |  | 2026-12-18 |
@@ -17,6 +19,8 @@
 | Alarm.com | [Software Engineer II – Web Platform](<https://job-boards.greenhouse.io/alarmcom/jobs/8975047002?utm_source=github>) | Kraków, Lesser Poland Voivodeship, Poland |  | 2026-12-14 |
 | Alarm.com | [Senior Software Engineer – Web Platform &amp; Localization](<https://job-boards.greenhouse.io/alarmcom/jobs/8975043002?utm_source=github>) | Kraków, Lesser Poland Voivodeship, Poland |  | 2026-12-14 |
 | PlayStation Global | [Front End Software Engineer II (Contract)](<https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6281691004?utm_source=github>) | Canada, Waterloo, ON |  | 2026-12-11 |
+| DEPT® | [Senior Frontend Developer (Creative) - 6 months FTC](<https://job-boards.greenhouse.io/dept/jobs/8476333?utm_source=github>) | Toronto |  | 2026-12-11 |
+| Ivanti | [Software Engineer - Frontend](<https://job-boards.greenhouse.io/a3c41b8b71eff8c4/jobs/8230083003?utm_source=github>) | India |  | 2026-12-09 |
 | Coatesgroup | [UX Design Engineer](<https://jobs.lever.co/coatesgroup/9cea4e5a-3ba2-4957-93d8-46f790c533e1?utm_source=github>) | Sydney |  | 2026-12-09 |
 | Jobber | [Senior Front-End Developer, Web Experimentation](<https://jobs.ashbyhq.com/jobber/90826cae-5acc-4321-a0c7-206d9f7ea0b5?utm_source=github>) | Edmonton / Vancouver / Kitchener-Waterloo and 1 more |  | 2026-12-08 |
 | Capco | [Frontend Developer - Angular / React (Mid-Level)](<https://job-boards.greenhouse.io/capco/jobs/8462240?utm_source=github>) | UK - Glasgow |  | 2026-12-08 |

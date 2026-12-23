@@ -4,6 +4,10 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| 42dot | [Test Automation Engineer (SDV)](<https://jobs.ashbyhq.com/42dot/4471804f-19ba-41f4-aa06-93571dd53046?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-23 |
+| 42dot | [SW Test Engineer (SDV OS)](<https://jobs.ashbyhq.com/42dot/ed53d274-f396-416e-b4d3-1cddfbf96338?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-23 |
+| Decima International | [QA/QC Engineer — CSA](<https://job-boards.greenhouse.io/decimainternational/jobs/4738080006?utm_source=github>) | Almaty, Kazakhstan |  | 2026-12-22 |
+| Thought Machine | [Senior Software Engineer (Quality Engineering)](<https://jobs.ashbyhq.com/thought-machine/4daeecd9-987e-4c21-9c78-282540c100c1?utm_source=github>) | United Kingdom, London |  | 2026-12-22 |
 | Dun &amp; Bradstreet | [Software Engineer II -QA (R-20206)](<https://jobs.lever.co/dnb/e9deeb62-e89c-434b-a620-cb6b373a8551?utm_source=github>) | Hyderabad - India |  | 2026-12-22 |
 | Ping Identity | [Software Quality Assurance Engineer II](<https://job-boards.greenhouse.io/pingidentity/jobs/8990958002?utm_source=github>) | India - Bangalore |  | 2026-12-22 |
 | Graphcore | [Staff Software Engineer in Test - Firmware &amp; Systems](<https://job-boards.greenhouse.io/graphcore/jobs/8988070002?utm_source=github>) | Gdańsk, Pomeranian Voivodeship, Poland |  | 2026-12-21 |
@@ -24,7 +28,6 @@
 | Encora | [Senior QA Engineer SAP](<https://job-boards.greenhouse.io/encora10/jobs/5286454007?utm_source=github>) | Peru |  | 2026-12-15 |
 | Scale army careers | [Automation Engineer (QA &amp; Software)](<https://jobs.ashbyhq.com/Scale%20Army%20Careers/1fbd4ff6-7a97-4956-ab8a-f2c34f359df4?utm_source=github>) | Egypt / Argentina / Nigeria |  | 2026-12-15 |
 | YugabyteDB | [Staff SDET](<https://job-boards.greenhouse.io/yugabyte/jobs/4733962006?utm_source=github>) | India |  | 2026-12-15 |
-| OneTrust | [Senior SE - SDET](<https://job-boards.greenhouse.io/onetrust/jobs/8405044?utm_source=github>) | Bengaluru, India |  | 2026-12-15 |
 | Cyberhaven | [Software Development Engineer in Test](<https://jobs.ashbyhq.com/Cyberhaven/8c1230f6-e5d0-4fd5-aec0-80357eeed459?utm_source=github>) | EU Remote |  | 2026-12-14 |
 | Span | [QA Engineer](<https://jobs.ashbyhq.com/span/925037d5-9ecf-4d39-bedf-1269d92e6784?utm_source=github>) | Bengaluru |  | 2026-12-14 |
 | Flash | [Senior Quality Automation Engineer](<https://job-boards.greenhouse.io/flash/jobs/5499545008?utm_source=github>) | Santo Domingo, Dominican Republic |  | 2026-12-12 |

@@ -4,6 +4,12 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Gong.io | [Senior Cyber Defense Engineer](<https://job-boards.greenhouse.io/gongio/jobs/4738126006?utm_source=github>) | Tel Aviv |  | 2026-12-23 |
+| Airwallex | [Senior Corporate Security Engineer](<https://jobs.ashbyhq.com/airwallex/089c7a41-f382-4312-a24c-b98121cc132d?utm_source=github>) | IN - Bangalore / KR - Seoul |  | 2026-12-23 |
+| Asymmetric Re | [Security Engineer - Incident Response](<https://jobs.ashbyhq.com/asymmetric.re/e7a0aca9-f542-4158-95f2-f09778d2db1a?utm_source=github>) | AMER/Europe |  | 2026-12-22 |
+| Tailscale | [Software Engineer, Privileged Access Management and Proxies](<https://job-boards.greenhouse.io/tailscale/jobs/4766339005?utm_source=github>) | Remote (Canada) |  | 2026-12-22 |
+| Capital on Tap | [Product Security Engineer](<https://job-boards.greenhouse.io/capitalontap/jobs/8996629002?utm_source=github>) | London |  | 2026-12-22 |
+| Rivian and Volkswagen Group Technologies | [Senior Cloud Security Engineer (DevSecOps)](<https://jobs.ashbyhq.com/rivianvw.tech/d3ab9357-e086-49ca-b553-b8a9d59ef98e?utm_source=github>) | Belgrade |  | 2026-12-22 |
 | Airwallex | [Staff Application Security Engineer](<https://jobs.ashbyhq.com/airwallex/b545cf27-0fa0-4a39-bfeb-ab5c78c9e7ae?utm_source=github>) | AU - Melbourne |  | 2026-12-22 |
 | Zip Co Limited | [Lead Product Security Engineer](<https://job-boards.greenhouse.io/zipcolimited/jobs/4736038006?utm_source=github>) | Melbourne / Sydney |  | 2026-12-21 |
 | Block Labs | [Staff Offensive Security Engineer](<https://jobs.ashbyhq.com/block-labs/282c0882-119a-45d4-9b66-ccc4d7b54280?utm_source=github>) | Portugal / Georgia / Greece and 15 more |  | 2026-12-21 |
@@ -92,7 +98,6 @@
 | Virtu Financial | [Information Security Engineer](<https://job-boards.greenhouse.io/virtu/jobs/8950111002?utm_source=github>) | Dublin, Ireland |  | 2026-12-03 |
 | Incident | [Corporate Security Engineer](<https://jobs.ashbyhq.com/incident/754b5fac-1d67-4828-814d-312771ca03ae?utm_source=github>) | London |  | 2026-12-03 |
 | Mozilla | [Staff Security Vulnerability Management Engineer](<https://job-boards.greenhouse.io/mozilla/jobs/8436311?utm_source=github>) | Remote Canada / Remote Belgium / Remote Finland and 6 more |  | 2026-12-02 |
-| Mozilla | [Principal Security Architect](<https://job-boards.greenhouse.io/mozilla/jobs/8436191?utm_source=github>) | Remote Belgium / Remote Sweden / Remote Finland and 6 more |  | 2026-12-02 |
 | JumpCloud | [Staff Software Engineer, Identity &amp; AI Platform- India](<https://jobs.lever.co/jumpcloud/b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2?utm_source=github>) | Bangalore, India - Remote |  | 2026-12-02 |
 | E2b | [Security Engineer](<https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac?utm_source=github>) | Remote - EU | $130,000 to $220,000 | 2026-12-02 |
 | KnowBe4 | [Cybersecurity Threat Researcher (Position located in Cape Town, South Africa)](<https://job-boards.greenhouse.io/knowbe4/jobs/8968603002?utm_source=github>) | Cape Town, Western Cape, South Africa |  | 2026-12-02 |
@@ -122,7 +127,6 @@
 | Snowflake | [Incident Response Engineer](<https://jobs.ashbyhq.com/snowflake/65d08da8-21bf-45af-8c04-9cdeb583eff1?utm_source=github>) | PL-Warsaw-Lixa C |  | 2026-11-25 |
 | Chainalysis | [Staff Threat Detection Engineer](<https://jobs.ashbyhq.com/chainalysis-careers/46e87d8f-0232-47bc-8c86-721e6928cbfd?utm_source=github>) | Tel Aviv Office |  | 2026-11-25 |
 | Airwallex | [Senior Software Engineer, Backend - Org &amp; Identity, SG](<https://jobs.ashbyhq.com/airwallex/0a383ae1-654d-4537-a1de-3151e50a35da?utm_source=github>) | SG - Singapore |  | 2026-11-25 |
-| Airwallex | [Senior Corporate Security Engineer](<https://jobs.ashbyhq.com/airwallex/85153dd1-27d1-43c8-a06e-41b3ff33b02f?utm_source=github>) | KR - Seoul |  | 2026-11-25 |
 | Strava | [Senior Security Engineer II](<https://jobs.ashbyhq.com/Strava/722e1065-f570-4ec4-9c17-77762808a83e?utm_source=github>) | Strava London |  | 2026-11-24 |
 | Fanatics Commerce | [Staff Security Engineer (Perimeter Security)](<https://job-boards.greenhouse.io/fanaticscommerce/jobs/4510368009?utm_source=github>) | Hyderabad, India |  | 2026-11-24 |
 | Weight Watchers | [Senior Security Engineer, Offensive Security &amp; Remediation](<https://job-boards.greenhouse.io/ww/jobs/5493422008?utm_source=github>) | Canada - Remote | $160,000 to $185,000 | 2026-11-24 |
