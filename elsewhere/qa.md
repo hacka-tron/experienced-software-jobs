@@ -4,6 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Encora | [Senior QA Automation Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5336445007?utm_source=github>) | Peru |  | 2026-12-23 |
+| Encora | [Senior QA Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5336311007?utm_source=github>) | Bolivia / Colombia / Peru and 1 more |  | 2026-12-23 |
 | 42dot | [Test Automation Engineer (SDV)](<https://jobs.ashbyhq.com/42dot/4471804f-19ba-41f4-aa06-93571dd53046?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-23 |
 | 42dot | [SW Test Engineer (SDV OS)](<https://jobs.ashbyhq.com/42dot/ed53d274-f396-416e-b4d3-1cddfbf96338?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-23 |
 | Decima International | [QA/QC Engineer — CSA](<https://job-boards.greenhouse.io/decimainternational/jobs/4738080006?utm_source=github>) | Almaty, Kazakhstan |  | 2026-12-22 |
@@ -11,7 +13,6 @@
 | Dun &amp; Bradstreet | [Software Engineer II -QA (R-20206)](<https://jobs.lever.co/dnb/e9deeb62-e89c-434b-a620-cb6b373a8551?utm_source=github>) | Hyderabad - India |  | 2026-12-22 |
 | Ping Identity | [Software Quality Assurance Engineer II](<https://job-boards.greenhouse.io/pingidentity/jobs/8990958002?utm_source=github>) | India - Bangalore |  | 2026-12-22 |
 | Graphcore | [Staff Software Engineer in Test - Firmware &amp; Systems](<https://job-boards.greenhouse.io/graphcore/jobs/8988070002?utm_source=github>) | Gdańsk, Pomeranian Voivodeship, Poland |  | 2026-12-21 |
-| Encora | [Senior QA Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5310616007?utm_source=github>) | Peru |  | 2026-12-18 |
 | Everpure | [SDET, Portworx](<https://job-boards.greenhouse.io/purestorage/jobs/8354808?utm_source=github>) | Bangalore, India |  | 2026-12-18 |
 | Graphcore | [Senior Software Engineer in Test - Firmware &amp; Systems](<https://job-boards.greenhouse.io/graphcore/jobs/8990177002?utm_source=github>) | Bristol, UK / Gdańsk, Pomeranian Voivodeship, Poland |  | 2026-12-18 |
 | 42dot | [Senior SW Test Engineer (IVI OS)](<https://jobs.ashbyhq.com/42dot/bc1606a6-0241-48fd-84a5-fc2974eec454?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-18 |
@@ -32,7 +33,6 @@
 | Span | [QA Engineer](<https://jobs.ashbyhq.com/span/925037d5-9ecf-4d39-bedf-1269d92e6784?utm_source=github>) | Bengaluru |  | 2026-12-14 |
 | Flash | [Senior Quality Automation Engineer](<https://job-boards.greenhouse.io/flash/jobs/5499545008?utm_source=github>) | Santo Domingo, Dominican Republic |  | 2026-12-12 |
 | Encora | [Senior QA Engineer Automation](<https://job-boards.greenhouse.io/encora10/jobs/5315973007?utm_source=github>) | Peru |  | 2026-12-11 |
-| Encora | [Senior QA Automation Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5323893007?utm_source=github>) | Peru |  | 2026-12-10 |
 | Truelogic | [Senior SDET - Real Estate](<https://jobs.ashbyhq.com/truelogic/98a97aeb-8b50-469f-96fb-b6e14ec37c90?utm_source=github>) | LatAm |  | 2026-12-10 |
 | Makai Labs | [Senior QA Engineer](<https://jobs.ashbyhq.com/makai-labs/b0986a43-cc00-4a39-ab4e-dde60ccce83a?utm_source=github>) | Romania / Croatia / Serbia and 2 more |  | 2026-12-09 |
 | Ivanti | [Senior Software Developer in Test](<https://job-boards.greenhouse.io/a3c41b8b71eff8c4/jobs/8230025003?utm_source=github>) | India |  | 2026-12-09 |
@@ -62,6 +62,3 @@
 | Legion | [Software Development Engineer in Test - Integrations](<https://job-boards.greenhouse.io/legion/jobs/8201621003?utm_source=github>) | Hybrid, Bangalore / Pune, India |  | 2026-11-24 |
 | Legion | [Software Development Engineer in Test - Application Software](<https://job-boards.greenhouse.io/legion/jobs/8210343003?utm_source=github>) | Hybrid, Bangalore / Pune, India |  | 2026-11-24 |
 | Encora | [Senior Performance QA Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5308130007?utm_source=github>) | Peru |  | 2026-11-24 |
-| Capco | [Senior Test Automation Engineer](<https://job-boards.greenhouse.io/capco/jobs/8411472?utm_source=github>) | Poland - Cracow |  | 2026-11-23 |
-| OneTrust | [Senior Quality Engineer - SDET](<https://job-boards.greenhouse.io/onetrust/jobs/8405036?utm_source=github>) | Bengaluru, India |  | 2026-11-23 |
-| ‎ConnectWise | [Software Test Engineer II-2](<https://job-boards.greenhouse.io/connectwise/jobs/4725592005?utm_source=github>) | Pune, IND |  | 2026-11-23 |

@@ -4,6 +4,10 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Hermanson Company | [Quality Assurance/Quality Control Engineer - On-Site](<https://job-boards.greenhouse.io/hermansoncompany/jobs/5519966008?utm_source=github>) | Boise, Idaho, United States | $130,000 to $155,000 | 2026-12-24 |
+| Fanatics Collectibles | [Staff QA Engineer (Remote)](<https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4518644009?utm_source=github>) | Dallas, TX, United States / New York, NY, United States / Seattle, WA, United States and 1 more | $144,000 to $180,000 | 2026-12-23 |
+| Clinical Architecture | [Software Test Lead](<https://job-boards.greenhouse.io/clinicalarchitecture/jobs/5336171007?utm_source=github>) | Indianapolis, Indiana, United States |  | 2026-12-23 |
+| Blueprint Technologies | [Manual Test Engineer- Gaming](<https://job-boards.greenhouse.io/bpcs/jobs/8511816?utm_source=github>) | Redmond, WA | $62,400 to $64,480 | 2026-12-23 |
 | Accenture Federal Services | [Performance and Automated Testing Lead](<https://boards.greenhouse.io/accenturefederalservices/jobs/4738144006?gh_jid=4738144006&amp;utm_source=github>) | Washington, DC | $94,000 to $187,600 | 2026-12-23 |
 | Prevail | [Quality Assurance Engineer](<https://job-boards.greenhouse.io/prevail/jobs/5518922008?utm_source=github>) | United States - Remote | $85,000 to $115,000 | 2026-12-22 |
 | Aypa Power | [Sr. Performance Engineer](<https://job-boards.greenhouse.io/aypapower/jobs/5514425008?utm_source=github>) | United States |  | 2026-12-22 |
@@ -18,7 +22,6 @@
 | Verra Mobility | [Senior Quality Assurance Engineer](<https://job-boards.greenhouse.io/verramobility/jobs/4729564006?utm_source=github>) | IN\_Indianapolis\_HQ |  | 2026-12-16 |
 | Cerebras | [Senior Inference ML API SDET](<https://jobs.ashbyhq.com/cerebras/cf45f13c-b6a9-4df2-b6c3-eefea14a024f?utm_source=github>) | Sunnyvale, CA / Toronto, CAN |  | 2026-12-16 |
 | Hudu | [QA Analyst](<https://jobs.ashbyhq.com/hudu/f1eaad34-69a8-48f0-86c6-d28bcbc4102a?utm_source=github>) | United States | $70,000 to $100,000 | 2026-12-16 |
-| Clera | [QA Engineer](<https://jobs.ashbyhq.com/Clera/748dda47-d22e-4e2e-957e-b26a5741f962?utm_source=github>) | San Francisco | $180,000 to $200,000 | 2026-12-16 |
 | Grüns | [Quality Assurance Lead](<https://job-boards.greenhouse.io/gruns/jobs/5512537008?utm_source=github>) | Roanoke, Texas |  | 2026-12-16 |
 | Protolabs | [Senior Software Quality Engineer](<https://jobs.lever.co/protolabs/bbe38382-a369-46de-a7cb-88d5b51d0ad0?utm_source=github>) | Maple Plain, MN | $114,300 to $171,500 | 2026-12-16 |
 | Discord | [QA Automation Engineer, Oracle ERP](<https://job-boards.greenhouse.io/discord/jobs/8987422002?utm_source=github>) | San Francisco Bay Area / Remote (U.S.) | $156,000 to $175,500 | 2026-12-15 |
@@ -39,7 +42,6 @@
 | Accenture Federal Services | [Quality Assurance Engineer Lead](<https://boards.greenhouse.io/accenturefederalservices/jobs/4735497006?gh_jid=4735497006&amp;utm_source=github>) | Chantilly, VA / Herndon, VA | $103,200 to $196,400 | 2026-12-10 |
 | Rain Technologies | [Senior QA Engineer](<https://jobs.ashbyhq.com/rain-technologies/6d4020fd-980e-4413-b593-8665cd4ef4cf?utm_source=github>) | United States | $165,000 to $185,000 | 2026-12-09 |
 | Plenful | [Senior Quality Assurance Engineer](<https://jobs.ashbyhq.com/plenful/d3166154-4e4d-4062-97ba-fc567cbfe360?utm_source=github>) | San Francisco, CA | $116,000 to $163,000 | 2026-12-09 |
-| Clinical Architecture | [Software Test Lead](<https://job-boards.greenhouse.io/clinicalarchitecture/jobs/5321504007?utm_source=github>) | Indianapolis, Indiana, United States |  | 2026-12-09 |
 | Reliable Robotics | [Sr. Software Integration and Test Engineer](<https://jobs.ashbyhq.com/reliable-robotics/cf32cb72-1c56-4eba-bbe0-a3c154f692fd?utm_source=github>) | Remote / Mountain View, CA | $185,000 to $230,000 | 2026-12-08 |
 | Reliable Robotics | [Displays Software Test Engineer](<https://jobs.ashbyhq.com/reliable-robotics/6ee373f1-0118-440e-9c63-05b4fe433d89?utm_source=github>) | Mountain View, CA / San Diego, CA | $155,000 to $215,000 | 2026-12-07 |
 | Accenture Federal Services | [Quality Assurance Software Tester](<https://boards.greenhouse.io/accenturefederalservices/jobs/4734605006?gh_jid=4734605006&amp;utm_source=github>) | Herndon, VA | $89,000 to $170,200 | 2026-12-07 |
@@ -77,5 +79,3 @@
 | Veeva Systems | [Software Engineer in Test](<https://jobs.lever.co/veeva/48dd28f0-4bb2-4c20-bab5-d5e1ba61ef22?utm_source=github>) | California - Pleasanton | $75,000 to $150,000 | 2026-11-24 |
 | Saronic | [Quality Assurance Engineer](<https://jobs.ashbyhq.com/saronic/1ef2c166-09df-4eaf-9070-b41fe271e5b5?utm_source=github>) | Austin, TX |  | 2026-11-24 |
 | PlayStation Global | [Software Development Engineer in Test II](<https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269318004?utm_source=github>) | United States, San Diego, CA / United States, San Mateo, CA |  | 2026-11-24 |
-| Litellm | [Performance Engineer, Load Testing](<https://jobs.ashbyhq.com/litellm/88e821ac-6a98-446e-829e-2188c0e67f64?utm_source=github>) | San Francisco |  | 2026-11-23 |
-| Pickle Robot | [Senior Software Quality Assurance Engineer](<https://jobs.lever.co/picklerobot/eed4ba70-2055-43f9-a57d-3fb5f6a2a897?utm_source=github>) | Charlestown, MA | $128,000 to $166,000 | 2026-11-23 |

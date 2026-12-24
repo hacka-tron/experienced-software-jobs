@@ -4,17 +4,18 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Encora | [Semi Senior Angular Developer](<https://job-boards.greenhouse.io/encora10/jobs/5336145007?utm_source=github>) | Peru |  | 2026-12-23 |
+| Robin Radar | [FrontEnd Developer](<https://jobs.ashbyhq.com/robin-radar/910b3862-b3d8-48d4-bb49-5cf081d7d462?utm_source=github>) | Delft |  | 2026-12-23 |
+| Topsort | [Senior Frontend Developer](<https://job-boards.greenhouse.io/topsort/jobs/5519209008?utm_source=github>) | Bogotá, Bogotá, Colombia / Buenos Aires, Buenos Aires, Argentina / Lima, Peru and 2 more |  | 2026-12-23 |
+| Legion | [Senior Frontend Engineer](<https://job-boards.greenhouse.io/legion/jobs/7788256003?utm_source=github>) | Hybrid, Bucharest, Romania |  | 2026-12-23 |
 | Coderio | [Sr Frontend Engineer](<https://jobs.lever.co/coderio/7e9200e6-5d9f-462d-a6f9-906540d51d5a?utm_source=github>) | Argentina |  | 2026-12-22 |
-| Uipath | [Senior Front End Engineer, StudioWeb](<https://jobs.ashbyhq.com/uipath/114d4c7a-e02e-4ab1-8e92-6961fa3ac281?utm_source=github>) | Bucharest |  | 2026-12-22 |
 | Loadsmart | [Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](<https://jobs.lever.co/loadsmart/d1b8ea20-ff3c-45a2-a254-b342b9a48787?utm_source=github>) | São Paulo / Remote |  | 2026-12-21 |
-| PlayStation Global | [Senior UI &amp; Tools Programmer (6 months)](<https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6302101004?utm_source=github>) | United Kingdom, London |  | 2026-12-21 |
 | Thumbtack | [Senior Software Engineer, Design Systems](<https://jobs.ashbyhq.com/thumbtack/19c470f0-2e30-4b2d-9f8d-251d84e615fd?utm_source=github>) | Remote, Ontario / Remote, British Columbia |  | 2026-12-18 |
 | Capco | [Software Engineer (Python, DevOps &amp; UI)](<https://job-boards.greenhouse.io/capco/jobs/8496977?utm_source=github>) | Canada - Toronto |  | 2026-12-18 |
 | Entrata | [Sr. Software Engineer (PHP &amp; React)](<https://jobs.lever.co/entrata/2ba5f6b2-bc88-4d14-a51c-c2b1b08bc281?utm_source=github>) | Pune, India |  | 2026-12-17 |
 | Airwallex | [Senior Software Engineer (Frontend)](<https://jobs.ashbyhq.com/airwallex/39db576a-4c90-4237-8186-5e59c896c022?utm_source=github>) | SG - Singapore |  | 2026-12-17 |
 | EarnIn | [Senior Web Engineer](<https://job-boards.greenhouse.io/earnin/jobs/8496918?utm_source=github>) | Vancouver, Canada |  | 2026-12-16 |
 | Truelogic | [Front-End Engineer (Mid Level) – Digital Agency &#124; Bogota, Colombia](<https://jobs.ashbyhq.com/truelogic/13a4ab1d-c3d1-4585-b3d0-4dd40823e5b7?utm_source=github>) | Bogota |  | 2026-12-14 |
-| Robinhood | [Staff Web Engineer, Advisory Products](<https://boards.greenhouse.io/robinhood/jobs/8302246?t=gh_src=&amp;gh_jid=8302246&amp;utm_source=github>) | Toronto, Canada |  | 2026-12-14 |
 | Plane | [Senior Software Engineer, Frontend (React)](<https://jobs.ashbyhq.com/plane/4eaf1eaa-3e92-4310-95b2-7b20baff7fa3?utm_source=github>) | Hyderabad, India |  | 2026-12-14 |
 | Alarm.com | [Software Engineer II – Web Platform](<https://job-boards.greenhouse.io/alarmcom/jobs/8975047002?utm_source=github>) | Kraków, Lesser Poland Voivodeship, Poland |  | 2026-12-14 |
 | Alarm.com | [Senior Software Engineer – Web Platform &amp; Localization](<https://job-boards.greenhouse.io/alarmcom/jobs/8975043002?utm_source=github>) | Kraków, Lesser Poland Voivodeship, Poland |  | 2026-12-14 |
@@ -39,4 +40,3 @@
 | Ping Identity | [Senior UX Engineer](<https://job-boards.greenhouse.io/pingidentity/jobs/8936646002?utm_source=github>) | CAN - Vancouver, BC - Hybrid |  | 2026-11-25 |
 | ‎ConnectWise | [Senior Front-End Engineer II](<https://job-boards.greenhouse.io/connectwise/jobs/4755744005?utm_source=github>) | Pune |  | 2026-11-25 |
 | Legion | [Frontend Engineer](<https://job-boards.greenhouse.io/legion/jobs/8046897003?utm_source=github>) | Hybrid, Bucharest, Romania |  | 2026-11-24 |
-| Uipath | [Senior Software Engineer- UI Automation](<https://jobs.ashbyhq.com/uipath/92db530d-7c96-4ef0-8d22-cb59b01179bf?utm_source=github>) | Bucharest |  | 2026-11-23 |

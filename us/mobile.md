@@ -4,6 +4,10 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Braze | [Senior Software Engineer II, iOS](<https://job-boards.greenhouse.io/braze/jobs/8499045?utm_source=github>) | San Francisco / Chicago / Austin and 1 more | $172,000 to $306,000 | 2026-12-23 |
+| Braze | [Senior Software Engineer, iOS](<https://job-boards.greenhouse.io/braze/jobs/8498650?utm_source=github>) | San Francisco / Chicago / Austin and 1 more | $144,000 to $258,000 | 2026-12-23 |
+| Gallup | [Senior Software Engineer - iOS](<https://job-boards.greenhouse.io/gallup/jobs/4552385009?utm_source=github>) | Omaha Riverfront | $130,000 to $140,000 | 2026-12-23 |
+| Gallup | [Android Developer](<https://job-boards.greenhouse.io/gallup/jobs/4552174009?utm_source=github>) | Omaha Riverfront | $100,000 to $110,000 | 2026-12-23 |
 | Wispr Flow | [Mobile Product Engineer, Android](<https://jobs.ashbyhq.com/wispr-flow/68e31179-ef11-496a-8f12-795fe4a2f8ef?utm_source=github>) | San Francisco | $220,000 to $350,000 | 2026-12-22 |
 | Clera | [Senior Mobile Engineer](<https://jobs.ashbyhq.com/Clera/28be9874-f93e-45f5-a2c4-1c6ec24fc82e?utm_source=github>) | remote | $120,000 | 2026-12-19 |
 | CentralReach | [Senior Software Engineer (Mobile)](<https://job-boards.greenhouse.io/centralreach/jobs/4557466009?utm_source=github>) | Remote - US | $160,000 to $180,000 | 2026-12-17 |
@@ -22,11 +26,8 @@
 | Robinhood | [Android Engineer, Crypto Core Trading](<https://boards.greenhouse.io/robinhood/jobs/8477674?t=gh_src=&amp;gh_jid=8477674&amp;utm_source=github>) | Menlo Park, CA | $128,000 to $150,000 | 2026-12-14 |
 | Robinhood | [iOS Engineer II, Government Products](<https://boards.greenhouse.io/robinhood/jobs/8477846?t=gh_src=&amp;gh_jid=8477846&amp;utm_source=github>) | Menlo Park, CA | $166,000 to $195,000 | 2026-12-14 |
 | Mirage | [Software Engineer, iOS](<https://jobs.ashbyhq.com/mirage/ae1d4c72-7e9a-491b-bc8b-babffe19f48a?utm_source=github>) | Union Square, New York City | $175,000 to $300,000 | 2026-12-14 |
-| Beaconai | [Software Engineer, iOS/Mobile](<https://jobs.ashbyhq.com/beaconai/6d770e63-7839-4116-8258-b61cbe32544d?utm_source=github>) | San Carlos - Hybrid | $135,000 to $168,000 | 2026-12-12 |
-| Beaconai | [Senior Software Engineer, iOS/Mobile](<https://jobs.ashbyhq.com/beaconai/411cd030-7db3-4327-ae39-ecfe40fefcd3?utm_source=github>) | San Carlos - Hybrid | $173,000 to $215,000 | 2026-12-12 |
-| Beaconai | [Staff Software Engineer, iOS/Mobile](<https://jobs.ashbyhq.com/beaconai/40521292-7222-4b18-96f0-2ff4e87c5897?utm_source=github>) | San Carlos - Hybrid | $215,000 to $235,000 | 2026-12-12 |
 | TextNow, Inc. | [Software Developer, Android (Growth)](<https://job-boards.greenhouse.io/textnowinc/jobs/4549312009?utm_source=github>) | San Francisco, CA - Hybrid | $148,700 to $298,800 | 2026-12-11 |
-| Nametag | [Senior iOS Engineer](<https://job-boards.greenhouse.io/nametag/jobs/4549104009?utm_source=github>) | Remote | $160,000 to $185,000 | 2026-12-11 |
+| Nametag | [Senior iOS Engineer](<https://job-boards.greenhouse.io/nametag/jobs/4549104009?utm_source=github>) | Remote | $120,000 to $190,000 | 2026-12-11 |
 | Fanatics Inc. | [Senior iOS Engineer (FES)](<https://job-boards.greenhouse.io/fanaticsinc/jobs/4548771009?utm_source=github>) | New York, NY, United States | $121,000 to $200,000 | 2026-12-11 |
 | Epianeuro | [Senior Software Engineer, Patient &amp; Clinician Mobile Applications](<https://jobs.ashbyhq.com/epianeuro/c57b9235-0db7-4578-86fe-d31f24172915?utm_source=github>) | Alameda HQ | $160,000 to $195,000 | 2026-12-10 |
 | Crunchyroll, LLC | [Senior Software Engineer, Manga (Mobile)](<https://boards.greenhouse.io/crunchyroll/jobs/8447928?gh_jid=8447928&amp;utm_source=github>) | Los Angeles, California, United States | $183,400 to $225,000 | 2026-12-10 |

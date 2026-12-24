@@ -4,6 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Braze | [Senior Software Engineer II, iOS](<https://job-boards.greenhouse.io/braze/jobs/8499015?utm_source=github>) | Toronto |  | 2026-12-23 |
+| Braze | [Senior Software Engineer, iOS](<https://job-boards.greenhouse.io/braze/jobs/8498594?utm_source=github>) | Toronto / São Paulo |  | 2026-12-23 |
 | Noto | [Senior Mobile Engineer (React Native)](<https://jobs.ashbyhq.com/noto/512f5a58-2923-4de7-995d-4d853c290bf5?utm_source=github>) | Bogotá, Colombia |  | 2026-12-22 |
 | Gen Digital | [Senior Principal Software Engineer - Mobile Platforms](<https://jobs.ashbyhq.com/gen-digital/420ad769-516d-4e3b-b910-81ac36ae63c4?utm_source=github>) | IRL - Dublin |  | 2026-12-16 |
 | Via | [Senior iOS Engineer](<https://job-boards.greenhouse.io/via/jobs/8987957002?utm_source=github>) | Tel Aviv |  | 2026-12-16 |

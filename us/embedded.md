@@ -4,7 +4,13 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
-| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-23 |
+| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-24 |
+| Brinc | [Principal Embedded Software Engineer - Imaging &amp; Video](<https://jobs.ashbyhq.com/brinc/83bbdf8a-8352-4c2c-8985-0d3f99d16970?utm_source=github>) | Seattle, WA | $110,000 to $250,000 | 2026-12-24 |
+| Saronic | [Robotics Software Engineer - Network](<https://jobs.ashbyhq.com/saronic/6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b?utm_source=github>) | Austin, TX |  | 2026-12-23 |
+| Saronic | [Robotics Software Engineer - Video](<https://jobs.ashbyhq.com/saronic/26fa5cb1-8630-4a66-b22b-e87ae6929a05?utm_source=github>) | Austin, TX |  | 2026-12-23 |
+| Overviewenergy | [Principal Embedded Systems Engineer](<https://jobs.ashbyhq.com/overviewenergy/9e4ef022-abc5-47a9-8977-5f88336ed5ae?utm_source=github>) | Ashburn HQ | $180,000 to $230,000 | 2026-12-23 |
+| Allwyn Corp | [Senior Embedded Engineer](<https://jobs.ashbyhq.com/allwyn-corp/bd8f8e2c-141e-4b4c-9c2a-23fa5be5b824?utm_source=github>) | Allwyn US - Hybrid |  | 2026-12-23 |
+| Distro | [Robotics Software Engineer](<https://jobs.lever.co/distro/afd98cb7-4cc5-46b8-afbc-3af85c1f7c11?utm_source=github>) | Tampa, Florida |  | 2026-12-23 |
 | Apptronik | [Senior Robot Platform Software Engineer](<https://boards.greenhouse.io/apptronik/jobs/6304956004?gh_jid=6304956004&amp;utm_source=github>) | Austin, TX |  | 2026-12-23 |
 | Saronic | [Robotics Software Engineer - Guidance &amp; Controls](<https://jobs.ashbyhq.com/saronic/9b77f584-bca7-4349-bd25-c050e1244df9?utm_source=github>) | Austin, TX |  | 2026-12-22 |
 | Rocket Lab Corporation | [Principal Embedded Software Engineer](<https://job-boards.greenhouse.io/rocketlab/jobs/8242084003?utm_source=github>) | Chantilly, VA | $143,300 to $214,850 | 2026-12-22 |
@@ -13,7 +19,6 @@
 | Varda Space Industries | [Senior Space Embedded Software Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8241940003?gh_jid=8241940003&amp;utm_source=github>) | El Segundo, California, United States | $169,067 to $216,031 | 2026-12-22 |
 | Anduril | [Senior Robotics Software Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5335093007?gh_jid=5335093007&amp;utm_source=github>) | Waltham, Massachusetts, United States | $191,000 to $253,000 | 2026-12-22 |
 | Anduril | [Senior Robotics Software Engineer, Payloads](<https://boards.greenhouse.io/andurilindustries/jobs/5334658007?gh_jid=5334658007&amp;utm_source=github>) | Costa Mesa, California, United States | $220,000 to $292,000 | 2026-12-22 |
-| Allwyn Corp | [Senior Embedded Engineer](<https://jobs.ashbyhq.com/allwyn-corp/bd8f8e2c-141e-4b4c-9c2a-23fa5be5b824?utm_source=github>) | Allwyn US - Hybrid |  | 2026-12-22 |
 | Aerovect | [Embedded Linux Software Engineer](<https://jobs.ashbyhq.com/AeroVect/579ecbe0-fd54-4d55-8e4b-c0762b29ecfb?utm_source=github>) | Atlanta - Onsite |  | 2026-12-22 |
 | Katalyst Space Technologies | [Embedded Systems Engineer II](<https://job-boards.greenhouse.io/katalyst/jobs/6301586004?utm_source=github>) | Broomfield, Colorado, United States | $115,000 to $150,000 | 2026-12-21 |
 | Figure | [Firmware Engineer](<https://job-boards.greenhouse.io/figureai/jobs/4737891006?utm_source=github>) | San Jose, CA | $160,000 to $250,000 | 2026-12-21 |
@@ -52,7 +57,6 @@
 | Samsung Semiconductor | [Senior Staff Firmware Engineer](<https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8225670003?utm_source=github>) | San Jose, California, United States | $189,000 to $301,000 | 2026-12-10 |
 | Anduril | [Robotics Software Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5323745007?gh_jid=5323745007&amp;utm_source=github>) | Waltham, Massachusetts, United States | $132,000 to $175,000 | 2026-12-10 |
 | Anduril | [Software Engineer, Robotics Tracking and Fusion](<https://boards.greenhouse.io/andurilindustries/jobs/5323641007?gh_jid=5323641007&amp;utm_source=github>) | Waltham, Massachusetts, United States / Washington, District of Columbia, United States | $167,000 to $222,000 | 2026-12-10 |
-| Haydenai | [Senior Embedded Software Engineer](<https://jobs.ashbyhq.com/haydenai/56cc3fda-f63d-45ec-994b-31217ed62a9c?utm_source=github>) | San Francisco HQ Office | $221,187 to $230,000 | 2026-12-10 |
 | Anduril | [Staff Mission Software Engineer, Air Vehicle Autonomy, GenSWE](<https://boards.greenhouse.io/andurilindustries/jobs/5323481007?gh_jid=5323481007&amp;utm_source=github>) | Costa Mesa, California, United States / Seattle, Washington, United States / Washington, District of Columbia, United States | $220,000 to $292,000 | 2026-12-10 |
 | Anduril | [Senior Mission Software Engineer, Air Vehicle Autonomy, GenSWE](<https://boards.greenhouse.io/andurilindustries/jobs/5323480007?gh_jid=5323480007&amp;utm_source=github>) | Costa Mesa, California, United States / Seattle, Washington, United States / Washington, District of Columbia, United States | $191,000 to $254,000 | 2026-12-10 |
 | Anduril | [Staff Mission Software Engineer, Air Vehicle Autonomy, C++](<https://boards.greenhouse.io/andurilindustries/jobs/5323475007?gh_jid=5323475007&amp;utm_source=github>) | Costa Mesa, California, United States / Seattle, Washington, United States / Washington, District of Columbia, United States | $220,000 to $292,000 | 2026-12-10 |
@@ -113,8 +117,6 @@
 | SpaceX | [Software Engineer, Linux Kernel](<https://boards.greenhouse.io/spacex/jobs/8966030002?gh_jid=8966030002&amp;utm_source=github>) | Palo Alto, CA / Seattle, WA | $140,000 to $225,000 | 2026-11-30 |
 | Swarmaero | [Flight Software Engineer](<https://jobs.ashbyhq.com/swarmaero/c0e00b2f-aa0e-4e49-84e7-ec3122c47d21?utm_source=github>) | Oxnard | $145,000 to $200,000 | 2026-11-30 |
 | SpaceX | [Wireless Firmware Engineer (Starlink Mobile)](<https://boards.greenhouse.io/spacex/jobs/8965841002?gh_jid=8965841002&amp;utm_source=github>) | Redmond, WA / Palo Alto, CA | $145,000 to $200,000 | 2026-11-30 |
-| Beaconai | [Senior Software Engineer, Advanced Pilot Assistant Software (Autonomy/Robotics)](<https://jobs.ashbyhq.com/beaconai/05594255-a0b9-4249-bb4f-4ecb322848ed?utm_source=github>) | San Carlos - Hybrid | $173,000 to $215,000 | 2026-11-30 |
-| Beaconai | [Staff Software Engineer, Advanced Pilot Assistant Software (Autonomy/Robotics)](<https://jobs.ashbyhq.com/beaconai/2c426d9d-87ec-4858-bddc-06cf157b50f2?utm_source=github>) | San Carlos - Hybrid | $215,000 to $235,000 | 2026-11-30 |
 | Rivian and Volkswagen Group Technologies | [Staff Embedded Software Engineer, Power Modes](<https://jobs.ashbyhq.com/rivianvw.tech/67ba4bc7-f992-443f-92cc-0f22da433c82?utm_source=github>) | Palo Alto, California | $186,000 to $255,750 | 2026-11-30 |
 | SpaceX | [Sr. Software Engineer, Linux Kernel](<https://boards.greenhouse.io/spacex/jobs/8957633002?gh_jid=8957633002&amp;utm_source=github>) | Palo Alto, CA / Seattle, WA | $180,000 to $330,000 | 2026-11-30 |
 | Echo Neurotechnologies | [Senior Firmware Engineer](<https://job-boards.greenhouse.io/echo/jobs/4523217009?utm_source=github>) | San Francisco, CA | $194,000 to $212,000 | 2026-11-30 |
@@ -135,8 +137,3 @@
 | Webai | [Embedded Systems Engineer](<https://jobs.ashbyhq.com/webAI/6764eae8-73bd-41bc-927e-88e449f28fe8?utm_source=github>) | Austin, TX / Remote Office / Washington D.C. Area |  | 2026-11-24 |
 | KCF Technologies | [Embedded Software Engineer](<https://job-boards.greenhouse.io/kcftechnologies/jobs/6270054004?utm_source=github>) | State College, Pennsylvania, United States |  | 2026-11-24 |
 | Goventi | [Senior Autonomous Vehicle Production &amp; Integration Engineer](<https://jobs.ashbyhq.com/GoVenti/9cc0c818-ca33-46ea-bc2d-74922fc4eaec?utm_source=github>) | Mississippi |  | 2026-11-24 |
-| Samsung Semiconductor | [Firmware Engineer](<https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8202819003?utm_source=github>) | San Jose, California, United States | $110,000 to $160,000 | 2026-11-23 |
-| TrellisWare Technologies | [Software Engineer, Embedded Linux](<https://job-boards.greenhouse.io/trelliswaretechnologies/jobs/4514737009?utm_source=github>) | San Diego, California | $115,000 to $200,000 | 2026-11-23 |
-| Rocket Lab Corporation | [Senior Embedded Software Engineer II](<https://job-boards.greenhouse.io/rocketlab/jobs/8214283003?utm_source=github>) | Chantilly, VA / Tucson, AZ | $143,300 to $214,850 | 2026-11-23 |
-| Noda AI | [Senior Edge Autonomy Engineer](<https://jobs.ashbyhq.com/noda-ai/b1f9fd63-d3a1-42a9-aede-487a100faed3?utm_source=github>) | Austin |  | 2026-11-23 |
-| Aeva | [Principal Embedded Software Engineer](<https://jobs.lever.co/aeva/b852976f-c78c-4aaf-942a-58cd2e8a5d06?utm_source=github>) | Mountain View, CA | $181,300 to $245,300 | 2026-11-23 |

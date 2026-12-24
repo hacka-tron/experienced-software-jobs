@@ -4,6 +4,9 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Aledade | [Software Engineer II- Front End](<https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940?utm_source=github>) | Remote, United States | $124,000 to $167,000 | 2026-12-23 |
+| Barbaricum | [Journeyman SharePoint Developer/Web Developer - Fort Meade, MD](<https://job-boards.greenhouse.io/barbaricum/jobs/5519656008?utm_source=github>) | Fort Meade, MD |  | 2026-12-23 |
+| Baseten | [Frontend Engineer](<https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5?utm_source=github>) | San Francisco / New York | $200,000 to $350,000 | 2026-12-23 |
 | Archy | [Staff Frontend Software Engineer](<https://jobs.ashbyhq.com/Archy/6ccab302-5c12-47f5-bb69-277b500959d3?utm_source=github>) | United States | $190,000 to $220,000 | 2026-12-22 |
 | Leantechniques | [Angular Engineer](<https://jobs.ashbyhq.com/leantechniques/4e3dec19-67c6-4f87-8ecf-b5c6f599d77b?utm_source=github>) | Remote |  | 2026-12-22 |
 | Stone - Linkedin | [SOFTWARE ENGINEER Pleno C# com React.](<https://job-boards.greenhouse.io/stone/jobs/8238790003?utm_source=github>) | Remoto |  | 2026-12-21 |
@@ -50,8 +53,3 @@
 | Robinhood | [Software Engineer, Web, Government Products](<https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&amp;gh_jid=8355577&amp;utm_source=github>) | Menlo Park, CA / New York, NY | $166,000 to $195,000 | 2026-11-25 |
 | Adaptive Financial Consulting | [Senior Frontend Engineer (React) &#124; Contract &#124; New York City](<https://job-boards.greenhouse.io/adaptivefinancialconsulting/jobs/8401744?utm_source=github>) | New York | $187,200 to $228,800 | 2026-11-25 |
 | The Trade Desk | [Front-End Engineer II - Data Marketplace Experiences](<https://job-boards.greenhouse.io/thetradedesk/jobs/5294066007?utm_source=github>) | New York | $103,200 to $189,200 | 2026-11-24 |
-| Gradial | [Staff Software Engineer, Web or Email Infrastructure](<https://job-boards.greenhouse.io/gradial/jobs/4519628009?utm_source=github>) | Seattle, WA | $175,000 to $265,000 | 2026-11-23 |
-| Redhorsecorp | [Web Developer](<https://jobs.lever.co/redhorsecorp/35b8d11f-837c-4f39-b103-1a389929df92?utm_source=github>) | Washington, DC | $180,000 to $200,000 | 2026-11-23 |
-| The Trade Desk | [Front-End Engineer II - Reporting](<https://job-boards.greenhouse.io/thetradedesk/jobs/5303374007?utm_source=github>) | Bellevue | $103,200 to $189,200 | 2026-11-23 |
-| Sardine | [Web SDK Engineer](<https://jobs.ashbyhq.com/sardine/192008b1-8041-441c-9182-ef90e03531af?utm_source=github>) | United States / Poland / Canada | $170,000 to $220,000 | 2026-11-23 |
-| Accenture Federal Services | [ServiceNow UI/UX Developer](<https://boards.greenhouse.io/accenturefederalservices/jobs/4707673006?gh_jid=4707673006&amp;utm_source=github>) | Herndon, VA | $100,200 to $203,400 | 2026-11-23 |
