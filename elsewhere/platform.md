@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Clera | [Platform Engineer](<https://jobs.ashbyhq.com/Clera/b024de26-045a-4c16-b142-cb06d4f7511c?utm_source=github>) | Berlin |  | 2026-12-24 |
 | Zscaler | [Principal DevOps Engineer](<https://job-boards.greenhouse.io/zscaler/jobs/5298621007?utm_source=github>) | Bangalore, IND |  | 2026-12-24 |
 | Tailscale | [Software Engineer, Infrastructure &amp; Tooling](<https://job-boards.greenhouse.io/tailscale/jobs/4766948005?utm_source=github>) | Remote (Canada) |  | 2026-12-24 |
 | Encora | [Senior Snowflake Platform &amp; Data Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5336371007?utm_source=github>) | Colombia |  | 2026-12-23 |
@@ -75,6 +76,7 @@
 | Backblaze | [Site Reliability Engineer II](<https://job-boards.greenhouse.io/backblaze/jobs/5499232008?utm_source=github>) | Remote - Colombia / Remote - Costa Rica / Remote - Mexico |  | 2026-12-16 |
 | Black Duck Software, Inc. | [SRE 3 / ProdOps 3](<https://job-boards.greenhouse.io/blackduck/jobs/5503469008?utm_source=github>) | Bengaluru |  | 2026-12-16 |
 | Verisign | [Site Reliability Engineer - Kubernetes](<https://job-boards.greenhouse.io/verisign/jobs/8235764003?utm_source=github>) | Villars-sur-Glâne,Fribourg,Switzerland |  | 2026-12-16 |
+| Xsolla | [DevSecOps Engineer (Mid-level / Senior)](<https://jobs.lever.co/xsolla/24e21ad5-573d-4ae0-9356-950ce61d0bc7?utm_source=github>) | Montreal |  | 2026-12-16 |
 | Take-Two Interactive Software, Inc. | [Observability Engineer II](<https://job-boards.greenhouse.io/taketwo/jobs/8412063?utm_source=github>) | Bangalore, Karnataka, India |  | 2026-12-16 |
 | Obsidian Security | [Senior Platform Engineer - Agentic SDLC](<https://job-boards.greenhouse.io/obsidiansecurity/jobs/5512189008?utm_source=github>) | Taipei, Taiwan / Sydney, New South Wales, Australia |  | 2026-12-15 |
 | Stack AI | [Senior DevOps Engineer](<https://jobs.ashbyhq.com/stack-ai/7c1fa319-14d8-4f79-92c8-cd5c0369b0a0?utm_source=github>) | Vancouver / Poland - Warsaw Office |  | 2026-12-15 |
@@ -207,8 +209,3 @@
 | Qube Research &amp; Technologies | [Senior Software Engineer – Systems &amp; Infrastructure](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8951047002?utm_source=github>) | Hong Kong |  | 2026-11-25 |
 | Airwallex | [Software Engineer II - Financial Platform](<https://jobs.ashbyhq.com/airwallex/64f4b43e-586e-4a9f-b96f-f9725f4ba1b9?utm_source=github>) | SG - Singapore |  | 2026-11-25 |
 | Airwallex | [Senior Software Engineer - Financial Platform](<https://jobs.ashbyhq.com/airwallex/45b65dc1-ecf4-4d10-9e7e-61f433dbd81a?utm_source=github>) | SG - Singapore |  | 2026-11-25 |
-| Qube Research &amp; Technologies | [Network SRE - Cloud](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8960471002?utm_source=github>) | London / Singapore |  | 2026-11-24 |
-| Neko Health | [Production Engineer](<https://jobs.ashbyhq.com/neko-health/e91f6155-481a-4913-8643-c06afcfa3e38?utm_source=github>) | Stockholm |  | 2026-11-24 |
-| Neuralconcept | [Platform Engineer - Release and Distribution](<https://jobs.ashbyhq.com/neuralconcept/d55dc112-aa6c-49ae-a088-20c4ecef6fc8?utm_source=github>) | Pune |  | 2026-11-24 |
-| Neuralconcept | [Platform Engineer - Security &amp; Reliability](<https://jobs.ashbyhq.com/neuralconcept/c93995c1-84a7-4a73-a12c-e167090c36b2?utm_source=github>) | Pune |  | 2026-11-24 |
-| Bluelightconsulting | [DevOps Engineer - Latin America, Remote](<https://jobs.lever.co/bluelightconsulting/1d39b230-39d6-4e64-9908-09846da7b140?utm_source=github>) | Santa Cruz, Bolivia / Masaya, Nicaragua / Granada, Nicaragua and 97 more |  | 2026-11-24 |

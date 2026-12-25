@@ -7,6 +7,9 @@
 | Aledade | [Software Engineer II- Front End](<https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940?utm_source=github>) | Remote, United States | $124,000 to $167,000 | 2026-12-23 |
 | Barbaricum | [Journeyman SharePoint Developer/Web Developer - Fort Meade, MD](<https://job-boards.greenhouse.io/barbaricum/jobs/5519656008?utm_source=github>) | Fort Meade, MD |  | 2026-12-23 |
 | Baseten | [Frontend Engineer](<https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5?utm_source=github>) | San Francisco / New York | $200,000 to $350,000 | 2026-12-23 |
+| Beaconai | [Software Engineer, Frontend/Web App](<https://jobs.ashbyhq.com/beaconai/d49c57db-78a9-4e2c-9171-d4eafc66896c?utm_source=github>) | San Carlos - Hybrid | $135,000 to $168,000 | 2026-12-23 |
+| Beaconai | [Senior Software Engineer, Frontend/Web App](<https://jobs.ashbyhq.com/beaconai/feb26b86-c701-4125-a2e4-6d0c8fd12f66?utm_source=github>) | San Carlos - Hybrid | $173,000 to $215,000 | 2026-12-23 |
+| Beaconai | [Staff Software Engineer, Frontend/Web App](<https://jobs.ashbyhq.com/beaconai/e0ca70d0-6652-4348-8037-269f9015d566?utm_source=github>) | San Carlos - Hybrid | $215,000 to $235,000 | 2026-12-23 |
 | Archy | [Staff Frontend Software Engineer](<https://jobs.ashbyhq.com/Archy/6ccab302-5c12-47f5-bb69-277b500959d3?utm_source=github>) | United States | $190,000 to $220,000 | 2026-12-22 |
 | Leantechniques | [Angular Engineer](<https://jobs.ashbyhq.com/leantechniques/4e3dec19-67c6-4f87-8ecf-b5c6f599d77b?utm_source=github>) | Remote |  | 2026-12-22 |
 | Stone - Linkedin | [SOFTWARE ENGINEER Pleno C# com React.](<https://job-boards.greenhouse.io/stone/jobs/8238790003?utm_source=github>) | Remoto |  | 2026-12-21 |
@@ -52,4 +55,3 @@
 | Runetech | [Front End Engineer](<https://jobs.ashbyhq.com/runetech/ceada939-401c-4f58-85fc-66fe494b0a84?utm_source=github>) | Rosslyn, VA | $180,000 to $215,000 | 2026-11-30 |
 | Robinhood | [Software Engineer, Web, Government Products](<https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&amp;gh_jid=8355577&amp;utm_source=github>) | Menlo Park, CA / New York, NY | $166,000 to $195,000 | 2026-11-25 |
 | Adaptive Financial Consulting | [Senior Frontend Engineer (React) &#124; Contract &#124; New York City](<https://job-boards.greenhouse.io/adaptivefinancialconsulting/jobs/8401744?utm_source=github>) | New York | $187,200 to $228,800 | 2026-11-25 |
-| The Trade Desk | [Front-End Engineer II - Data Marketplace Experiences](<https://job-boards.greenhouse.io/thetradedesk/jobs/5294066007?utm_source=github>) | New York | $103,200 to $189,200 | 2026-11-24 |

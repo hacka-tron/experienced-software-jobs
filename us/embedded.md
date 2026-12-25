@@ -4,12 +4,18 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
-| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-24 |
+| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-25 |
+| Allwyn Corp | [Senior Embedded Engineer](<https://jobs.ashbyhq.com/allwyn-corp/bd8f8e2c-141e-4b4c-9c2a-23fa5be5b824?utm_source=github>) | Allwyn US - Hybrid |  | 2026-12-24 |
+| Varda Space Industries | [Space Flight Software Engineer II, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8242982003?gh_jid=8242982003&amp;utm_source=github>) | El Segundo, California, United States | $144,020 to $184,026 | 2026-12-24 |
+| Varda Space Industries | [Space Mission Operations and Autonomy Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8242979003?gh_jid=8242979003&amp;utm_source=github>) | El Segundo, California, United States | $119,543 to $152,749 | 2026-12-24 |
+| Varda Space Industries | [Senior Space Mission Operations and Autonomy Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8242978003?gh_jid=8242978003&amp;utm_source=github>) | El Segundo, California, United States | $140,333 to $179,314 | 2026-12-24 |
 | Brinc | [Principal Embedded Software Engineer - Imaging &amp; Video](<https://jobs.ashbyhq.com/brinc/83bbdf8a-8352-4c2c-8985-0d3f99d16970?utm_source=github>) | Seattle, WA | $110,000 to $250,000 | 2026-12-24 |
 | Saronic | [Robotics Software Engineer - Network](<https://jobs.ashbyhq.com/saronic/6ef9ab5c-3b4c-4b56-9d25-dc79dc01293b?utm_source=github>) | Austin, TX |  | 2026-12-23 |
 | Saronic | [Robotics Software Engineer - Video](<https://jobs.ashbyhq.com/saronic/26fa5cb1-8630-4a66-b22b-e87ae6929a05?utm_source=github>) | Austin, TX |  | 2026-12-23 |
+| Beaconai | [Software Engineer, Advanced Pilot Assistant Software (Autonomy/Robotics)](<https://jobs.ashbyhq.com/beaconai/40c75e26-cd8d-440d-b110-ee1338a6706e?utm_source=github>) | San Carlos - Hybrid | $135,000 to $168,000 | 2026-12-23 |
+| Beaconai | [Senior Software Engineer, Advanced Pilot Assistant Software (Autonomy/Robotics)](<https://jobs.ashbyhq.com/beaconai/6d80aa1d-37e3-4386-88c7-e51909ca2056?utm_source=github>) | San Carlos - Hybrid | $173,000 to $215,000 | 2026-12-23 |
+| Beaconai | [Staff Software Engineer, Advanced Pilot Assistant Software (Autonomy/Robotics)](<https://jobs.ashbyhq.com/beaconai/a9186d07-52eb-4808-b67e-b11bdf5118b2?utm_source=github>) | San Carlos - Hybrid | $215,000 to $235,000 | 2026-12-23 |
 | Overviewenergy | [Principal Embedded Systems Engineer](<https://jobs.ashbyhq.com/overviewenergy/9e4ef022-abc5-47a9-8977-5f88336ed5ae?utm_source=github>) | Ashburn HQ | $180,000 to $230,000 | 2026-12-23 |
-| Allwyn Corp | [Senior Embedded Engineer](<https://jobs.ashbyhq.com/allwyn-corp/bd8f8e2c-141e-4b4c-9c2a-23fa5be5b824?utm_source=github>) | Allwyn US - Hybrid |  | 2026-12-23 |
 | Distro | [Robotics Software Engineer](<https://jobs.lever.co/distro/afd98cb7-4cc5-46b8-afbc-3af85c1f7c11?utm_source=github>) | Tampa, Florida |  | 2026-12-23 |
 | Apptronik | [Senior Robot Platform Software Engineer](<https://boards.greenhouse.io/apptronik/jobs/6304956004?gh_jid=6304956004&amp;utm_source=github>) | Austin, TX |  | 2026-12-23 |
 | Saronic | [Robotics Software Engineer - Guidance &amp; Controls](<https://jobs.ashbyhq.com/saronic/9b77f584-bca7-4349-bd25-c050e1244df9?utm_source=github>) | Austin, TX |  | 2026-12-22 |
@@ -28,8 +34,6 @@
 | Pickle Robot | [Simulation Software Engineer – Robotics Platform](<https://jobs.lever.co/picklerobot/eb8cd96f-e38d-472f-aba8-60c7ec79bbda?utm_source=github>) | Charlestown, MA | $134,000 to $174,000 | 2026-12-21 |
 | Neurophos | [Staff Linux Kernel Driver Engineer](<https://jobs.ashbyhq.com/neurophos/0904993f-6b1c-49e5-a484-64acbd09e5f6?utm_source=github>) | Austin, Texas / Sunnyvale, California | $210,000 to $260,000 | 2026-12-21 |
 | Voyager Technologies, Inc. | [Embedded Software Engineer – Launch Systems](<https://job-boards.greenhouse.io/voyagertechnologiesinc/jobs/4518781009?utm_source=github>) | Mojave, CA / Long Beach, CA / El Segundo, CA and 1 more | $101,000 to $202,000 | 2026-12-18 |
-| Varda Space Industries | [Senior Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8239284003?gh_jid=8239284003&amp;utm_source=github>) | El Segundo, California, United States | $140,333 to $179,314 | 2026-12-18 |
-| Varda Space Industries | [Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8239283003?gh_jid=8239283003&amp;utm_source=github>) | El Segundo, California, United States | $119,543 to $152,749 | 2026-12-18 |
 | Anduril | [Senior Firmware Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5331505007?gh_jid=5331505007&amp;utm_source=github>) | Goleta, California, United States / Waltham, Massachusetts, United States | $191,000 to $254,000 | 2026-12-18 |
 | Pragmatike | [Senior Embedded Engineer (Defence)](<https://jobs.ashbyhq.com/pragmatike/17f08e75-f0cd-46c3-b644-631981c59f0c?utm_source=github>) | Chicago / San Francisco |  | 2026-12-18 |
 | Anduril | [Mission Software Engineer, Robotics](<https://boards.greenhouse.io/andurilindustries/jobs/5326088007?gh_jid=5326088007&amp;utm_source=github>) | Costa Mesa, California, United States | $132,000 to $222,000 | 2026-12-17 |
@@ -71,6 +75,7 @@
 | Cowboyspace | [Flight Software Engineer](<https://jobs.ashbyhq.com/cowboyspace/0599e3f2-5178-4135-bbeb-65a5ca70bef6?utm_source=github>) | Kent, Washington | $200,000 to $250,000 | 2026-12-09 |
 | Cowboyspace | [Controls Software Engineer, Pointing &amp; Tracking](<https://jobs.ashbyhq.com/cowboyspace/c56cca8f-dc8e-4752-a804-f092e784e664?utm_source=github>) | San Carlos, California | $170,000 to $192,000 | 2026-12-09 |
 | Lunar Energy | [Senior Firmware Engineer - Communications](<https://job-boards.greenhouse.io/lunarenergy/jobs/6285213004?utm_source=github>) | Mountain View, CA | $120,000 to $175,000 | 2026-12-09 |
+| Arraylabs Io | [Embedded Software Engineer](<https://jobs.lever.co/arraylabs.io/52626b83-19d3-4778-9d7a-1048676fead0?utm_source=github>) | Redwood City, CA | $150,000 to $250,000 | 2026-12-08 |
 | Espace | [Senior Embedded Software Engineer — GNC Flight Software](<https://jobs.lever.co/espace/179fe960-6771-4ec0-b131-95b9fa6def94?utm_source=github>) | Santa Clara, CA | $150,000 to $220,000 | 2026-12-08 |
 | Zoox | [Staff Software Engineer – Cloud &amp; Embedded Systems Configuration](<https://jobs.lever.co/zoox/4c616be1-4d0c-42fc-9413-cc78b2f8df20?utm_source=github>) | Foster City, CA | $250,000 to $315,000 | 2026-12-08 |
 | Dyna Robotics | [Robotics Software Engineer, Onboard Runtime](<https://jobs.ashbyhq.com/dyna-robotics/1cc046ce-32d7-43ad-bfea-a97214de9837?utm_source=github>) | Redwood City, CA | $210,000 to $320,000 | 2026-12-08 |
@@ -129,11 +134,3 @@
 | Northwoodspace | [Senior Embedded Software Engineer](<https://jobs.ashbyhq.com/northwoodspace/2335ff09-1f4f-435c-ae6c-3b75eb2ffbdf?utm_source=github>) | Torrance, CA | $142,000 to $240,000 | 2026-11-25 |
 | Cosmic Robotics | [Robotics Software Engineer - Core/System](<https://jobs.ashbyhq.com/cosmic-robotics/f3fd6f58-3ded-4858-b881-c16f0b14ab60?utm_source=github>) | Cosmic HQ |  | 2026-11-25 |
 | Voya energy | [Senior Firmware Engineer](<https://jobs.ashbyhq.com/Voya%20Energy/5d596b54-c41b-4e7a-92fa-1eedaaaeaa61?utm_source=github>) | Hayward | $140,000 to $162,000 | 2026-11-25 |
-| Relativity Space | [Staff Fault Management &amp; System Autonomy Engineer](<https://boards.greenhouse.io/relativity/jobs/8960912002?gh_jid=8960912002&amp;utm_source=github>) | Long Beach, California, United States | $181,000 to $271,000 | 2026-11-24 |
-| Apptronik | [Senior Autonomy Software Engineer](<https://boards.greenhouse.io/apptronik/jobs/6268151004?gh_jid=6268151004&amp;utm_source=github>) | Sunnyvale, CA | $230,000 to $250,000 | 2026-11-24 |
-| Swarmaero | [Staff Software Engineer, Autonomy](<https://jobs.ashbyhq.com/swarmaero/96eadbec-9a27-4212-b3bf-a4c06a5671ec?utm_source=github>) | Remote | $220,000 to $300,000 | 2026-11-24 |
-| Swarmaero | [Software Engineer, Autonomy](<https://jobs.ashbyhq.com/swarmaero/b9081408-93dc-40c0-b0b5-37aa5522f0fa?utm_source=github>) | Remote | $170,000 to $250,000 | 2026-11-24 |
-| Webai | [Autonomy Integration Engineer](<https://jobs.ashbyhq.com/webAI/eaaafb47-62c4-44fe-88c0-c27e688f74ac?utm_source=github>) | Austin, TX / Remote Office / Washington D.C. Area |  | 2026-11-24 |
-| Webai | [Embedded Systems Engineer](<https://jobs.ashbyhq.com/webAI/6764eae8-73bd-41bc-927e-88e449f28fe8?utm_source=github>) | Austin, TX / Remote Office / Washington D.C. Area |  | 2026-11-24 |
-| KCF Technologies | [Embedded Software Engineer](<https://job-boards.greenhouse.io/kcftechnologies/jobs/6270054004?utm_source=github>) | State College, Pennsylvania, United States |  | 2026-11-24 |
-| Goventi | [Senior Autonomous Vehicle Production &amp; Integration Engineer](<https://jobs.ashbyhq.com/GoVenti/9cc0c818-ca33-46ea-bc2d-74922fc4eaec?utm_source=github>) | Mississippi |  | 2026-11-24 |

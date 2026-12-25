@@ -6,6 +6,9 @@
 | --- | --- | --- | --- | --- |
 | Braze | [Senior Software Engineer II, iOS](<https://job-boards.greenhouse.io/braze/jobs/8499045?utm_source=github>) | San Francisco / Chicago / Austin and 1 more | $172,000 to $306,000 | 2026-12-23 |
 | Braze | [Senior Software Engineer, iOS](<https://job-boards.greenhouse.io/braze/jobs/8498650?utm_source=github>) | San Francisco / Chicago / Austin and 1 more | $144,000 to $258,000 | 2026-12-23 |
+| Beaconai | [Software Engineer, iOS/Mobile](<https://jobs.ashbyhq.com/beaconai/f9a10b16-8c71-4626-adfa-f3064fd4d750?utm_source=github>) | San Carlos - Hybrid | $135,000 to $168,000 | 2026-12-23 |
+| Beaconai | [Senior Software Engineer, iOS/Mobile](<https://jobs.ashbyhq.com/beaconai/0b11a597-885e-4744-8ebf-8d632e53cc0c?utm_source=github>) | San Carlos - Hybrid | $173,000 to $215,000 | 2026-12-23 |
+| Beaconai | [Staff Software Engineer, iOS/Mobile](<https://jobs.ashbyhq.com/beaconai/2aeb7029-b71e-47c7-a9c3-d8b2c24a25be?utm_source=github>) | San Carlos - Hybrid | $215,000 to $235,000 | 2026-12-23 |
 | Gallup | [Senior Software Engineer - iOS](<https://job-boards.greenhouse.io/gallup/jobs/4552385009?utm_source=github>) | Omaha Riverfront | $130,000 to $140,000 | 2026-12-23 |
 | Gallup | [Android Developer](<https://job-boards.greenhouse.io/gallup/jobs/4552174009?utm_source=github>) | Omaha Riverfront | $100,000 to $110,000 | 2026-12-23 |
 | Wispr Flow | [Mobile Product Engineer, Android](<https://jobs.ashbyhq.com/wispr-flow/68e31179-ef11-496a-8f12-795fe4a2f8ef?utm_source=github>) | San Francisco | $220,000 to $350,000 | 2026-12-22 |

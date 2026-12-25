@@ -4,6 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| DeepIntent | [Senior Software Engineer In Test](<https://job-boards.greenhouse.io/deepintent/jobs/6240510004?utm_source=github>) | Pune, India |  | 2026-12-24 |
+| Cohere Health | [Sr. SDET Engineer](<https://job-boards.greenhouse.io/coherehealth/jobs/8231486003?utm_source=github>) | Hyderabad, Telangana, India |  | 2026-12-24 |
 | Encora | [Senior QA Automation Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5336445007?utm_source=github>) | Peru |  | 2026-12-23 |
 | Encora | [Senior QA Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5336311007?utm_source=github>) | Bolivia / Colombia / Peru and 1 more |  | 2026-12-23 |
 | 42dot | [Test Automation Engineer (SDV)](<https://jobs.ashbyhq.com/42dot/4471804f-19ba-41f4-aa06-93571dd53046?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-23 |
@@ -58,7 +60,3 @@
 | Pditechnologies | [Test Automation Engineer](<https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f?utm_source=github>) | Chennai |  | 2026-11-25 |
 | Veeva Systems | [QA Engineer for Mobile (Remote)](<https://jobs.lever.co/veeva/1d0dc58c-05db-43df-aac1-72d32f85d2fc?utm_source=github>) | Portugal - Lisbon |  | 2026-11-25 |
 | Mozilla | [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](<https://job-boards.greenhouse.io/mozilla/jobs/8402874?utm_source=github>) | Remote Canada |  | 2026-11-25 |
-| Delinea | [SDET (TESTER ) .Net Developer](<https://jobs.ashbyhq.com/delinea/1c871514-2beb-4395-98b8-90974c91c1af?utm_source=github>) | Mexico City |  | 2026-11-24 |
-| Legion | [Software Development Engineer in Test - Integrations](<https://job-boards.greenhouse.io/legion/jobs/8201621003?utm_source=github>) | Hybrid, Bangalore / Pune, India |  | 2026-11-24 |
-| Legion | [Software Development Engineer in Test - Application Software](<https://job-boards.greenhouse.io/legion/jobs/8210343003?utm_source=github>) | Hybrid, Bangalore / Pune, India |  | 2026-11-24 |
-| Encora | [Senior Performance QA Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5308130007?utm_source=github>) | Peru |  | 2026-11-24 |

@@ -39,4 +39,3 @@
 | Capco | [Frontend Developer - React/Node.js](<https://job-boards.greenhouse.io/capco/jobs/8418222?utm_source=github>) | Canada - Toronto |  | 2026-11-26 |
 | Ping Identity | [Senior UX Engineer](<https://job-boards.greenhouse.io/pingidentity/jobs/8936646002?utm_source=github>) | CAN - Vancouver, BC - Hybrid |  | 2026-11-25 |
 | ‎ConnectWise | [Senior Front-End Engineer II](<https://job-boards.greenhouse.io/connectwise/jobs/4755744005?utm_source=github>) | Pune |  | 2026-11-25 |
-| Legion | [Frontend Engineer](<https://job-boards.greenhouse.io/legion/jobs/8046897003?utm_source=github>) | Hybrid, Bucharest, Romania |  | 2026-11-24 |
