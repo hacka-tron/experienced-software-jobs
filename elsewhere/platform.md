@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Weekdayworks | [Principal SRE Engineer \[GCP\]](<https://jobs.lever.co/weekdayworks/15ffadfc-6b3e-4edd-8e1d-e0c3d8d4834a?utm_source=github>) | Hyderabad |  | 2026-12-26 |
 | Clera | [Platform Engineer](<https://jobs.ashbyhq.com/Clera/b024de26-045a-4c16-b142-cb06d4f7511c?utm_source=github>) | Berlin |  | 2026-12-24 |
 | Zscaler | [Principal DevOps Engineer](<https://job-boards.greenhouse.io/zscaler/jobs/5298621007?utm_source=github>) | Bangalore, IND |  | 2026-12-24 |
 | Tailscale | [Software Engineer, Infrastructure &amp; Tooling](<https://job-boards.greenhouse.io/tailscale/jobs/4766948005?utm_source=github>) | Remote (Canada) |  | 2026-12-24 |
@@ -52,7 +53,7 @@
 | Capco | [DevOps Engineer (Python &amp; CI/CD)](<https://job-boards.greenhouse.io/capco/jobs/8496926?utm_source=github>) | Canada - Toronto |  | 2026-12-18 |
 | Everpure | [Senior Analytics Platform Engineer (React)](<https://job-boards.greenhouse.io/purestorage/jobs/8440467?utm_source=github>) | Bangalore, India |  | 2026-12-18 |
 | OKX | [Senior/Staff Software Engineer, Liquidity Platform, Risk &amp; Analytics](<https://job-boards.greenhouse.io/okx/jobs/8238432003?utm_source=github>) | Hong Kong, Hong Kong SAR |  | 2026-12-18 |
-| Planet | [Senior Software Engineer, Platform](<https://job-boards.greenhouse.io/planetlabs/jobs/8433222?utm_source=github>) | Graz, Austria / Ljubljana, Slovenia / Canada, Remote |  | 2026-12-18 |
+| Planet | [Senior Software Engineer, Platform](<https://job-boards.greenhouse.io/planetlabs/jobs/8433222?utm_source=github>) | Graz, Austria / Ljubljana, Slovenia |  | 2026-12-18 |
 | DeepIntent | [Senior Platform Engineer, DevOps](<https://job-boards.greenhouse.io/deepintent/jobs/6292913004?utm_source=github>) | Banja Luka, Bosnia and Herzegovina and Belgrade, Serbia |  | 2026-12-18 |
 | Cohere | [Software Engineer, Product Infrastructure — Performance and Scalability](<https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91?utm_source=github>) | Canada / Toronto |  | 2026-12-18 |
 | Cohere | [Software Engineer, Product Infrastructure — Reliability &amp; Observability](<https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c?utm_source=github>) | Toronto / Canada |  | 2026-12-18 |
@@ -194,18 +195,3 @@
 | Megaport | [Deployment Engineer](<https://jobs.lever.co/megaport/26ff63f3-c1a0-4820-bd2a-344f93cf0cf0?utm_source=github>) | Sofia |  | 2026-11-28 |
 | Pragmatike | [Senior Site Reliability Engineer (MAAS)](<https://jobs.ashbyhq.com/pragmatike/09ec06b3-d681-49f3-8662-177bc0af9370?utm_source=github>) | Armenia / Bulgaria / Spain and 12 more |  | 2026-11-27 |
 | Humanoid | [Senior Data Platform Engineer](<https://jobs.ashbyhq.com/humanoid/a464dfbe-50c6-4194-893a-8a01241e992c?utm_source=github>) | UK, London |  | 2026-11-27 |
-| AB InBev &#124; Growth Group | [Principal Engineer - Telemetry &amp; Observability](<https://job-boards.greenhouse.io/abinbev/jobs/8963776002?utm_source=github>) | Campinas, Brazil |  | 2026-11-26 |
-| Supabase | [Platform Engineer - Database](<https://jobs.ashbyhq.com/supabase/e1880633-5d58-4f38-833e-1bdef24d0bf9?utm_source=github>) | Remote, EMEA |  | 2026-11-26 |
-| Sensor Tower | [Data Reliability Engineer](<https://jobs.ashbyhq.com/sensor-tower/5fa2bc6f-9731-4d7c-adf0-a03256418b2b?utm_source=github>) | Beijing, China |  | 2026-11-26 |
-| OKX | [Staff / Senior Staff Engineer, BOSS Operation Platform](<https://job-boards.greenhouse.io/okx/jobs/8217522003?utm_source=github>) | Hong Kong, Hong Kong SAR / Singapore, Singapore |  | 2026-11-26 |
-| Goteleport | [Senior Site Reliability Engineer - AUS](<https://jobs.ashbyhq.com/goteleport/7ed1ea74-5e23-46af-91e0-0b94d822ea2b?utm_source=github>) | Australia (Remote) |  | 2026-11-25 |
-| Pragmatike | [Senior Site Reliability Engineer (Remote)](<https://jobs.ashbyhq.com/pragmatike/eb7b6f20-9562-4fd8-97bf-0f8377bcd688?utm_source=github>) | Armenia / Latvia / Spain and 7 more |  | 2026-11-25 |
-| Span | [Platform Infrastructure / Site Reliability Engineer](<https://jobs.ashbyhq.com/span/6235dab9-a4b4-4c6b-941e-2f7ed7195493?utm_source=github>) | Bengaluru |  | 2026-11-25 |
-| Zscaler | [Staff Production Engineer (SRE / Dev-Python)](<https://job-boards.greenhouse.io/zscaler/jobs/5271551007?utm_source=github>) | Bangalore, IND |  | 2026-11-25 |
-| Zscaler | [Sr Production Engineer (SRE / Dev-Python)](<https://job-boards.greenhouse.io/zscaler/jobs/5271549007?utm_source=github>) | Bangalore, IND |  | 2026-11-25 |
-| Zscaler | [Production Engineer (SRE/Dev - Python)](<https://job-boards.greenhouse.io/zscaler/jobs/5271559007?utm_source=github>) | Bangalore, IND |  | 2026-11-25 |
-| Handshake | [Software Engineer (Platform)](<https://jobs.ashbyhq.com/handshake/750f5aaf-0e97-4aa0-8778-418d5e0c9e86?utm_source=github>) | Sofia, Bulgaria |  | 2026-11-25 |
-| Handshake | [Senior Software Engineer, Platform (Data &amp; Reliability)](<https://jobs.ashbyhq.com/handshake/ecfa0ef0-1ea9-48c9-a2c5-792f1187e620?utm_source=github>) | Sofia, Bulgaria |  | 2026-11-25 |
-| Qube Research &amp; Technologies | [Senior Software Engineer – Systems &amp; Infrastructure](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8951047002?utm_source=github>) | Hong Kong |  | 2026-11-25 |
-| Airwallex | [Software Engineer II - Financial Platform](<https://jobs.ashbyhq.com/airwallex/64f4b43e-586e-4a9f-b96f-f9725f4ba1b9?utm_source=github>) | SG - Singapore |  | 2026-11-25 |
-| Airwallex | [Senior Software Engineer - Financial Platform](<https://jobs.ashbyhq.com/airwallex/45b65dc1-ecf4-4d10-9e7e-61f433dbd81a?utm_source=github>) | SG - Singapore |  | 2026-11-25 |

@@ -76,5 +76,3 @@
 | IronMountain Solutions | [Senior Software Test Lead](<https://job-boards.greenhouse.io/ironmountainsolutions/jobs/5311826007?utm_source=github>) | Huntsville, AL |  | 2026-11-30 |
 | Echo Neurotechnologies | [Software Quality Engineer](<https://job-boards.greenhouse.io/echo/jobs/4523300009?utm_source=github>) | San Francisco, CA | $133,000 to $148,400 | 2026-11-30 |
 | Echo Neurotechnologies | [Senior Software Quality Engineer (Cloud)](<https://job-boards.greenhouse.io/echo/jobs/4523304009?utm_source=github>) | San Francisco, CA | $155,000 to $195,000 | 2026-11-30 |
-| Testlio | [Website &amp; App Tester &#124; Testeur d'applications (Remote, Freelance)](<https://job-boards.greenhouse.io/testlio/jobs/8419601?utm_source=github>) | Monaco |  | 2026-11-26 |
-| Oddball | [QA/Test Engineer](<https://job-boards.greenhouse.io/oddball/jobs/8216752003?utm_source=github>) | Remote | $90,000 to $120,000 | 2026-11-25 |

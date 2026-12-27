@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Coatesgroup | [Front End Developer](<https://jobs.lever.co/coatesgroup/8b7c7a53-4bc9-4a43-8be0-f66cc067cceb?utm_source=github>) | Guangzhou |  | 2026-12-25 |
 | Encora | [Semi Senior Angular Developer](<https://job-boards.greenhouse.io/encora10/jobs/5336145007?utm_source=github>) | Peru |  | 2026-12-23 |
 | Robin Radar | [FrontEnd Developer](<https://jobs.ashbyhq.com/robin-radar/910b3862-b3d8-48d4-bb49-5cf081d7d462?utm_source=github>) | Delft |  | 2026-12-23 |
 | Topsort | [Senior Frontend Developer](<https://job-boards.greenhouse.io/topsort/jobs/5519209008?utm_source=github>) | Bogotá, Bogotá, Colombia / Buenos Aires, Buenos Aires, Argentina / Lima, Peru and 2 more |  | 2026-12-23 |
@@ -20,7 +21,6 @@
 | Alarm.com | [Software Engineer II – Web Platform](<https://job-boards.greenhouse.io/alarmcom/jobs/8975047002?utm_source=github>) | Kraków, Lesser Poland Voivodeship, Poland |  | 2026-12-14 |
 | Alarm.com | [Senior Software Engineer – Web Platform &amp; Localization](<https://job-boards.greenhouse.io/alarmcom/jobs/8975043002?utm_source=github>) | Kraków, Lesser Poland Voivodeship, Poland |  | 2026-12-14 |
 | PlayStation Global | [Front End Software Engineer II (Contract)](<https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6281691004?utm_source=github>) | Canada, Waterloo, ON |  | 2026-12-11 |
-| DEPT® | [Senior Frontend Developer (Creative) - 6 months FTC](<https://job-boards.greenhouse.io/dept/jobs/8476333?utm_source=github>) | Toronto |  | 2026-12-11 |
 | Ivanti | [Software Engineer - Frontend](<https://job-boards.greenhouse.io/a3c41b8b71eff8c4/jobs/8230083003?utm_source=github>) | India |  | 2026-12-09 |
 | Coatesgroup | [UX Design Engineer](<https://jobs.lever.co/coatesgroup/9cea4e5a-3ba2-4957-93d8-46f790c533e1?utm_source=github>) | Sydney |  | 2026-12-09 |
 | Jobber | [Senior Front-End Developer, Web Experimentation](<https://jobs.ashbyhq.com/jobber/90826cae-5acc-4321-a0c7-206d9f7ea0b5?utm_source=github>) | Edmonton / Vancouver / Kitchener-Waterloo and 1 more |  | 2026-12-08 |
@@ -35,7 +35,3 @@
 | Entrata | [Software Engineer - (PHP, Node.js &amp; React)](<https://jobs.lever.co/entrata/7e3697a5-4ed7-4f19-a73c-ee3637adee91?utm_source=github>) | Pune, India |  | 2026-11-30 |
 | Endra | [Software Engineer - Frontend](<https://jobs.ashbyhq.com/endra/355fb32b-6142-40d8-84d6-3f1a7c200201?utm_source=github>) | Malmö / Stockholm |  | 2026-11-28 |
 | Betsson Group | [Brand Experience - Senior Frontend Software Engineer](<https://job-boards.greenhouse.io/betsson/jobs/8399061?utm_source=github>) | Malta |  | 2026-11-27 |
-| Capco | [Senior Frontend Developer - React/Node.js](<https://job-boards.greenhouse.io/capco/jobs/8418217?utm_source=github>) | Canada - Toronto |  | 2026-11-26 |
-| Capco | [Frontend Developer - React/Node.js](<https://job-boards.greenhouse.io/capco/jobs/8418222?utm_source=github>) | Canada - Toronto |  | 2026-11-26 |
-| Ping Identity | [Senior UX Engineer](<https://job-boards.greenhouse.io/pingidentity/jobs/8936646002?utm_source=github>) | CAN - Vancouver, BC - Hybrid |  | 2026-11-25 |
-| ‎ConnectWise | [Senior Front-End Engineer II](<https://job-boards.greenhouse.io/connectwise/jobs/4755744005?utm_source=github>) | Pune |  | 2026-11-25 |

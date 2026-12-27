@@ -55,4 +55,3 @@
 | SpaceX | [Mobile iOS Engineer](<https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002&amp;utm_source=github>) | New York City, NY / Palo Alto, CA | $140,000 to $225,000 | 2026-11-30 |
 | SpaceX | [Sr. Mobile Android Engineer](<https://boards.greenhouse.io/spacex/jobs/8956011002?gh_jid=8956011002&amp;utm_source=github>) | New York City, NY / Palo Alto, CA | $180,000 to $330,000 | 2026-11-30 |
 | SpaceX | [Sr. Mobile iOS Engineer](<https://boards.greenhouse.io/spacex/jobs/8959327002?gh_jid=8959327002&amp;utm_source=github>) | New York City, NY / Palo Alto, CA | $180,000 to $330,000 | 2026-11-30 |
-| Mesh | [Staff Mobile Engineer](<https://job-boards.greenhouse.io/mesh/jobs/5494766008?utm_source=github>) | United States | $200,000 to $240,000 | 2026-11-25 |

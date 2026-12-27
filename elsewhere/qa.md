@@ -57,6 +57,3 @@
 | AlphaGrep Securities | [Senior Systems Performance Engineer](<https://job-boards.greenhouse.io/alphagrepsecurities/jobs/8964839002?utm_source=github>) | Mumbai |  | 2026-11-30 |
 | Gauss Labs | [Senior QA Engineer (KR)](<https://jobs.lever.co/gausslabs/6f6280a6-99b9-461b-9eec-85866d3a40f6?utm_source=github>) | Yeoksam, Seoul |  | 2026-11-30 |
 | Crypto | [Internal Controls and Testing Analyst (Bulgaria)](<https://jobs.lever.co/crypto/fa048fdc-8daa-4065-aee5-403d784480f8?utm_source=github>) | Sofia |  | 2026-11-27 |
-| Pditechnologies | [Test Automation Engineer](<https://jobs.lever.co/pditechnologies/5fb10596-0b99-407e-b650-cd4cfc3b620f?utm_source=github>) | Chennai |  | 2026-11-25 |
-| Veeva Systems | [QA Engineer for Mobile (Remote)](<https://jobs.lever.co/veeva/1d0dc58c-05db-43df-aac1-72d32f85d2fc?utm_source=github>) | Portugal - Lisbon |  | 2026-11-25 |
-| Mozilla | [Staff Performance Engineer, JavaScript Engine (SpiderMonkey)](<https://job-boards.greenhouse.io/mozilla/jobs/8402874?utm_source=github>) | Remote Canada |  | 2026-11-25 |

@@ -53,5 +53,3 @@
 | SpaceX | [Sr. Web Engineer (X)](<https://boards.greenhouse.io/spacex/jobs/8946356002?gh_jid=8946356002&amp;utm_source=github>) | Palo Alto, CA | $180,000 to $330,000 | 2026-11-30 |
 | Vivid Seats | [Software Engineer II (Web)](<https://job-boards.greenhouse.io/vividseatsllc/jobs/5309738007?gh_jid=5309738007&amp;utm_source=github>) | Chicago, IL | $110,000 to $130,000 | 2026-11-30 |
 | Runetech | [Front End Engineer](<https://jobs.ashbyhq.com/runetech/ceada939-401c-4f58-85fc-66fe494b0a84?utm_source=github>) | Rosslyn, VA | $180,000 to $215,000 | 2026-11-30 |
-| Robinhood | [Software Engineer, Web, Government Products](<https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&amp;gh_jid=8355577&amp;utm_source=github>) | Menlo Park, CA / New York, NY | $166,000 to $195,000 | 2026-11-25 |
-| Adaptive Financial Consulting | [Senior Frontend Engineer (React) &#124; Contract &#124; New York City](<https://job-boards.greenhouse.io/adaptivefinancialconsulting/jobs/8401744?utm_source=github>) | New York | $187,200 to $228,800 | 2026-11-25 |

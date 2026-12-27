@@ -21,5 +21,3 @@
 | Fanatics Collectibles | [Staff Mobile Engineer](<https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4524361009?utm_source=github>) | Ciudad de México, Mexico |  | 2026-12-01 |
 | 42dot | [Android Engineer (3D Graphics)](<https://jobs.ashbyhq.com/42dot/88a0bc76-3e99-4970-81cc-8e8d6475ea4f?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-11-30 |
 | Takealot Group | [Senior Android Software Engineer](<https://job-boards.greenhouse.io/takealotgroup/jobs/8429250?utm_source=github>) | Cape Town |  | 2026-11-30 |
-| Span | [Mobile Engineer](<https://jobs.ashbyhq.com/span/f881172d-44c8-4629-ad74-0bada9554620?utm_source=github>) | Bengaluru |  | 2026-11-25 |
-| Patrianna | [Staff Mobile Native Engineer](<https://jobs.ashbyhq.com/patrianna/3074ac57-398e-4931-b95a-9de8a9d0f259?utm_source=github>) | Poland / Georgia / Bulgaria and 1 more |  | 2026-11-25 |

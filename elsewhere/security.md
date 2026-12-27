@@ -19,7 +19,7 @@
 | Uipath | [Senior Principal Software Engineer, Security](<https://jobs.ashbyhq.com/uipath/42f0f62c-d767-404a-a669-c4dfbf3988b7?utm_source=github>) | Bucharest |  | 2026-12-23 |
 | Sysdig | [Senior Staff Security Engineer](<https://jobs.lever.co/sysdig/5dab3f96-9982-4797-9184-0c31f5ab3587?utm_source=github>) | Flexible - Italy |  | 2026-12-23 |
 | Gong.io | [Senior Cyber Defense Engineer](<https://job-boards.greenhouse.io/gongio/jobs/4738126006?utm_source=github>) | Tel Aviv |  | 2026-12-23 |
-| Airwallex | [Senior Corporate Security Engineer](<https://jobs.ashbyhq.com/airwallex/089c7a41-f382-4312-a24c-b98121cc132d?utm_source=github>) | IN - Bangalore / KR - Seoul |  | 2026-12-23 |
+| Airwallex | [Senior Corporate Security Engineer](<https://jobs.ashbyhq.com/airwallex/089c7a41-f382-4312-a24c-b98121cc132d?utm_source=github>) | IN - Bangalore |  | 2026-12-23 |
 | Asymmetric Re | [Security Engineer - Incident Response](<https://jobs.ashbyhq.com/asymmetric.re/e7a0aca9-f542-4158-95f2-f09778d2db1a?utm_source=github>) | AMER/Europe |  | 2026-12-22 |
 | Tailscale | [Software Engineer, Privileged Access Management and Proxies](<https://job-boards.greenhouse.io/tailscale/jobs/4766339005?utm_source=github>) | Remote (Canada) |  | 2026-12-22 |
 | Capital on Tap | [Product Security Engineer](<https://job-boards.greenhouse.io/capitalontap/jobs/8996629002?utm_source=github>) | London |  | 2026-12-22 |
@@ -129,13 +129,3 @@
 | Higgsfieldai | [Enterprise Security Engineer](<https://jobs.ashbyhq.com/higgsfieldai/1c8914c5-7168-480e-869c-d475867df0a1?utm_source=github>) | Almaty, Kazakhstan |  | 2026-11-27 |
 | Coupang Internal | [Security Automation Engineer \[L5\] (Detection Engineering)](<https://boards.greenhouse.io/coupanginternal/jobs/8418437?gh_jid=8418437&amp;utm_source=github>) | Seoul, South Korea |  | 2026-11-27 |
 | New Era Technology | [DevSecOps Architect – Software Supply Chain Security](<https://job-boards.greenhouse.io/neweratech/jobs/8951939002?utm_source=github>) | Hyderabad / Bangalore |  | 2026-11-27 |
-| Nubank | [Lead Security Engineer - On-Premises and CloudNetwork](<https://jobs.ashbyhq.com/nubank/c08caec2-8a70-4e2a-9dc7-ba1cef20a9f5?utm_source=github>) | São Paulo / Campinas / Belo Horizonte and 1 more |  | 2026-11-26 |
-| Nozomi Networks | [Senior Information Security Engineer](<https://job-boards.greenhouse.io/nozominetworks/jobs/4757196005?utm_source=github>) | Mendrisio, Switzerland |  | 2026-11-26 |
-| Tide | [Engineer, Product Security - 3](<https://job-boards.greenhouse.io/tide/jobs/8216874003?utm_source=github>) | India, Delhi NCR |  | 2026-11-26 |
-| 42dot | [Security Engineer (Security Platform)](<https://jobs.ashbyhq.com/42dot/39636b12-1fd4-4eff-8458-03b4449109f8?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-11-26 |
-| Forward financing | [Senior Software Engineer, Security](<https://jobs.ashbyhq.com/Forward%20Financing/de625242-5a54-4f11-be89-5fa5ba300712?utm_source=github>) | Remote - Ontario, Canada |  | 2026-11-25 |
-| SecurityScorecard | [Senior Security Engineer, Internet Scanning &amp; Detection](<https://job-boards.greenhouse.io/securityscorecard/jobs/8417741?utm_source=github>) | Remote (CAN/LATAM) | $80,000 to $105,000 | 2026-11-25 |
-| Lovable | [Security Engineer, Corporate](<https://jobs.ashbyhq.com/lovable/e826f9a8-e380-4c6b-a869-4b92e42d3f5a?utm_source=github>) | Stockholm |  | 2026-11-25 |
-| Snowflake | [Incident Response Engineer](<https://jobs.ashbyhq.com/snowflake/65d08da8-21bf-45af-8c04-9cdeb583eff1?utm_source=github>) | PL-Warsaw-Lixa C |  | 2026-11-25 |
-| Chainalysis | [Staff Threat Detection Engineer](<https://jobs.ashbyhq.com/chainalysis-careers/46e87d8f-0232-47bc-8c86-721e6928cbfd?utm_source=github>) | Tel Aviv Office |  | 2026-11-25 |
-| Airwallex | [Senior Software Engineer, Backend - Org &amp; Identity, SG](<https://jobs.ashbyhq.com/airwallex/0a383ae1-654d-4537-a1de-3151e50a35da?utm_source=github>) | SG - Singapore |  | 2026-11-25 |

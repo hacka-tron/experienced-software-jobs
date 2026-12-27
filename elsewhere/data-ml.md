@@ -4,6 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Clera | [Applied AI Engineer](<https://jobs.ashbyhq.com/Clera/72cb9cb1-2fd0-4f8b-ac64-bd1408b6370c?utm_source=github>) | Munich |  | 2026-12-25 |
+| AXQ Capital | [Senior Deep Learning Researcher](<https://job-boards.greenhouse.io/axq/jobs/6306717004?utm_source=github>) | Shanghai |  | 2026-12-25 |
 | Nubank | [Staff Engineer, AI Agents](<https://jobs.ashbyhq.com/nubank/c9f6c574-2a57-4542-a3cd-85c8929db8da?utm_source=github>) | Buenos Aires / São Paulo / Toronto |  | 2026-12-24 |
 | Geotab | [Senior AI-Native Software Developer](<https://job-boards.greenhouse.io/geotab/jobs/5506975008?utm_source=github>) | Oakville, Ontario - Canada / Toronto, Ontario - Canada / Waterloo, Ontario - Canada |  | 2026-12-24 |
 | Fundamental | [Software Engineer, ML](<https://jobs.ashbyhq.com/fundamental/55d5992b-a51d-46a8-b872-a3c00a9bba9b?utm_source=github>) | Barcelona, Spain / EU, Remote |  | 2026-12-24 |
@@ -73,7 +75,6 @@
 | GitLab | [Senior Software Engineer - AI Engineering: Agent Foundations](<https://job-boards.greenhouse.io/gitlab/jobs/8987961002?utm_source=github>) | Bangalore, India |  | 2026-12-21 |
 | Provectus | [Senior AI/ML Engineer (GenAI, AWS)](<https://jobs.lever.co/provectus/5b1da0f4-0ebf-47c0-a895-dc9637a7245c?utm_source=github>) | Serbia / Medellín, Antioquia / Ukraine and 1 more |  | 2026-12-21 |
 | Clera | [Founding AI Engineer](<https://jobs.ashbyhq.com/Clera/f463e31b-96b6-4a9f-89be-53ee1072b8db?utm_source=github>) | Berlin |  | 2026-12-20 |
-| Clera | [Founding Engineer (Full-Stack/AI)](<https://jobs.ashbyhq.com/Clera/45011361-e049-4a5d-b279-653c4c2d936f?utm_source=github>) | Munich |  | 2026-12-19 |
 | Qube Research &amp; Technologies | [Machine Learning Research Scientist](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8990584002?utm_source=github>) | London |  | 2026-12-19 |
 | Gen Digital | [Senior Principle MLOps Engineer](<https://jobs.ashbyhq.com/gen-digital/28f5e139-8444-42e9-93bd-0d877d4e5c8f?utm_source=github>) | MYS - Kuala Lumpur |  | 2026-12-19 |
 | Grailbio | [Staff Software Development Engineer - Enterprise AI Platform #5069](<https://jobs.lever.co/grailbio/42cb139f-e35c-4fd9-a134-c59854ca9db1?utm_source=github>) | London, UK |  | 2026-12-19 |
@@ -164,7 +165,6 @@
 | Dashlane | [Staff Fullstack AI Engineer](<https://job-boards.greenhouse.io/dashlane/jobs/8469359?utm_source=github>) | Paris, France |  | 2026-12-10 |
 | Affirm | [Staff Machine Learning Engineer (Credit International ML)](<https://job-boards.greenhouse.io/affirm/jobs/8231491003?utm_source=github>) | Remote UK / Remote Spain |  | 2026-12-10 |
 | Artefact | [AI Applied Engineer](<https://job-boards.greenhouse.io/artefact/jobs/8980858002?utm_source=github>) | Avenida das Nações Unidas, 12901,11° andar São Paulo / Lausanne, Vaud, Switzerland |  | 2026-12-10 |
-| Weekdayworks | [Lead Data Engineer](<https://jobs.lever.co/weekdayworks/58ee6532-7dea-4825-b9fb-624806777c6f?utm_source=github>) | Bengaluru |  | 2026-12-10 |
 | Mozilla | [Senior Machine Learning Engineer](<https://job-boards.greenhouse.io/mozilla/jobs/8471779?utm_source=github>) | Remote Canada |  | 2026-12-10 |
 | Delinea | [Senior AI Engineer - Backend](<https://jobs.ashbyhq.com/delinea/05e0da30-2cb1-424e-9a24-f0c5ede52643?utm_source=github>) | Mexico City |  | 2026-12-09 |
 | Tide | [Senior Staff Software Engineer, Agentic Platform](<https://job-boards.greenhouse.io/tide/jobs/8229886003?utm_source=github>) | United Kingdom |  | 2026-12-09 |
@@ -259,23 +259,3 @@
 | Humanoid | [Senior Data Platform Engineer](<https://jobs.ashbyhq.com/humanoid/a464dfbe-50c6-4194-893a-8a01241e992c?utm_source=github>) | UK, London |  | 2026-11-27 |
 | Takealot Group | [Analytics Engineer](<https://job-boards.greenhouse.io/takealotgroup/jobs/8416521?utm_source=github>) | Cape Town |  | 2026-11-27 |
 | takealot.com | [Analytics Engineer](<https://job-boards.greenhouse.io/takealotcom/jobs/8416519?utm_source=github>) | Cape Town |  | 2026-11-27 |
-| Topsort | [Senior AI Engineer](<https://job-boards.greenhouse.io/topsort/jobs/5495343008?utm_source=github>) | Santiago, Santiago Metropolitan Region, Chile |  | 2026-11-26 |
-| DEPT® | [AI Engineer Traineeship](<https://job-boards.greenhouse.io/dept/jobs/8414501?utm_source=github>) | Netherlands, United Kingdom |  | 2026-11-26 |
-| Via | [Staff ML Research Scientist](<https://job-boards.greenhouse.io/via/jobs/8962985002?utm_source=github>) | Tel Aviv |  | 2026-11-26 |
-| Uforce | [Staff Data Engineer (AI Data Platform)](<https://jobs.ashbyhq.com/uforce/ae073c8b-696c-44dc-8bc2-9b079ea8a73f?utm_source=github>) | United Kingdom - London |  | 2026-11-26 |
-| Twilio | [Staff Data Engineer](<https://job-boards.greenhouse.io/twilio/jobs/8393933?utm_source=github>) | Remote - Ireland |  | 2026-11-26 |
-| Floqast | [Staff Data Engineer](<https://jobs.lever.co/floqast/cc1f6593-8217-4967-bf53-c99955d30ad7?utm_source=github>) | Pune |  | 2026-11-26 |
-| Floqast | [Senior Applied AI Engineer](<https://jobs.lever.co/floqast/5f101027-99ee-4332-a138-a41a9580863e?utm_source=github>) | Pune |  | 2026-11-26 |
-| Floqast | [Senior Data Engineer](<https://jobs.lever.co/floqast/10b4a5c2-8ec5-43da-9890-fca3e7a39252?utm_source=github>) | Pune |  | 2026-11-26 |
-| Scale army careers | [AI Software Engineer (Bilingual English - Spanish)](<https://jobs.ashbyhq.com/Scale%20Army%20Careers/f12f0293-a63c-4596-beae-b035d1205fb8?utm_source=github>) | Egypt / Argentina / Nigeria |  | 2026-11-25 |
-| Zoox | [Senior/Staff Machine Learning Engineer, Generative AI](<https://jobs.lever.co/zoox/b237c9f7-cab4-441b-9fe5-13325016aba5?utm_source=github>) | Tel Aviv, IL |  | 2026-11-25 |
-| Peec | [Visiting Analytics Engineer](<https://jobs.ashbyhq.com/peec/69de4fe6-b416-4a78-9310-252d1adbe141?utm_source=github>) | Berlin |  | 2026-11-25 |
-| 3y Health | [AI Product Engineer](<https://jobs.ashbyhq.com/3y-health/06ec72a3-6ebd-4542-a64e-482d540c9a35?utm_source=github>) | Remote - Poland / Remote - Romania / Remote - Estonia and 12 more |  | 2026-11-25 |
-| 3y Health | [Full Stack AI Engineer](<https://jobs.ashbyhq.com/3y-health/675bd784-491e-4bec-b4c3-a596cfab3932?utm_source=github>) | Remote - Poland / Remote - Romania / Remote - Estonia and 12 more |  | 2026-11-25 |
-| iFood | [Staff AI/ML Engineer: Qualificação de Oferta e Catálogo](<https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8960564002?utm_source=github>) | Brasil |  | 2026-11-25 |
-| iFood | [Lead AI/ML Engineer: Qualificação de Oferta e Catálogo](<https://job-boards.greenhouse.io/ifoodcarreiras/jobs/8961393002?utm_source=github>) | Brasil |  | 2026-11-25 |
-| Celonis | [Analytics Engineer](<https://job-boards.greenhouse.io/celonis/jobs/8198070003?gh_jid=8198070003&amp;utm_source=github>) | Bangalore, India |  | 2026-11-25 |
-| Xyz Reality | [AI Harness Engineer](<https://jobs.ashbyhq.com/xyz-reality/44f01104-04e5-47dc-bb1f-67f0b1d558d1?utm_source=github>) | London Office |  | 2026-11-25 |
-| Kpler | [Data Engineer](<https://jobs.lever.co/kpler/b00e4198-1c2d-4862-8b97-f0d14a125237?utm_source=github>) | United Kingdom |  | 2026-11-25 |
-| Salmon Group | [AI Engineer](<https://jobs.ashbyhq.com/salmon-group/b87372d4-b236-4aea-8527-250b86960dd7?utm_source=github>) | Metro Manila |  | 2026-11-25 |
-| Firmus Technologies | [Senior Software Engineer, AI &amp; Applications](<https://job-boards.greenhouse.io/firmus/jobs/5479774008?utm_source=github>) | Singapore |  | 2026-11-25 |
