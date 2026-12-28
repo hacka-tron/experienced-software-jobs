@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| The New York Times | [iOS Engineer](<https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766965005?utm_source=github>) | New York, NY | $110,000 to $130,000 | 2026-12-27 |
 | Braze | [Senior Software Engineer II, iOS](<https://job-boards.greenhouse.io/braze/jobs/8499045?utm_source=github>) | San Francisco / Chicago / Austin and 1 more | $172,000 to $306,000 | 2026-12-23 |
 | Braze | [Senior Software Engineer, iOS](<https://job-boards.greenhouse.io/braze/jobs/8498650?utm_source=github>) | San Francisco / Chicago / Austin and 1 more | $144,000 to $258,000 | 2026-12-23 |
 | Beaconai | [Software Engineer, iOS/Mobile](<https://jobs.ashbyhq.com/beaconai/f9a10b16-8c71-4626-adfa-f3064fd4d750?utm_source=github>) | San Carlos - Hybrid | $135,000 to $168,000 | 2026-12-23 |

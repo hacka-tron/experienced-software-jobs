@@ -4,6 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| 42dot | [Senior Software Engineer (In-Vehicle Communication Platform)](<https://jobs.ashbyhq.com/42dot/976b3fa0-4219-4322-b8ce-4882714ca83e?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-28 |
+| Tomorrow.io | [DevOps Engineer- AI First](<https://boards.greenhouse.io/tomorrow/jobs/8242371003?gh_jid=8242371003&amp;utm_source=github>) | 21 Ha'Arba'a St., 20th floor, Tel Aviv |  | 2026-12-27 |
 | Weekdayworks | [Principal SRE Engineer \[GCP\]](<https://jobs.lever.co/weekdayworks/15ffadfc-6b3e-4edd-8e1d-e0c3d8d4834a?utm_source=github>) | Hyderabad |  | 2026-12-26 |
 | Clera | [Platform Engineer](<https://jobs.ashbyhq.com/Clera/b024de26-045a-4c16-b142-cb06d4f7511c?utm_source=github>) | Berlin |  | 2026-12-24 |
 | Zscaler | [Principal DevOps Engineer](<https://job-boards.greenhouse.io/zscaler/jobs/5298621007?utm_source=github>) | Bangalore, IND |  | 2026-12-24 |
@@ -64,6 +66,7 @@
 | Take-Two Interactive Software, Inc. | [FinOps Cloud Engineer II](<https://job-boards.greenhouse.io/taketwo/jobs/8438373?utm_source=github>) | Dublin, Ireland |  | 2026-12-17 |
 | Onapsis | [Senior Cloud Engineer](<https://job-boards.greenhouse.io/onapsis/jobs/8990203002?utm_source=github>) | Bucharest, Bucharest, Romania |  | 2026-12-17 |
 | Graphcore | [Senior DevOps Engineer](<https://job-boards.greenhouse.io/graphcore/jobs/8988104002?utm_source=github>) | Gdańsk, Pomeranian Voivodeship, Poland |  | 2026-12-17 |
+| Via | [Software Engineering Team Lead - Platform Team](<https://job-boards.greenhouse.io/via/jobs/8990198002?utm_source=github>) | Tel Aviv |  | 2026-12-17 |
 | Zscaler | [Sr. Staff Site Reliability Engineer (SRE / Dev-Python)](<https://job-boards.greenhouse.io/zscaler/jobs/5318468007?utm_source=github>) | Bangalore, IND |  | 2026-12-17 |
 | Mistral AI | [Site Reliability Engineer, Fleet Health &amp; Delivery](<https://jobs.ashbyhq.com/mistral.ai/9a1fded9-d9a0-46dc-962c-5296da5d82d7?utm_source=github>) | Paris / Stockholm / Zurich and 6 more |  | 2026-12-17 |
 | Harmattan AI | [Software Engineer - Core Platform](<https://jobs.ashbyhq.com/harmattan-ai/57fc18da-3eff-4ab6-b345-c5bc2b46fbd5?utm_source=github>) | Paris / Lausanne / Zurich |  | 2026-12-17 |
@@ -75,6 +78,7 @@
 | Celonis | [Senior Deployment Engineer - Brazil Market](<https://job-boards.greenhouse.io/celonis/jobs/8236825003?gh_jid=8236825003&amp;utm_source=github>) | Madrid, Spain |  | 2026-12-16 |
 | Celonis | [Senior Deployment Engineer - LATAM](<https://job-boards.greenhouse.io/celonis/jobs/8236857003?gh_jid=8236857003&amp;utm_source=github>) | Madrid, Spain |  | 2026-12-16 |
 | Backblaze | [Site Reliability Engineer II](<https://job-boards.greenhouse.io/backblaze/jobs/5499232008?utm_source=github>) | Remote - Colombia / Remote - Costa Rica / Remote - Mexico |  | 2026-12-16 |
+| Lendbuzz | [AI Platform Engineer](<https://jobs.lever.co/lendbuzz/b0647f81-fd2f-4678-b4eb-ede6adfc2c83?utm_source=github>) | Tel Aviv |  | 2026-12-16 |
 | Black Duck Software, Inc. | [SRE 3 / ProdOps 3](<https://job-boards.greenhouse.io/blackduck/jobs/5503469008?utm_source=github>) | Bengaluru |  | 2026-12-16 |
 | Verisign | [Site Reliability Engineer - Kubernetes](<https://job-boards.greenhouse.io/verisign/jobs/8235764003?utm_source=github>) | Villars-sur-Glâne,Fribourg,Switzerland |  | 2026-12-16 |
 | Xsolla | [DevSecOps Engineer (Mid-level / Senior)](<https://jobs.lever.co/xsolla/24e21ad5-573d-4ae0-9356-950ce61d0bc7?utm_source=github>) | Montreal |  | 2026-12-16 |
@@ -193,5 +197,3 @@
 | Cloudflare | [Systems Engineer - CI](<https://boards.greenhouse.io/cloudflare/jobs/8418051?gh_jid=8418051&amp;utm_source=github>) | Hybrid |  | 2026-11-30 |
 | Woven By Toyota | [Senior MLOps Engineer, ML Workflow &amp; Evaluation](<https://jobs.lever.co/woven-by-toyota/e734cbbe-067f-4f10-9fde-b0e97e4da6b3?utm_source=github>) | Tokyo |  | 2026-11-30 |
 | Megaport | [Deployment Engineer](<https://jobs.lever.co/megaport/26ff63f3-c1a0-4820-bd2a-344f93cf0cf0?utm_source=github>) | Sofia |  | 2026-11-28 |
-| Pragmatike | [Senior Site Reliability Engineer (MAAS)](<https://jobs.ashbyhq.com/pragmatike/09ec06b3-d681-49f3-8662-177bc0af9370?utm_source=github>) | Armenia / Bulgaria / Spain and 12 more |  | 2026-11-27 |
-| Humanoid | [Senior Data Platform Engineer](<https://jobs.ashbyhq.com/humanoid/a464dfbe-50c6-4194-893a-8a01241e992c?utm_source=github>) | UK, London |  | 2026-11-27 |

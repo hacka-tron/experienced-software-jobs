@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Clera | [Mid-Level Machine Learning Engineer](<https://jobs.ashbyhq.com/Clera/0bed018e-8011-44fe-a755-247df9988f2c?utm_source=github>) | San Francisco | $140,000 | 2026-12-27 |
 | Clera | [Founding Member of Technical Staff, Research Engineer, Pre-training](<https://jobs.ashbyhq.com/Clera/76d314fd-a362-40b8-aff3-0605023dbe37?utm_source=github>) | San Francisco | $250,000 | 2026-12-26 |
 | Clera | [Founding Applied AI Engineer](<https://jobs.ashbyhq.com/Clera/6dadecde-84e4-4e67-9af7-fb4092df839b?utm_source=github>) | San Francisco | $180,000 to $230,000 | 2026-12-26 |
 | Clera | [Research Engineer, AI Evals](<https://jobs.ashbyhq.com/Clera/b0a0dd5e-6e3a-4160-b0e4-cf905bc4a2ec?utm_source=github>) | Palo Alto | $180,000 to $350,000 | 2026-12-26 |
@@ -174,7 +175,6 @@
 | Robinhood | [Senior Software Engineer, Agentic Trading.](<https://boards.greenhouse.io/robinhood/jobs/8488643?t=gh_src=&amp;gh_jid=8488643&amp;utm_source=github>) | Menlo Park, CA / New York, NY | $196,000 to $230,000 | 2026-12-16 |
 | PayNearMe, Inc. | [Sr. ML Engineer](<https://job-boards.greenhouse.io/paynearmeinc/jobs/4554549009?utm_source=github>) | United States | $190,000 to $225,000 | 2026-12-16 |
 | Doctronic | [Senior AI Engineer, Applied Research](<https://jobs.ashbyhq.com/doctronic/4b3330d0-27dc-44de-bc63-28a3dec7a3e6?utm_source=github>) | New York City / San Francisco | $200,000 to $350,000 | 2026-12-16 |
-| Clera | [AI Engineer, Core Product](<https://jobs.ashbyhq.com/Clera/155eb329-9ebb-4044-a2cd-41af762eb954?utm_source=github>) | San Francisco |  | 2026-12-16 |
 | Trust Wallet | [Senior AI Engineer](<https://jobs.ashbyhq.com/trust-wallet/87c32867-4e32-473c-b818-8eae0306f46a?utm_source=github>) | Remote - Global |  | 2026-12-16 |
 | Trust Wallet | [Senior Data Engineer](<https://jobs.ashbyhq.com/trust-wallet/aec7dcb2-241d-4e76-a876-a45db14a1851?utm_source=github>) | Remote - Global |  | 2026-12-16 |
 | Fantom Corporation | [Data Engineer - Senior / Expert](<https://jobs.lever.co/fantom-corporation/038eb0f9-96d4-4478-a364-0023a433fe16?utm_source=github>) | Chantilly, VA |  | 2026-12-16 |
@@ -358,7 +358,6 @@
 | Decagon | [Research Engineer, Speech Models](<https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4?utm_source=github>) | San Francisco / New York City | $200,000 to $400,000 | 2026-12-07 |
 | Decagon | [Senior Research Engineer, Speech Models](<https://jobs.ashbyhq.com/decagon/4a69b01d-6388-462a-8336-7cb288a87a0e?utm_source=github>) | San Francisco / New York City | $200,000 to $400,000 | 2026-12-07 |
 | Cohere Health | [Sr. Software Engineer, Data Platform](<https://job-boards.greenhouse.io/coherehealth/jobs/8227706003?utm_source=github>) | United States | $135,000 to $160,000 | 2026-12-07 |
-| Pinterest Job Advertisements | [Sr. Machine Learning Engineer](<https://job-boards.greenhouse.io/pinterestjobadvertisements/jobs/8458064?utm_source=github>) | San Francisco, CA, US / Remote, US | $214,240 to $285,982 | 2026-12-07 |
 | Plotly | [Senior/Staff Software Engineer, Agentic Automation &amp; Test &#124; Ingénieur·e logiciel senior ou staff en automatisation agentique et test](<https://jobs.ashbyhq.com/plotly/b4996190-f3fd-4628-8cce-a858f52ed7ee?utm_source=github>) | Canada / USA |  | 2026-12-07 |
 | Orchard | [Machine Learning Engineer](<https://jobs.ashbyhq.com/orchard/58cc4c3f-3ef2-4fe3-a81f-160916e67aaa?utm_source=github>) | San Francisco / Seattle | $150,000 to $220,000 | 2026-12-07 |
 | Redapt | [Senior Data Engineer](<https://job-boards.greenhouse.io/redapt/jobs/5504285008?utm_source=github>) | Las Vegas, Nevada, United States |  | 2026-12-07 |
@@ -524,4 +523,3 @@
 | Augmodo | [Computer Vision Engineer – Edge &amp; Pipeline](<https://jobs.ashbyhq.com/augmodo/1449233a-f9e9-4648-81cd-cafcdef221a8?utm_source=github>) | Remote - US, Canada, UK &amp; EU | $160,000 to $190,000 | 2026-11-29 |
 | Candidhealth | [GTM Analytics Engineering Lead](<https://jobs.ashbyhq.com/candidhealth/6069a620-e0ca-45d1-b066-b99859e88f53?utm_source=github>) | San Francisco / Denver / New York City | $160,000 to $200,000 | 2026-11-28 |
 | Interface AI | [Applied AI Engineer, Business Automation](<https://jobs.ashbyhq.com/interface-ai/c4d8b111-8084-4e02-86d5-c28591439612?utm_source=github>) | San Francisco | $215,000 to $245,000 | 2026-11-28 |
-| Kpler | [Data Engineer (Natural Gas)](<https://jobs.lever.co/kpler/e61ceaf6-c5b2-4eff-a38e-93922cc5d373?utm_source=github>) | United States |  | 2026-11-27 |

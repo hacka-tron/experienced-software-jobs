@@ -56,4 +56,3 @@
 | Everpure | [Senior Quality Assurance Engineer-Zuora](<https://job-boards.greenhouse.io/purestorage/jobs/8398543?utm_source=github>) | Bangalore, India |  | 2026-11-30 |
 | AlphaGrep Securities | [Senior Systems Performance Engineer](<https://job-boards.greenhouse.io/alphagrepsecurities/jobs/8964839002?utm_source=github>) | Mumbai |  | 2026-11-30 |
 | Gauss Labs | [Senior QA Engineer (KR)](<https://jobs.lever.co/gausslabs/6f6280a6-99b9-461b-9eec-85866d3a40f6?utm_source=github>) | Yeoksam, Seoul |  | 2026-11-30 |
-| Crypto | [Internal Controls and Testing Analyst (Bulgaria)](<https://jobs.lever.co/crypto/fa048fdc-8daa-4065-aee5-403d784480f8?utm_source=github>) | Sofia |  | 2026-11-27 |

@@ -4,7 +4,10 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
-| Rainmaker | [Software Engineer, Infrastructure](<https://jobs.ashbyhq.com/rainmaker/c7372b90-e7b3-4620-a6c1-d4ffd24c14e1?utm_source=github>) | El Segundo, CA |  | 2026-12-27 |
+| Rainmaker | [Software Engineer, Infrastructure](<https://jobs.ashbyhq.com/rainmaker/c7372b90-e7b3-4620-a6c1-d4ffd24c14e1?utm_source=github>) | El Segundo, CA |  | 2026-12-28 |
+| Anavationllc | [Infrastructure &amp; Cloud Engineer](<https://jobs.lever.co/anavationllc/090daf2f-f529-4494-a012-1c159e46a73c?utm_source=github>) | Chantilly, VA | $85,000 to $200,000 | 2026-12-27 |
+| Clera | [Founding Engineer, Infrastructure](<https://jobs.ashbyhq.com/Clera/0e43c634-1dd5-48d2-8172-0847dce5f008?utm_source=github>) | San Francisco | $175,000 to $300,000 | 2026-12-27 |
+| ClickHouse | [Senior Cloud Platform Engineer - Control Plane](<https://jobs.ashbyhq.com/clickhouse/bce68475-1f05-4e12-93b9-913bc16fc74d?utm_source=github>) | United States | $150,000 to $240,000 | 2026-12-27 |
 | Clera | [Founding Cloud Infrastructure Engineer](<https://jobs.ashbyhq.com/Clera/d26f6121-76fa-45f1-879f-b75256ecebaa?utm_source=github>) | San Mateo |  | 2026-12-26 |
 | River AI Inc. | [Infrastructure Engineer, Hardware](<https://job-boards.greenhouse.io/riverai/jobs/4568832009?utm_source=github>) | Palo Alto, CA / Austin, TX | $200,000 to $360,000 | 2026-12-25 |
 | Savvy | [Senior Developer Experience Engineer](<https://jobs.ashbyhq.com/savvy/bb129229-28c0-439f-9cc8-72d6ca0add56?utm_source=github>) | NYC Office | $180,000 to $235,000 | 2026-12-25 |
@@ -70,9 +73,6 @@
 | Cloudflare | [Systems Reliability Engineer (SRE), Edge](<https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821&amp;utm_source=github>) | Hybrid | $174,000 to $240,000 | 2026-12-21 |
 | Claylabs | [GTM Engineer - Systems and Infrastructure](<https://jobs.ashbyhq.com/claylabs/6b17834a-f98b-47e7-a87a-303a705b6618?utm_source=github>) | New York / San Francisco | $170,000 to $220,000 | 2026-12-21 |
 | Mercor | [Member of Technical Staff, Enterprise Evals Platform](<https://jobs.ashbyhq.com/mercor/505df33d-4051-41b7-baa1-82723f3c1229?utm_source=github>) | New York City / San Francisco | $220,000 to $525,000 | 2026-12-21 |
-| Clera | [Member of Technical Staff, Infrastructure](<https://jobs.ashbyhq.com/Clera/ef193213-3d35-4796-928a-cb66df418256?utm_source=github>) | San Francisco |  | 2026-12-20 |
-| Clera | [Founding Infrastructure Engineer](<https://jobs.ashbyhq.com/Clera/7ef581c8-959c-46fa-8ca0-12b31fe5b408?utm_source=github>) | San Francisco | $120,000 to $200,000 | 2026-12-20 |
-| Clera | [Infrastructure Engineer](<https://jobs.ashbyhq.com/Clera/7541d10d-0d1a-481d-83ac-2cbd95811ce8?utm_source=github>) | San Francisco | $200,000 to $350,000 | 2026-12-20 |
 | Grailbio | [Staff Machine Learning Infrastructure Engineer &#124; Research Platform Engineering #5062](<https://jobs.lever.co/grailbio/df5d3187-c23d-44de-9cb6-8d44de04c560?utm_source=github>) | Sunnyvale, CA | $190,000 to $251,000 | 2026-12-19 |
 | Serval | [Software Engineer, Infrastructure, Public Sector](<https://jobs.ashbyhq.com/Serval/a760beb3-ce7d-45da-a37e-91fefdfd2a1a?utm_source=github>) | San Francisco | $250,000 to $325,000 | 2026-12-19 |
 | SpaceX | [Sr. Tooling Design Engineer, Investment Casting](<https://boards.greenhouse.io/spacex/jobs/8991332002?gh_jid=8991332002&amp;utm_source=github>) | Bastrop, TX |  | 2026-12-18 |
@@ -474,6 +474,3 @@
 | Blooming Health | [Sr. Staff Software Engineer, Platform](<https://jobs.ashbyhq.com/blooming-health/a3ef9ed6-bfe0-4974-b1a7-2462a0769d64?utm_source=github>) | New York |  | 2026-11-29 |
 | Radiant Industries | [Senior Build Engineer, Turbomachinery](<https://jobs.ashbyhq.com/radiant-industries/13d25280-e5c4-4401-a65d-c73859ade990?utm_source=github>) | El Segundo, CA | $158,000 to $219,450 | 2026-11-29 |
 | Walrusfi | [Senior Infrastructure Engineer](<https://jobs.ashbyhq.com/walrusfi/99365c7e-5d47-463c-a7dd-07389cf2c86d?utm_source=github>) | Remote (US) | $190,000 to $280,000 | 2026-11-28 |
-| Accenture Federal Services | [Senior SRE](<https://boards.greenhouse.io/accenturefederalservices/jobs/4732516006?gh_jid=4732516006&amp;utm_source=github>) | San Antonio, TX | $126,500 to $163,100 | 2026-11-27 |
-| Terac | [Game Developers: 30-Minute Interview on Platform Selection](<https://jobs.ashbyhq.com/terac/c0e0de9c-8462-4fc1-aea4-92eeaf512699?utm_source=github>) | United States |  | 2026-11-27 |
-| Terac | [Game Developers: Paid Interview on Cross-Platform Porting Workflows](<https://jobs.ashbyhq.com/terac/46b0651e-86df-484a-9061-4fb6de4e97d3?utm_source=github>) | United States |  | 2026-11-27 |

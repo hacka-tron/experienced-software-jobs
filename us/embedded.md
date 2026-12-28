@@ -4,7 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
-| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-27 |
+| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-28 |
 | Varda Space Industries | [Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8243572003?gh_jid=8243572003&amp;utm_source=github>) | El Segundo, California, United States | $119,543 to $152,749 | 2026-12-26 |
 | Varda Space Industries | [Senior Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8243571003?gh_jid=8243571003&amp;utm_source=github>) | El Segundo, California, United States | $140,333 to $179,314 | 2026-12-26 |
 | Varda Space Industries | [Senior Flight Software Engineer, Spacecraft Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8243569003?gh_jid=8243569003&amp;utm_source=github>) | El Segundo, California, United States | $169,067 to $216,031 | 2026-12-26 |
@@ -126,6 +126,3 @@
 | SpaceX | [Sr. Software Engineer, Linux Kernel](<https://boards.greenhouse.io/spacex/jobs/8957633002?gh_jid=8957633002&amp;utm_source=github>) | Palo Alto, CA / Seattle, WA | $180,000 to $330,000 | 2026-11-30 |
 | Echo Neurotechnologies | [Senior Firmware Engineer](<https://job-boards.greenhouse.io/echo/jobs/4523217009?utm_source=github>) | San Francisco, CA | $194,000 to $212,000 | 2026-11-30 |
 | Echo Neurotechnologies | [Firmware Engineer](<https://job-boards.greenhouse.io/echo/jobs/4523285009?utm_source=github>) | San Francisco, CA | $165,000 to $181,000 | 2026-11-30 |
-| Apex Technology Inc | [Senior Flight Software Engineer (TS Cleared)](<https://jobs.ashbyhq.com/apex-technology-inc/8f4c8b31-10f8-440d-815b-1ec028ba1081?utm_source=github>) | Los Angeles | $205,000 to $300,000 | 2026-11-27 |
-| Apex Technology Inc | [Flight Software Engineer](<https://jobs.ashbyhq.com/apex-technology-inc/4cabd6f4-8b6e-48cc-9554-5943c1df04bb?utm_source=github>) | Los Angeles / Seattle, WA | $140,000 to $200,000 | 2026-11-27 |
-| Apex Technology Inc | [Software Engineer, Embedded](<https://jobs.ashbyhq.com/apex-technology-inc/3fcb723d-da79-4b36-847b-541d613b19d5?utm_source=github>) | Los Angeles / Seattle, WA | $140,000 to $200,000 | 2026-11-27 |

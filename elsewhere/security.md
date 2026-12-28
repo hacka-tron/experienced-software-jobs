@@ -4,12 +4,13 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Verifone | [Application Security Engineer](<https://job-boards.greenhouse.io/verifone/jobs/8241516003?utm_source=github>) | London, England, United Kingdom |  | 2026-12-28 |
 | Gong.io | [Senior Detection &amp; Response Engineer](<https://job-boards.greenhouse.io/gongio/jobs/4737629006?utm_source=github>) | Tel Aviv |  | 2026-12-24 |
 | Thought Machine | [Senior Security Control Engineer](<https://jobs.ashbyhq.com/thought-machine/9de9bd6e-9375-418a-ae37-c1fc9097999a?utm_source=github>) | Portugal, Lisbon |  | 2026-12-24 |
 | Thought Machine | [Security Control Engineer](<https://jobs.ashbyhq.com/thought-machine/6f57383d-2c42-4e3b-a1ea-623f3b0ad5e5?utm_source=github>) | Portugal, Lisbon |  | 2026-12-24 |
 | Thought Machine | [Senior Cloud Security Engineer](<https://jobs.ashbyhq.com/thought-machine/32e446af-e8e2-43e0-90d0-d8cfbfcc0468?utm_source=github>) | Portugal, Lisbon |  | 2026-12-24 |
 | Thought Machine | [Cloud Security Engineer](<https://jobs.ashbyhq.com/thought-machine/5161d299-a56b-4b53-aaef-6fec78c30426?utm_source=github>) | Portugal, Lisbon |  | 2026-12-24 |
-| Thought Machine | [Senior Application Security Engineer](<https://jobs.ashbyhq.com/thought-machine/ab2745ac-35d2-4639-a957-fefbb2b17867?utm_source=github>) | Portugal, Lisbon / United Kingdom, London |  | 2026-12-24 |
+| Thought Machine | [Senior Application Security Engineer](<https://jobs.ashbyhq.com/thought-machine/ab2745ac-35d2-4639-a957-fefbb2b17867?utm_source=github>) | Portugal, Lisbon |  | 2026-12-24 |
 | Thought Machine | [Application Security Engineer](<https://jobs.ashbyhq.com/thought-machine/04cb6076-8265-44d3-9aa6-5f8a2d4e371e?utm_source=github>) | Portugal, Lisbon |  | 2026-12-24 |
 | Airwallex | [Senior Product Security Engineer](<https://jobs.ashbyhq.com/airwallex/0e8c8c47-5ed9-4c9a-8273-aca0e245c17f?utm_source=github>) | IN - Bangalore |  | 2026-12-24 |
 | Encora | [DevSecOps Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5336349007?utm_source=github>) | Costa Rica / Peru / Colombia and 1 more |  | 2026-12-23 |
@@ -125,7 +126,3 @@
 | Nubank | [Lead Security Engineer - Runtime Security](<https://jobs.ashbyhq.com/nubank/ba3afe5b-f45a-4765-8ba6-5f6b5ba1b574?utm_source=github>) | São Paulo |  | 2026-11-30 |
 | HighLevel | [Lead Security Engineer - Penetration Testing &amp; AI Security](<https://jobs.lever.co/gohighlevel/f48eefac-a6f1-4fdf-9480-96ce03aecd29?utm_source=github>) | India |  | 2026-11-30 |
 | Faire | [Staff Software Engineer - Product Security](<https://boards.greenhouse.io/faire/jobs/8964438002?gh_jid=8964438002&amp;utm_source=github>) | Toronto, ON | $190,500 to $262,000 | 2026-11-30 |
-| Higgsfieldai | [ML Security Engineer](<https://jobs.ashbyhq.com/higgsfieldai/0a79e82b-b463-4f4b-aeb2-58f934640e74?utm_source=github>) | Almaty, Kazakhstan |  | 2026-11-27 |
-| Higgsfieldai | [Enterprise Security Engineer](<https://jobs.ashbyhq.com/higgsfieldai/1c8914c5-7168-480e-869c-d475867df0a1?utm_source=github>) | Almaty, Kazakhstan |  | 2026-11-27 |
-| Coupang Internal | [Security Automation Engineer \[L5\] (Detection Engineering)](<https://boards.greenhouse.io/coupanginternal/jobs/8418437?gh_jid=8418437&amp;utm_source=github>) | Seoul, South Korea |  | 2026-11-27 |
-| New Era Technology | [DevSecOps Architect – Software Supply Chain Security](<https://job-boards.greenhouse.io/neweratech/jobs/8951939002?utm_source=github>) | Hyderabad / Bangalore |  | 2026-11-27 |

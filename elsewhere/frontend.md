@@ -34,4 +34,3 @@
 | Affirm | [Staff Software Engineer, Frontend (Marketing and Privacy Engineering)](<https://job-boards.greenhouse.io/affirm/jobs/8208590003?utm_source=github>) | Remote Canada |  | 2026-12-02 |
 | Entrata | [Software Engineer - (PHP, Node.js &amp; React)](<https://jobs.lever.co/entrata/7e3697a5-4ed7-4f19-a73c-ee3637adee91?utm_source=github>) | Pune, India |  | 2026-11-30 |
 | Endra | [Software Engineer - Frontend](<https://jobs.ashbyhq.com/endra/355fb32b-6142-40d8-84d6-3f1a7c200201?utm_source=github>) | Malmö / Stockholm |  | 2026-11-28 |
-| Betsson Group | [Brand Experience - Senior Frontend Software Engineer](<https://job-boards.greenhouse.io/betsson/jobs/8399061?utm_source=github>) | Malta |  | 2026-11-27 |
