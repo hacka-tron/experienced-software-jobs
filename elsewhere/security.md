@@ -4,6 +4,9 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| OpenFX | [Security Engineering Architect](<https://job-boards.greenhouse.io/openfx/jobs/5519973008?utm_source=github>) | Bangalore |  | 2026-12-29 |
+| Gen Digital | [Sr. Application Security Engineer](<https://jobs.ashbyhq.com/gen-digital/de62c1ff-b241-4610-946b-3c60b6b3966c?utm_source=github>) | CZE - Prague / CZE - Brno |  | 2026-12-28 |
+| Instructure | [Senior Application Security Engineer](<https://jobs.ashbyhq.com/instructure/b8bbf99f-0e06-4a68-bbe0-2032408b0921?utm_source=github>) | Budapest, Hungary |  | 2026-12-28 |
 | Verifone | [Application Security Engineer](<https://job-boards.greenhouse.io/verifone/jobs/8241516003?utm_source=github>) | London, England, United Kingdom |  | 2026-12-28 |
 | Gong.io | [Senior Detection &amp; Response Engineer](<https://job-boards.greenhouse.io/gongio/jobs/4737629006?utm_source=github>) | Tel Aviv |  | 2026-12-24 |
 | Thought Machine | [Senior Security Control Engineer](<https://jobs.ashbyhq.com/thought-machine/9de9bd6e-9375-418a-ae37-c1fc9097999a?utm_source=github>) | Portugal, Lisbon |  | 2026-12-24 |
@@ -48,7 +51,6 @@
 | Xyz Reality | [Senior Security Engineer](<https://jobs.ashbyhq.com/xyz-reality/4e8a78b1-b841-46d1-9ea0-73fc23a3132a?utm_source=github>) | London Office |  | 2026-12-17 |
 | Culture Amp | [Senior Application Security Engineer](<https://job-boards.greenhouse.io/cultureamp/jobs/8497200?utm_source=github>) | Sydney / Melbourne |  | 2026-12-17 |
 | Jobber | [Staff Security Software Engineer](<https://jobs.ashbyhq.com/jobber/571309e6-9c10-4816-bc74-e56b0af28640?utm_source=github>) | Edmonton / Vancouver / Kitchener-Waterloo and 1 more |  | 2026-12-16 |
-| Topsort | [Senior Security Engineer](<https://job-boards.greenhouse.io/topsort/jobs/5512809008?utm_source=github>) | Santiago, Santiago Metropolitan Region, Chile |  | 2026-12-16 |
 | Jobber | [Senior Security Software Engineer](<https://jobs.ashbyhq.com/jobber/75abc468-44f1-40c2-a8d2-54c2002228b4?utm_source=github>) | Toronto / Vancouver / Kitchener-Waterloo and 1 more |  | 2026-12-16 |
 | Olo | [Security Engineer - Blue Team](<https://jobs.lever.co/olo/d36dec84-699c-4aab-ac78-b235426ad1cc?utm_source=github>) | United Kingdom, Remote |  | 2026-12-16 |
 | Jane | [Senior Cloud Security Engineer](<https://jobs.ashbyhq.com/jane/e4bb611d-fdc0-4e42-bad5-de876cdeab89?utm_source=github>) | Canada |  | 2026-12-16 |

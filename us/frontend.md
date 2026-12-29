@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Arizent | [Front-End Product Engineer (Developer / UX Engineer)](<https://jobs.ashbyhq.com/arizent/6e0b1349-c994-4b50-b55d-b113bcd26564?utm_source=github>) | New York | $110,000 to $115,000 | 2026-12-28 |
 | Aledade | [Software Engineer II- Front End](<https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940?utm_source=github>) | Remote, United States | $124,000 to $167,000 | 2026-12-23 |
 | Barbaricum | [Journeyman SharePoint Developer/Web Developer - Fort Meade, MD](<https://job-boards.greenhouse.io/barbaricum/jobs/5519656008?utm_source=github>) | Fort Meade, MD |  | 2026-12-23 |
 | Baseten | [Frontend Engineer](<https://jobs.ashbyhq.com/baseten/1c769dfb-9e88-40e7-a5fe-fe1b738379c5?utm_source=github>) | San Francisco / New York | $200,000 to $350,000 | 2026-12-23 |
@@ -27,11 +28,9 @@
 | Outset | [Frontend Software Engineer](<https://jobs.ashbyhq.com/outset/9aa84548-cab6-44b2-8bed-2627f234262f?utm_source=github>) | San Francisco | $160,000 to $300,000 | 2026-12-14 |
 | GRVTY | [Web Developer](<https://job-boards.greenhouse.io/grvty/jobs/4551287009?utm_source=github>) | Tysons, Virginia, United States | $150,000 to $250,000 | 2026-12-14 |
 | Perk | [Senior Frontend Software Engineer](<https://jobs.ashbyhq.com/Perk/fd3ebc30-90fc-4eb5-a58a-2516c1f1b073?utm_source=github>) | Boston | $140,000 to $185,000 | 2026-12-14 |
-| Clera | [Senior Front-end Engineer](<https://jobs.ashbyhq.com/Clera/398311b7-592a-41ae-b18f-024c82935e9d?utm_source=github>) | remote | $100,000 | 2026-12-13 |
 | Censys | [Senior Staff Frontend Engineer](<https://job-boards.greenhouse.io/censys/jobs/8983324002?utm_source=github>) | Remote (US/Canada) | $225,000 to $260,000 | 2026-12-11 |
 | Zeta Global | [Senior Frontend Engineer](<https://job-boards.greenhouse.io/zetaglobal/jobs/6290563004?utm_source=github>) | Remote - United States / San Francisco, CA | $170,000 to $190,000 | 2026-12-11 |
 | CallRail | [Web Developer](<https://job-boards.greenhouse.io/callrail/jobs/8476555?utm_source=github>) | Atlanta, GA (Hybrid) |  | 2026-12-11 |
-| Arizent | [Front-End Product Engineer (Developer / UX Engineer)](<https://jobs.ashbyhq.com/arizent/6e0b1349-c994-4b50-b55d-b113bcd26564?utm_source=github>) | new york | $110,000 to $115,000 | 2026-12-10 |
 | Core One | [Front End Developer](<https://job-boards.greenhouse.io/coreone/jobs/8977228002?utm_source=github>) | McLean, VA | $160,000 to $210,000 | 2026-12-10 |
 | The New York Times | [Lead Front-End Engineer](<https://job-boards.greenhouse.io/thenewyorktimes/jobs/4761328005?utm_source=github>) | New York, NY | $132,000 to $146,000 | 2026-12-07 |
 | Forward | [UI Engineer](<https://job-boards.greenhouse.io/forwardnetworks/jobs/8223929003?utm_source=github>) | Santa Clara | $180,000 to $200,000 | 2026-12-07 |

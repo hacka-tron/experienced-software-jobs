@@ -4,6 +4,10 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Zscaler | [Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)](<https://job-boards.greenhouse.io/zscaler/jobs/5324348007?utm_source=github>) | Bangalore, IND |  | 2026-12-29 |
+| Obsidian Security | [Senior Platform Engineer - Agentic SDLC](<https://job-boards.greenhouse.io/obsidiansecurity/jobs/5520968008?utm_source=github>) | Melbourne, Australia / Taipei, Taiwan / Sydney, New South Wales, Australia |  | 2026-12-29 |
+| 1Password | [Staff DevOps Engineer, Apono](<https://jobs.ashbyhq.com/1password/b3d8f732-394a-445e-ba93-cf85b6483938?utm_source=github>) | Tel Aviv, Israel |  | 2026-12-28 |
+| Encora | [DevOps Engineer – Build Infrastructure Migration](<https://job-boards.greenhouse.io/encora10/jobs/5328413007?utm_source=github>) | Brazil |  | 2026-12-28 |
 | 42dot | [Senior Software Engineer (In-Vehicle Communication Platform)](<https://jobs.ashbyhq.com/42dot/976b3fa0-4219-4322-b8ce-4882714ca83e?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-28 |
 | Tomorrow.io | [DevOps Engineer- AI First](<https://boards.greenhouse.io/tomorrow/jobs/8242371003?gh_jid=8242371003&amp;utm_source=github>) | 21 Ha'Arba'a St., 20th floor, Tel Aviv |  | 2026-12-27 |
 | Weekdayworks | [Principal SRE Engineer \[GCP\]](<https://jobs.lever.co/weekdayworks/15ffadfc-6b3e-4edd-8e1d-e0c3d8d4834a?utm_source=github>) | Hyderabad |  | 2026-12-26 |
@@ -16,7 +20,6 @@
 | Encora | [DevSecOps Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5336349007?utm_source=github>) | Costa Rica / Peru / Colombia and 1 more |  | 2026-12-23 |
 | Encora | [Site Reliability Engineer (SRE)](<https://job-boards.greenhouse.io/encora10/jobs/5336344007?utm_source=github>) | Campinas |  | 2026-12-23 |
 | Encora | [Senior Database and Infrastructure Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5336269007?utm_source=github>) | Bolivia / Colombia / Peru and 1 more |  | 2026-12-23 |
-| Nortal | [(EG0087) Senior DevOps Engineer - Talent Connection](<https://job-boards.greenhouse.io/nortal/jobs/5335960007?utm_source=github>) | Latin America |  | 2026-12-23 |
 | Pinecone | [Site Reliability Engineer II](<https://jobs.ashbyhq.com/pinecone/2b5fb4bf-8f55-4ee9-b2ba-f916ec1411e3?utm_source=github>) | Tel Aviv |  | 2026-12-23 |
 | G2i | [Software Engineer, Systems, Compilers and Runtimes (AI Task Creation)](<https://jobs.ashbyhq.com/g2i/404b0593-e5b3-4457-a7b7-2a92f8ac1913?utm_source=github>) | Remote |  | 2026-12-23 |
 | Thought Machine | [Senior Infrastructure Engineer](<https://jobs.ashbyhq.com/thought-machine/2f08db17-3222-4d83-a742-ca33ab1f6c0e?utm_source=github>) | Portugal, Lisbon |  | 2026-12-23 |
@@ -31,7 +34,6 @@
 | Capital on Tap | [Security Platform Engineer](<https://job-boards.greenhouse.io/capitalontap/jobs/8996633002?utm_source=github>) | London |  | 2026-12-22 |
 | Alpaca | [Senior Site Reliability Engineer](<https://job-boards.greenhouse.io/alpaca/jobs/6132132004?utm_source=github>) | Remote - EMEA |  | 2026-12-22 |
 | Kayak | [Senior Software Engineer, Platform Team](<https://jobs.ashbyhq.com/kayak/a22a7fb7-8c35-4a96-a2e6-c3ff75010b89?utm_source=github>) | Kaunas Office |  | 2026-12-22 |
-| Nexxen | [DevOps Engineer](<https://jobs.ashbyhq.com/nexxen/79ffc995-dbcf-4028-9ee7-de7c57286a05?utm_source=github>) | Tel Aviv, Israel |  | 2026-12-22 |
 | Rivian and Volkswagen Group Technologies | [Senior DevOps Engineer](<https://jobs.ashbyhq.com/rivianvw.tech/972cd3bd-151f-47aa-9a79-21030e64c275?utm_source=github>) | Belgrade |  | 2026-12-22 |
 | Reolink | [DevOps &amp; Infrastructure Engineer (SRE)](<https://job-boards.greenhouse.io/reolink/jobs/4563380009?utm_source=github>) | Tai Seng Exchange |  | 2026-12-22 |
 | Dun &amp; Bradstreet | [DevOps Engineer II (R-20205)](<https://jobs.lever.co/dnb/a8b36a3b-6e32-47c5-92ab-913674c5d7ea?utm_source=github>) | Hyderabad - India |  | 2026-12-22 |
@@ -83,7 +85,6 @@
 | Verisign | [Site Reliability Engineer - Kubernetes](<https://job-boards.greenhouse.io/verisign/jobs/8235764003?utm_source=github>) | Villars-sur-Glâne,Fribourg,Switzerland |  | 2026-12-16 |
 | Xsolla | [DevSecOps Engineer (Mid-level / Senior)](<https://jobs.lever.co/xsolla/24e21ad5-573d-4ae0-9356-950ce61d0bc7?utm_source=github>) | Montreal |  | 2026-12-16 |
 | Take-Two Interactive Software, Inc. | [Observability Engineer II](<https://job-boards.greenhouse.io/taketwo/jobs/8412063?utm_source=github>) | Bangalore, Karnataka, India |  | 2026-12-16 |
-| Obsidian Security | [Senior Platform Engineer - Agentic SDLC](<https://job-boards.greenhouse.io/obsidiansecurity/jobs/5512189008?utm_source=github>) | Taipei, Taiwan / Sydney, New South Wales, Australia |  | 2026-12-15 |
 | Stack AI | [Senior DevOps Engineer](<https://jobs.ashbyhq.com/stack-ai/7c1fa319-14d8-4f79-92c8-cd5c0369b0a0?utm_source=github>) | Vancouver / Poland - Warsaw Office |  | 2026-12-15 |
 | Encora | [Senior DevOps Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5327486007?utm_source=github>) | Costa Rica |  | 2026-12-15 |
 | Encora | [Senior Site Reliability Engineer (SRE)](<https://job-boards.greenhouse.io/encora10/jobs/5327465007?utm_source=github>) | Costa Rica / Peru |  | 2026-12-15 |
@@ -196,4 +197,3 @@
 | 42dot | [DevOps Engineer (IVI Platform)](<https://jobs.ashbyhq.com/42dot/82626628-dae3-4888-bd28-135b9f8d2ee6?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-11-30 |
 | Cloudflare | [Systems Engineer - CI](<https://boards.greenhouse.io/cloudflare/jobs/8418051?gh_jid=8418051&amp;utm_source=github>) | Hybrid |  | 2026-11-30 |
 | Woven By Toyota | [Senior MLOps Engineer, ML Workflow &amp; Evaluation](<https://jobs.lever.co/woven-by-toyota/e734cbbe-067f-4f10-9fde-b0e97e4da6b3?utm_source=github>) | Tokyo |  | 2026-11-30 |
-| Megaport | [Deployment Engineer](<https://jobs.lever.co/megaport/26ff63f3-c1a0-4820-bd2a-344f93cf0cf0?utm_source=github>) | Sofia |  | 2026-11-28 |

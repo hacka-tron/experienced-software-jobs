@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Patrianna | [Lead React Native Engineer](<https://jobs.ashbyhq.com/patrianna/ebbdbeff-4cb6-4e44-88cd-039d61e5a774?utm_source=github>) | Poland / Georgia / Bulgaria |  | 2026-12-29 |
 | Braze | [Senior Software Engineer II, iOS](<https://job-boards.greenhouse.io/braze/jobs/8499015?utm_source=github>) | Toronto |  | 2026-12-23 |
 | Braze | [Senior Software Engineer, iOS](<https://job-boards.greenhouse.io/braze/jobs/8498594?utm_source=github>) | Toronto / São Paulo |  | 2026-12-23 |
 | Noto | [Senior Mobile Engineer (React Native)](<https://jobs.ashbyhq.com/noto/512f5a58-2923-4de7-995d-4d853c290bf5?utm_source=github>) | Bogotá, Colombia |  | 2026-12-22 |
@@ -20,4 +21,3 @@
 | Kraken | [Senior Software Engineer - React Native - Consumer](<https://jobs.ashbyhq.com/kraken.com/fb3139f2-9b13-4015-891c-37ca713c750f?utm_source=github>) | Poland / Brazil / Peru and 14 more |  | 2026-12-02 |
 | Fanatics Collectibles | [Staff Mobile Engineer](<https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4524361009?utm_source=github>) | Ciudad de México, Mexico |  | 2026-12-01 |
 | 42dot | [Android Engineer (3D Graphics)](<https://jobs.ashbyhq.com/42dot/88a0bc76-3e99-4970-81cc-8e8d6475ea4f?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-11-30 |
-| Takealot Group | [Senior Android Software Engineer](<https://job-boards.greenhouse.io/takealotgroup/jobs/8429250?utm_source=github>) | Cape Town |  | 2026-11-30 |

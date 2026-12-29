@@ -6,9 +6,7 @@
 | --- | --- | --- | --- | --- |
 | Clera | [QA Engineer](<https://jobs.ashbyhq.com/Clera/61a36f28-da94-4389-971a-9d63ae7c569a?utm_source=github>) | San Francisco | $180,000 to $200,000 | 2026-12-24 |
 | Hermanson Company | [Quality Assurance/Quality Control Engineer - On-Site](<https://job-boards.greenhouse.io/hermansoncompany/jobs/5519966008?utm_source=github>) | Boise, Idaho, United States | $130,000 to $155,000 | 2026-12-24 |
-| Fanatics Collectibles | [Staff QA Engineer (Remote)](<https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4518644009?utm_source=github>) | Dallas, TX, United States / New York, NY, United States / Seattle, WA, United States and 1 more | $144,000 to $180,000 | 2026-12-23 |
 | Clinical Architecture | [Software Test Lead](<https://job-boards.greenhouse.io/clinicalarchitecture/jobs/5336171007?utm_source=github>) | Indianapolis, Indiana, United States |  | 2026-12-23 |
-| Blueprint Technologies | [Manual Test Engineer- Gaming](<https://job-boards.greenhouse.io/bpcs/jobs/8511816?utm_source=github>) | Redmond, WA | $62,400 to $64,480 | 2026-12-23 |
 | Accenture Federal Services | [Performance and Automated Testing Lead](<https://boards.greenhouse.io/accenturefederalservices/jobs/4738144006?gh_jid=4738144006&amp;utm_source=github>) | Washington, DC | $94,000 to $187,600 | 2026-12-23 |
 | Prevail | [Quality Assurance Engineer](<https://job-boards.greenhouse.io/prevail/jobs/5518922008?utm_source=github>) | United States - Remote | $85,000 to $115,000 | 2026-12-22 |
 | Aypa Power | [Sr. Performance Engineer](<https://job-boards.greenhouse.io/aypapower/jobs/5514425008?utm_source=github>) | United States |  | 2026-12-22 |

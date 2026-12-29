@@ -4,6 +4,9 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Socure | [Software Engineer II — Agentic AI Foundations](<https://jobs.ashbyhq.com/socure/d4231c05-fb34-488c-9a9b-325e09dc1aa8?utm_source=github>) | Hub - Toronto |  | 2026-12-28 |
+| Clera | [Founding AI Engineer](<https://jobs.ashbyhq.com/Clera/ebcd7873-9f98-4100-8088-bd92c10b9b02?utm_source=github>) | Berlin |  | 2026-12-28 |
+| Tillster | [Senior Data Engineer · Data Engineer IC (Senior)](<https://jobs.ashbyhq.com/Tillster/3e5e7dbd-9fdd-49b5-b735-bc12f376398c?utm_source=github>) | Lisbon |  | 2026-12-28 |
 | Clera | [Founding Engineer (Full-Stack/AI)](<https://jobs.ashbyhq.com/Clera/3d43d13f-c94b-4240-ada4-774b4016de21?utm_source=github>) | Munich |  | 2026-12-27 |
 | Tomorrow.io | [DevOps Engineer- AI First](<https://boards.greenhouse.io/tomorrow/jobs/8242371003?gh_jid=8242371003&amp;utm_source=github>) | 21 Ha'Arba'a St., 20th floor, Tel Aviv |  | 2026-12-27 |
 | Clera | [Applied AI Engineer](<https://jobs.ashbyhq.com/Clera/72cb9cb1-2fd0-4f8b-ac64-bd1408b6370c?utm_source=github>) | Munich |  | 2026-12-25 |
@@ -221,17 +224,11 @@
 | Reolink | [Lead of AI Engineer &#124; GenAI, LLM &amp; Agentic AI](<https://job-boards.greenhouse.io/reolink/jobs/4531757009?utm_source=github>) | Tai Seng MRT, Singapore |  | 2026-12-03 |
 | Kraken Tech | [Data Platform Engineer II](<https://jobs.ashbyhq.com/krakentech/5e3ed808-eeeb-490b-90dc-8873620c9667?utm_source=github>) | Melbourne, Australia |  | 2026-12-03 |
 | ePlus Technology, inc. | [Agentic AI Developer, Req #1512](<https://job-boards.greenhouse.io/eplusinc/jobs/4527803009?utm_source=github>) | Bangalore, India / Remote - India |  | 2026-12-02 |
-| Grafana Labs | [Staff AI Engineer, Grafana AI/ML &#124; United Kingdom &#124; Remote](<https://job-boards.greenhouse.io/grafanalabs/jobs/6278552004?utm_source=github>) | United Kingdom (Remote) |  | 2026-12-02 |
-| Grafana Labs | [Staff AI Engineer, Grafana AI/ML &#124; Spain &#124; Remote](<https://job-boards.greenhouse.io/grafanalabs/jobs/6278549004?utm_source=github>) | Spain (Remote) |  | 2026-12-02 |
-| Grafana Labs | [Staff AI Engineer, Grafana AI/ML &#124; Ireland &#124; Remote](<https://job-boards.greenhouse.io/grafanalabs/jobs/6278548004?utm_source=github>) | Republic of Ireland (Remote) |  | 2026-12-02 |
-| Grafana Labs | [Staff AI Engineer, Grafana AI/ML &#124; Germany &#124; Remote](<https://job-boards.greenhouse.io/grafanalabs/jobs/6278546004?utm_source=github>) | Germany (Remote) |  | 2026-12-02 |
-| Grafana Labs | [Staff AI Engineer, Grafana AI/ML &#124; Sweden &#124; Remote](<https://job-boards.greenhouse.io/grafanalabs/jobs/6278542004?utm_source=github>) | Sweden (Remote) |  | 2026-12-02 |
 | Alpaca | [Senior Software Engineer (Onchain Architect) - Multimodal Clearing](<https://job-boards.greenhouse.io/alpaca/jobs/6269283004?utm_source=github>) | Remote - Europe / Remote America |  | 2026-12-02 |
 | JumpCloud | [Staff Software Engineer, Identity &amp; AI Platform- India](<https://jobs.lever.co/jumpcloud/b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2?utm_source=github>) | Bangalore, India - Remote |  | 2026-12-02 |
 | Woven By Toyota | [Machine Learning Engineer, MLOps](<https://jobs.lever.co/woven-by-toyota/b1589c77-f6e5-417e-ae2b-d0352af60f5c?utm_source=github>) | London |  | 2026-12-02 |
 | Woven By Toyota | [Senior Machine Learning Engineer, MLOps](<https://jobs.lever.co/woven-by-toyota/68828d67-165c-470e-bab3-5d3cd531e7e1?utm_source=github>) | London |  | 2026-12-02 |
 | Harmattan AI | [Machine Learning Engineer (Detect &amp; Track Distillation)](<https://jobs.ashbyhq.com/harmattan-ai/19c7202b-4ff7-4e30-8eaa-4ee451692e73?utm_source=github>) | Zurich / Lausanne |  | 2026-12-02 |
-| Robin Radar | [Deep Learning Engineer](<https://jobs.ashbyhq.com/robin-radar/ec4eea1b-1e18-4485-8fe2-315a09579bf0?utm_source=github>) | Delft |  | 2026-12-02 |
 | Truelogic | [Senior MLOps Engineer - Advertising](<https://jobs.ashbyhq.com/truelogic/914dd15f-e9ba-47c5-806c-ee9a66131913?utm_source=github>) | Santo Domingo / São Paulo / Bogota and 2 more |  | 2026-12-02 |
 | OpenAI | [Applied AI Engineer, Startups (Korean-speaking)](<https://jobs.ashbyhq.com/openai/0e20ba5f-3920-45fc-ad9c-f5cfcc1ee53e?utm_source=github>) | Seoul, South Korea |  | 2026-12-02 |
 | Brillio 2 | [Senior AI Engineer - R01574528](<https://jobs.lever.co/brillio-2/a4b44951-99ca-4519-a3af-f49978f124ae?utm_source=github>) | Bangalore, Karnataka, India |  | 2026-12-02 |

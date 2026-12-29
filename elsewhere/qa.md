@@ -4,11 +4,13 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Oowlish | [Senior SDET (Java &amp; Selenium)](<https://jobs.lever.co/oowlish/d6ad00bb-df39-44ac-a2ed-40f02212de17?utm_source=github>) | São Paulo |  | 2026-12-28 |
+| Junipersquare | [QA Automation Lead (API+UI) - India](<https://jobs.ashbyhq.com/junipersquare/77ca840e-d86e-40f6-8fad-8c0cba12d70f?utm_source=github>) | India |  | 2026-12-28 |
 | DeepIntent | [Senior Software Engineer In Test](<https://job-boards.greenhouse.io/deepintent/jobs/6240510004?utm_source=github>) | Pune, India |  | 2026-12-24 |
 | Cohere Health | [Sr. SDET Engineer](<https://job-boards.greenhouse.io/coherehealth/jobs/8231486003?utm_source=github>) | Hyderabad, Telangana, India |  | 2026-12-24 |
 | Encora | [Senior QA Automation Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5336445007?utm_source=github>) | Peru |  | 2026-12-23 |
 | Encora | [Senior QA Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5336311007?utm_source=github>) | Bolivia / Colombia / Peru and 1 more |  | 2026-12-23 |
-| 42dot | [Test Automation Engineer (SDV)](<https://jobs.ashbyhq.com/42dot/4471804f-19ba-41f4-aa06-93571dd53046?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-23 |
+| 42dot | [SDV Test Automation Engineer](<https://jobs.ashbyhq.com/42dot/4471804f-19ba-41f4-aa06-93571dd53046?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-23 |
 | 42dot | [SW Test Engineer (SDV OS)](<https://jobs.ashbyhq.com/42dot/ed53d274-f396-416e-b4d3-1cddfbf96338?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-23 |
 | Decima International | [QA/QC Engineer — CSA](<https://job-boards.greenhouse.io/decimainternational/jobs/4738080006?utm_source=github>) | Almaty, Kazakhstan |  | 2026-12-22 |
 | Thought Machine | [Senior Software Engineer (Quality Engineering)](<https://jobs.ashbyhq.com/thought-machine/4daeecd9-987e-4c21-9c78-282540c100c1?utm_source=github>) | United Kingdom, London |  | 2026-12-22 |
