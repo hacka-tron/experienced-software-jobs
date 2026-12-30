@@ -4,10 +4,15 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Qube Research &amp; Technologies | [Site Reliability Engineer](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8992098002?utm_source=github>) | Hong Kong |  | 2026-12-30 |
+| Fireworks AI | [Member of Technical Staff, Infra Bets, EMEA](<https://jobs.ashbyhq.com/fireworks/d841beed-4bd6-4109-957e-4443b2a4af81?utm_source=github>) | London |  | 2026-12-30 |
+| Luxurypresence | [Sr. Product Engineer, Internal Tools - LATAM (Remote)](<https://jobs.lever.co/luxurypresence/dc0d0c0b-5c0b-41e1-94c0-b7d44b88c47c?utm_source=github>) | Latin America |  | 2026-12-29 |
+| Skylo | [Senior DevOps Engineer](<https://jobs.ashbyhq.com/skylo/01b33095-6ede-499b-8b13-712880b7f190?utm_source=github>) | Bangalore, India |  | 2026-12-29 |
+| Nortal | [(1652) Senior DevOps Engineer](<https://job-boards.greenhouse.io/nortal/jobs/5339659007?utm_source=github>) | Latin America - Remote |  | 2026-12-29 |
+| Stream | [Staff Software Engineer, Infrastructure](<https://jobs.ashbyhq.com/stream/d86db37b-1a62-415c-91be-d7c7e5f0d36b?utm_source=github>) | Amsterdam office / Remote (EU) |  | 2026-12-29 |
 | Zscaler | [Sr. Site Reliability Engineer (Linux/Network Troubleshooting/Automation)](<https://job-boards.greenhouse.io/zscaler/jobs/5324348007?utm_source=github>) | Bangalore, IND |  | 2026-12-29 |
 | Obsidian Security | [Senior Platform Engineer - Agentic SDLC](<https://job-boards.greenhouse.io/obsidiansecurity/jobs/5520968008?utm_source=github>) | Melbourne, Australia / Taipei, Taiwan / Sydney, New South Wales, Australia |  | 2026-12-29 |
 | 1Password | [Staff DevOps Engineer, Apono](<https://jobs.ashbyhq.com/1password/b3d8f732-394a-445e-ba93-cf85b6483938?utm_source=github>) | Tel Aviv, Israel |  | 2026-12-28 |
-| Encora | [DevOps Engineer – Build Infrastructure Migration](<https://job-boards.greenhouse.io/encora10/jobs/5328413007?utm_source=github>) | Brazil |  | 2026-12-28 |
 | 42dot | [Senior Software Engineer (In-Vehicle Communication Platform)](<https://jobs.ashbyhq.com/42dot/976b3fa0-4219-4322-b8ce-4882714ca83e?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-28 |
 | Tomorrow.io | [DevOps Engineer- AI First](<https://boards.greenhouse.io/tomorrow/jobs/8242371003?gh_jid=8242371003&amp;utm_source=github>) | 21 Ha'Arba'a St., 20th floor, Tel Aviv |  | 2026-12-27 |
 | Weekdayworks | [Principal SRE Engineer \[GCP\]](<https://jobs.lever.co/weekdayworks/15ffadfc-6b3e-4edd-8e1d-e0c3d8d4834a?utm_source=github>) | Hyderabad |  | 2026-12-26 |
@@ -193,7 +198,6 @@
 | Robin Radar | [Senior Production Engineer](<https://jobs.ashbyhq.com/robin-radar/9724e164-7bf5-483e-9f3e-4411a6713fa7?utm_source=github>) | Delft |  | 2026-12-01 |
 | Kayak | [Senior Data Platform Engineer](<https://jobs.ashbyhq.com/kayak/07c41dda-e028-4255-aaf0-29ce6ea9adf1?utm_source=github>) | Berlin Office |  | 2026-12-01 |
 | LiveKit | [Senior Infrastructure Engineer](<https://jobs.ashbyhq.com/livekit/0e6946bb-2d4c-4871-bd5e-4033324a9085?utm_source=github>) | North America / EMEA | $135,000 to $250,000 | 2026-12-01 |
-| Smiledigitalhealth | [Senior Cloud Automation Engineer (Remote Ontario)](<https://jobs.lever.co/smiledigitalhealth/caefd22f-ab2e-431d-bd62-f3a6e5f36045?utm_source=github>) | Toronto, Ontario |  | 2026-11-30 |
 | 42dot | [DevOps Engineer (IVI Platform)](<https://jobs.ashbyhq.com/42dot/82626628-dae3-4888-bd28-135b9f8d2ee6?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-11-30 |
 | Cloudflare | [Systems Engineer - CI](<https://boards.greenhouse.io/cloudflare/jobs/8418051?gh_jid=8418051&amp;utm_source=github>) | Hybrid |  | 2026-11-30 |
 | Woven By Toyota | [Senior MLOps Engineer, ML Workflow &amp; Evaluation](<https://jobs.lever.co/woven-by-toyota/e734cbbe-067f-4f10-9fde-b0e97e4da6b3?utm_source=github>) | Tokyo |  | 2026-11-30 |

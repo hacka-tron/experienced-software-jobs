@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Simspace Corporation | [Senior Software Engineer (UI)](<https://jobs.ashbyhq.com/simspace-corporation/a2207a59-0130-4f86-b745-fc55efb790fc?utm_source=github>) | Remote - U.S. | $170,000 to $235,000 | 2026-12-29 |
 | Arizent | [Front-End Product Engineer (Developer / UX Engineer)](<https://jobs.ashbyhq.com/arizent/6e0b1349-c994-4b50-b55d-b113bcd26564?utm_source=github>) | New York | $110,000 to $115,000 | 2026-12-28 |
 | Aledade | [Software Engineer II- Front End](<https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940?utm_source=github>) | Remote, United States | $124,000 to $167,000 | 2026-12-23 |
 | Barbaricum | [Journeyman SharePoint Developer/Web Developer - Fort Meade, MD](<https://job-boards.greenhouse.io/barbaricum/jobs/5519656008?utm_source=github>) | Fort Meade, MD |  | 2026-12-23 |

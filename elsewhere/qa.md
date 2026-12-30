@@ -4,6 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Voodoo | [QA Engineer - Puzzle Games - Turkey](<https://jobs.ashbyhq.com/voodoo/f5937e90-bea6-4626-b699-93021382d14b?utm_source=github>) | Istanbul |  | 2026-12-29 |
+| Nortal | [(1651) Senior QA Engineer](<https://job-boards.greenhouse.io/nortal/jobs/5338693007?utm_source=github>) | Latin America - Remote |  | 2026-12-29 |
 | Oowlish | [Senior SDET (Java &amp; Selenium)](<https://jobs.lever.co/oowlish/d6ad00bb-df39-44ac-a2ed-40f02212de17?utm_source=github>) | São Paulo |  | 2026-12-28 |
 | Junipersquare | [QA Automation Lead (API+UI) - India](<https://jobs.ashbyhq.com/junipersquare/77ca840e-d86e-40f6-8fad-8c0cba12d70f?utm_source=github>) | India |  | 2026-12-28 |
 | DeepIntent | [Senior Software Engineer In Test](<https://job-boards.greenhouse.io/deepintent/jobs/6240510004?utm_source=github>) | Pune, India |  | 2026-12-24 |

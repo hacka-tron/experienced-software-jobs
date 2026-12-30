@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Harmattan AI | [Lead - Embedded software engineer](<https://jobs.ashbyhq.com/harmattan-ai/7e302568-fab2-494d-b272-11c1a0b2669a?utm_source=github>) | Rabat |  | 2026-12-29 |
 | G2i | [Software Engineer, Embedded Systems (AI Task Creation)](<https://jobs.ashbyhq.com/g2i/6e444203-60e7-45f8-af53-9c3bea754a7d?utm_source=github>) | Remote |  | 2026-12-23 |
 | Goventi | [Autonomous Vehicle Service Engineer](<https://jobs.ashbyhq.com/GoVenti/5d33485e-9518-46cc-a557-38a25823f1b7?utm_source=github>) | Singapore |  | 2026-12-15 |
 | Axon | [Staff Software Engineer (Embedded)](<https://job-boards.greenhouse.io/axon/jobs/8232020003?utm_source=github>) | Ho Chi Minh City, Ho Chi Minh City, Vietnam |  | 2026-12-10 |

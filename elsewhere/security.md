@@ -4,6 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Point72 | [Software Engineer, Access &amp; Identity Management](<https://boards.greenhouse.io/point72/jobs/9003412002?gh_jid=9003412002&amp;utm_source=github>) | India |  | 2026-12-30 |
+| Next Insurance | [Security Engineer](<https://job-boards.greenhouse.io/nextinsurance66/jobs/8243784003?utm_source=github>) | Kfar Saba, Israel |  | 2026-12-29 |
 | OpenFX | [Security Engineering Architect](<https://job-boards.greenhouse.io/openfx/jobs/5519973008?utm_source=github>) | Bangalore |  | 2026-12-29 |
 | Gen Digital | [Sr. Application Security Engineer](<https://jobs.ashbyhq.com/gen-digital/de62c1ff-b241-4610-946b-3c60b6b3966c?utm_source=github>) | CZE - Prague / CZE - Brno |  | 2026-12-28 |
 | Instructure | [Senior Application Security Engineer](<https://jobs.ashbyhq.com/instructure/b8bbf99f-0e06-4a68-bbe0-2032408b0921?utm_source=github>) | Budapest, Hungary |  | 2026-12-28 |
@@ -28,7 +30,7 @@
 | Tailscale | [Software Engineer, Privileged Access Management and Proxies](<https://job-boards.greenhouse.io/tailscale/jobs/4766339005?utm_source=github>) | Remote (Canada) |  | 2026-12-22 |
 | Capital on Tap | [Product Security Engineer](<https://job-boards.greenhouse.io/capitalontap/jobs/8996629002?utm_source=github>) | London |  | 2026-12-22 |
 | Rivian and Volkswagen Group Technologies | [Senior Cloud Security Engineer (DevSecOps)](<https://jobs.ashbyhq.com/rivianvw.tech/d3ab9357-e086-49ca-b553-b8a9d59ef98e?utm_source=github>) | Belgrade |  | 2026-12-22 |
-| Airwallex | [Staff Application Security Engineer](<https://jobs.ashbyhq.com/airwallex/b545cf27-0fa0-4a39-bfeb-ab5c78c9e7ae?utm_source=github>) | AU - Melbourne |  | 2026-12-22 |
+| Airwallex | [Staff Application Security Engineer](<https://jobs.ashbyhq.com/airwallex/b545cf27-0fa0-4a39-bfeb-ab5c78c9e7ae?utm_source=github>) | AU - Sydney |  | 2026-12-22 |
 | Zip Co Limited | [Lead Product Security Engineer](<https://job-boards.greenhouse.io/zipcolimited/jobs/4736038006?utm_source=github>) | Melbourne / Sydney |  | 2026-12-21 |
 | Block Labs | [Staff Offensive Security Engineer](<https://jobs.ashbyhq.com/block-labs/282c0882-119a-45d4-9b66-ccc4d7b54280?utm_source=github>) | Portugal / Georgia / Greece and 15 more |  | 2026-12-21 |
 | Xsolla | [Incident and Security Operations Engineer](<https://jobs.lever.co/xsolla/932b44de-90a6-4633-a4cf-e82836298d04?utm_source=github>) | Berlin, Germany |  | 2026-12-21 |
@@ -117,7 +119,6 @@
 | Virtu Financial | [Information Security Engineer](<https://job-boards.greenhouse.io/virtu/jobs/8950111002?utm_source=github>) | Dublin, Ireland |  | 2026-12-03 |
 | Incident | [Corporate Security Engineer](<https://jobs.ashbyhq.com/incident/754b5fac-1d67-4828-814d-312771ca03ae?utm_source=github>) | London |  | 2026-12-03 |
 | Mozilla | [Staff Security Vulnerability Management Engineer](<https://job-boards.greenhouse.io/mozilla/jobs/8436311?utm_source=github>) | Remote Canada / Remote Belgium / Remote Finland and 6 more |  | 2026-12-02 |
-| JumpCloud | [Staff Software Engineer, Identity &amp; AI Platform- India](<https://jobs.lever.co/jumpcloud/b8ed1bf7-4a73-4a10-9e4f-a9d95bf520f2?utm_source=github>) | Bangalore, India - Remote |  | 2026-12-02 |
 | E2b | [Security Engineer](<https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac?utm_source=github>) | Remote - EU | $130,000 to $220,000 | 2026-12-02 |
 | KnowBe4 | [Cybersecurity Threat Researcher (Position located in Cape Town, South Africa)](<https://job-boards.greenhouse.io/knowbe4/jobs/8968603002?utm_source=github>) | Cape Town, Western Cape, South Africa |  | 2026-12-02 |
 | Hcompany | [Security Engineer - London](<https://jobs.ashbyhq.com/hcompany/a02f2ceb-c5fe-484c-911c-2d6518bab23e?utm_source=github>) | Hybrid London / Hybrid Paris |  | 2026-12-02 |

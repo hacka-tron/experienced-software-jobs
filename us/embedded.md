@@ -4,7 +4,10 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
-| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-29 |
+| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-30 |
+| Anduril | [Senior Embedded Software Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5340366007?gh_jid=5340366007&amp;utm_source=github>) | Fort Collins, Colorado, United States | $144,000 to $217,000 | 2026-12-30 |
+| STR | [Copy of Senior Embedded Software Engineer (Clearance Required)](<https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739079006?utm_source=github>) | Dayton, OH | $138,000 to $190,000 | 2026-12-29 |
+| STR | [Senior Embedded Software Engineer (Clearance Required)](<https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4739078006?utm_source=github>) | Melbourne, FL / Atlanta, GA / Arlington, VA and 1 more | $138,000 to $190,000 | 2026-12-29 |
 | SpaceX | [Embedded Software Engineer, Wireless (Starlink)](<https://boards.greenhouse.io/spacex/jobs/9001001002?gh_jid=9001001002&amp;utm_source=github>) | Palo Alto, CA / Redmond, WA | $155,000 to $185,000 | 2026-12-28 |
 | STR | [Lead Firmware Engineer](<https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4738927006?utm_source=github>) | Dayton, OH / Melbourne, FL / Atlanta, GA and 1 more | $173,000 to $238,000 | 2026-12-28 |
 | Varda Space Industries | [Mission Operations and Autonomy Engineer, Spacecraft Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8243572003?gh_jid=8243572003&amp;utm_source=github>) | El Segundo, California, United States | $119,543 to $152,749 | 2026-12-26 |
@@ -51,7 +54,6 @@
 | Whisper Aero | [Senior Embedded Systems Engineer](<https://job-boards.greenhouse.io/whisperaero/jobs/5511877008?utm_source=github>) | Nashville, Tennessee, United States |  | 2026-12-15 |
 | Havocai | [Ground Vehicle Autonomy Integration Engineer](<https://jobs.ashbyhq.com/havocai/2c0229a0-d1f8-4a81-8d8d-ca4c7d05e2c8?utm_source=github>) | Austin | $150,000 to $215,000 | 2026-12-15 |
 | 42dot | [Sr. Staff Firmware Engineer](<https://jobs.ashbyhq.com/42dot/0526a425-cec6-45cf-bb4c-9dfa043b1f9f?utm_source=github>) | Sunnyvale, United States | $189,240 to $266,760 | 2026-12-15 |
-| Anduril | [Senior Embedded Software Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5131161007?gh_jid=5131161007&amp;utm_source=github>) | Fort Collins, Colorado, United States | $144,000 to $217,000 | 2026-12-14 |
 | May Mobility | [Senior Machine Learning Engineer— Autonomous Driving](<https://job-boards.greenhouse.io/maymobility/jobs/8187463002?utm_source=github>) | Ann Arbor, MI - Remote | $180,000 to $230,000 | 2026-12-14 |
 | DiDi Labs | [Software Engineer / Sr. Software Engineer, Planning Selection Autonomy](<https://job-boards.greenhouse.io/didi/jobs/8477976?utm_source=github>) | San Jose, CA | $141,463 to $282,264 | 2026-12-12 |
 | Swoop | [Software Engineer - Embedded Systems (Cleared)](<https://jobs.ashbyhq.com/Swoop/4ec0458c-8d98-422e-b38e-7662f482c89c?utm_source=github>) | Moorestown, NJ / Colorado Springs, CO | $130,000 to $260,000 | 2026-12-11 |
@@ -89,7 +91,6 @@
 | Skydio | [Autonomy Engineer - Planning and Controls](<https://jobs.ashbyhq.com/skydio/50f20574-661f-44d6-8b5f-8b442dd23b38?utm_source=github>) | San Mateo, California, United States | $179,000 to $318,500 | 2026-12-05 |
 | Regent | [Staff Model-Based Flight Software Engineer](<https://jobs.ashbyhq.com/REGENT/70ae04ff-8c51-4979-a362-0707af34c67c?utm_source=github>) | North Kingstown, Rhode Island, USA |  | 2026-12-05 |
 | Regent | [Senior Embedded Systems Software Engineer](<https://jobs.ashbyhq.com/REGENT/f1e85db0-f0d2-462d-a509-329282a201dd?utm_source=github>) | North Kingstown, Rhode Island, USA |  | 2026-12-05 |
-| Zone 5 Technologies | [Autonomy Integration Engineer III](<https://job-boards.greenhouse.io/zone5technologies/jobs/5503191008?utm_source=github>) | United States | $137,000 to $184,000 | 2026-12-05 |
 | Everpure | [Firmware Engineer - Escalations and Sustaining](<https://job-boards.greenhouse.io/purestorage/jobs/8444147?utm_source=github>) | Santa Clara, California | $202,500 to $247,500 | 2026-12-05 |
 | Astera Labs | [Lead Firmware Engineer](<https://job-boards.greenhouse.io/asteralabs/jobs/4756289005?utm_source=github>) | San Jose, California, United States | $160,000 to $200,000 | 2026-12-04 |
 | SK hynix memory solutions America Inc. | [Principal Firmware Engineer - FTL &amp; NAND Specialization](<https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531583009?utm_source=github>) | San Jose | $200,000 to $240,000 | 2026-12-03 |
