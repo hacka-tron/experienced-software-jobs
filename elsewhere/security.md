@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Aeratechnology | [Security Operations Engineer II](<https://jobs.lever.co/aeratechnology/1d2f49cb-5c9f-4e18-88ca-4864f9702322?utm_source=github>) | Pune, India |  | 2026-12-30 |
 | Point72 | [Software Engineer, Access &amp; Identity Management](<https://boards.greenhouse.io/point72/jobs/9003412002?gh_jid=9003412002&amp;utm_source=github>) | India |  | 2026-12-30 |
 | Next Insurance | [Security Engineer](<https://job-boards.greenhouse.io/nextinsurance66/jobs/8243784003?utm_source=github>) | Kfar Saba, Israel |  | 2026-12-29 |
 | OpenFX | [Security Engineering Architect](<https://job-boards.greenhouse.io/openfx/jobs/5519973008?utm_source=github>) | Bangalore |  | 2026-12-29 |
@@ -44,7 +45,6 @@
 | Takealot Group | [MR D - Senior Application Security (AppSec) Engineer](<https://job-boards.greenhouse.io/takealotgroup/jobs/8497543?utm_source=github>) | Cape Town |  | 2026-12-21 |
 | Resend | [Security Engineer, Platform](<https://jobs.ashbyhq.com/resend/8c290ac4-22b4-4072-86e0-b6f5a97213d6?utm_source=github>) | Europe | $140,000 to $160,000 | 2026-12-18 |
 | Fin | [Senior Application Security Engineer](<https://job-boards.greenhouse.io/intercom/jobs/8500728?utm_source=github>) | London, England / Dublin, Ireland |  | 2026-12-18 |
-| Shift Technology | [Security Engineer - AppSec and IAM](<https://job-boards.greenhouse.io/shifttechnology/jobs/8238507003?utm_source=github>) | France - Paris / France - Remote |  | 2026-12-18 |
 | Xsolla | [Security Engineer, Email, Messaging and Domain Security (Mid-level / Senior)](<https://jobs.lever.co/xsolla/55a57577-993f-4cf4-bdbb-27219e761584?utm_source=github>) | Montreal |  | 2026-12-18 |
 | Rimes Technologies | [Security Engineer - DevSecOps](<https://job-boards.greenhouse.io/rimestechnologies/jobs/6300253004?utm_source=github>) | Nicosia, Cyprus |  | 2026-12-18 |
 | DEPT® | [Security Response Engineer](<https://job-boards.greenhouse.io/dept/jobs/8498006?utm_source=github>) | Skopje, Zagreb, Split |  | 2026-12-18 |
@@ -118,7 +118,6 @@
 | Obsidian Security | [AI Security Engineer – Taiwan](<https://job-boards.greenhouse.io/obsidiansecurity/jobs/5501809008?utm_source=github>) | Taipei, Taiwan |  | 2026-12-03 |
 | Virtu Financial | [Information Security Engineer](<https://job-boards.greenhouse.io/virtu/jobs/8950111002?utm_source=github>) | Dublin, Ireland |  | 2026-12-03 |
 | Incident | [Corporate Security Engineer](<https://jobs.ashbyhq.com/incident/754b5fac-1d67-4828-814d-312771ca03ae?utm_source=github>) | London |  | 2026-12-03 |
-| Mozilla | [Staff Security Vulnerability Management Engineer](<https://job-boards.greenhouse.io/mozilla/jobs/8436311?utm_source=github>) | Remote Canada / Remote Belgium / Remote Finland and 6 more |  | 2026-12-02 |
 | E2b | [Security Engineer](<https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac?utm_source=github>) | Remote - EU | $130,000 to $220,000 | 2026-12-02 |
 | KnowBe4 | [Cybersecurity Threat Researcher (Position located in Cape Town, South Africa)](<https://job-boards.greenhouse.io/knowbe4/jobs/8968603002?utm_source=github>) | Cape Town, Western Cape, South Africa |  | 2026-12-02 |
 | Hcompany | [Security Engineer - London](<https://jobs.ashbyhq.com/hcompany/a02f2ceb-c5fe-484c-911c-2d6518bab23e?utm_source=github>) | Hybrid London / Hybrid Paris |  | 2026-12-02 |
@@ -126,6 +125,3 @@
 | Oneapp | [Security and Threat Operations Engineer](<https://jobs.ashbyhq.com/oneapp/8da505c0-2d47-4168-9431-d46cbb596af8?utm_source=github>) | Bangalore (Hybrid) |  | 2026-12-02 |
 | Calif | [Security Engineer, Penetration Testing (Europe)](<https://job-boards.greenhouse.io/calif/jobs/4529944009?utm_source=github>) | Remote, Europe |  | 2026-12-01 |
 | Hauler Hero | [Senior DevSecOps Engineer](<https://jobs.ashbyhq.com/hauler-hero/c0f9ebe4-8429-4307-a84e-888f1054ed6e?utm_source=github>) | Eastern Europe / LATAM |  | 2026-12-01 |
-| Nubank | [Lead Security Engineer - Runtime Security](<https://jobs.ashbyhq.com/nubank/ba3afe5b-f45a-4765-8ba6-5f6b5ba1b574?utm_source=github>) | São Paulo |  | 2026-11-30 |
-| HighLevel | [Lead Security Engineer - Penetration Testing &amp; AI Security](<https://jobs.lever.co/gohighlevel/f48eefac-a6f1-4fdf-9480-96ce03aecd29?utm_source=github>) | India |  | 2026-11-30 |
-| Faire | [Staff Software Engineer - Product Security](<https://boards.greenhouse.io/faire/jobs/8964438002?gh_jid=8964438002&amp;utm_source=github>) | Toronto, ON | $190,500 to $262,000 | 2026-11-30 |

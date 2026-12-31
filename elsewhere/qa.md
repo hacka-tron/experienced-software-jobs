@@ -4,7 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
-| Voodoo | [QA Engineer - Puzzle Games - Turkey](<https://jobs.ashbyhq.com/voodoo/f5937e90-bea6-4626-b699-93021382d14b?utm_source=github>) | Istanbul |  | 2026-12-29 |
+| Kraken | [Senior QA Automation Engineer - Consumer](<https://jobs.ashbyhq.com/kraken.com/da9e1aff-3fda-4619-9e59-bbb11702de03?utm_source=github>) | Poland / Brazil / Sweden and 13 more |  | 2026-12-30 |
+| Voodoo | [QA Engineer - Puzzle Games](<https://jobs.ashbyhq.com/voodoo/0aa82812-7869-465e-bf82-58d2b18675c0?utm_source=github>) | Istanbul |  | 2026-12-30 |
 | Nortal | [(1651) Senior QA Engineer](<https://job-boards.greenhouse.io/nortal/jobs/5338693007?utm_source=github>) | Latin America - Remote |  | 2026-12-29 |
 | Oowlish | [Senior SDET (Java &amp; Selenium)](<https://jobs.lever.co/oowlish/d6ad00bb-df39-44ac-a2ed-40f02212de17?utm_source=github>) | São Paulo |  | 2026-12-28 |
 | Junipersquare | [QA Automation Lead (API+UI) - India](<https://jobs.ashbyhq.com/junipersquare/77ca840e-d86e-40f6-8fad-8c0cba12d70f?utm_source=github>) | India |  | 2026-12-28 |
@@ -54,9 +55,3 @@
 | Epic Kids Inc. | [QA Engineer](<https://job-boards.greenhouse.io/epickids/jobs/8221864003?utm_source=github>) | Remote, India |  | 2026-12-01 |
 | Betsson Group | [Player Management - Backend QA Engineer](<https://job-boards.greenhouse.io/betsson/jobs/8385624?utm_source=github>) | Athens |  | 2026-12-01 |
 | Betsson Group | [Backend QA Engineer](<https://job-boards.greenhouse.io/betsson/jobs/8385620?utm_source=github>) | Budapest |  | 2026-12-01 |
-| Latamcent | [QA Automation Engineer](<https://jobs.ashbyhq.com/latamcent/d27ce608-302a-4b4f-8b48-3a99a9b8d25f?utm_source=github>) | Colombia \[Remote\] |  | 2026-11-30 |
-| Capco | [Test Analyst - Credit &amp; Capital Management](<https://job-boards.greenhouse.io/capco/jobs/8429302?utm_source=github>) | Poland - Cracow |  | 2026-11-30 |
-| Everpure | [Senior Quality Assurance Engineer -Salesforce + CPQ](<https://job-boards.greenhouse.io/purestorage/jobs/8398553?utm_source=github>) | Bangalore, India |  | 2026-11-30 |
-| Everpure | [Senior Quality Assurance Engineer-Zuora](<https://job-boards.greenhouse.io/purestorage/jobs/8398543?utm_source=github>) | Bangalore, India |  | 2026-11-30 |
-| AlphaGrep Securities | [Senior Systems Performance Engineer](<https://job-boards.greenhouse.io/alphagrepsecurities/jobs/8964839002?utm_source=github>) | Mumbai |  | 2026-11-30 |
-| Gauss Labs | [Senior QA Engineer (KR)](<https://jobs.lever.co/gausslabs/6f6280a6-99b9-461b-9eec-85866d3a40f6?utm_source=github>) | Yeoksam, Seoul |  | 2026-11-30 |

@@ -4,7 +4,6 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
-| Patrianna | [Lead Frontend Engineer](<https://jobs.ashbyhq.com/patrianna/2c8c98c1-e639-4bac-afd6-045d4c15d2b1?utm_source=github>) | Poland / Georgia / Bulgaria and 1 more |  | 2026-12-29 |
 | Coatesgroup | [Front End Developer](<https://jobs.lever.co/coatesgroup/8b7c7a53-4bc9-4a43-8be0-f66cc067cceb?utm_source=github>) | Guangzhou |  | 2026-12-25 |
 | Encora | [Semi Senior Angular Developer](<https://job-boards.greenhouse.io/encora10/jobs/5336145007?utm_source=github>) | Peru |  | 2026-12-23 |
 | Topsort | [Senior Frontend Developer](<https://job-boards.greenhouse.io/topsort/jobs/5519209008?utm_source=github>) | Bogotá, Bogotá, Colombia / Buenos Aires, Buenos Aires, Argentina / Lima, Peru and 2 more |  | 2026-12-23 |
@@ -32,4 +31,3 @@
 | Capco | [Principal Frontend Developer - React](<https://job-boards.greenhouse.io/capco/jobs/8441633?utm_source=github>) | UK - London |  | 2026-12-03 |
 | Capco | [Senior Frontend Developer - React](<https://job-boards.greenhouse.io/capco/jobs/8441631?utm_source=github>) | UK - London |  | 2026-12-03 |
 | Affirm | [Staff Software Engineer, Frontend (Marketing and Privacy Engineering)](<https://job-boards.greenhouse.io/affirm/jobs/8208590003?utm_source=github>) | Remote Canada |  | 2026-12-02 |
-| Entrata | [Software Engineer - (PHP, Node.js &amp; React)](<https://jobs.lever.co/entrata/7e3697a5-4ed7-4f19-a73c-ee3637adee91?utm_source=github>) | Pune, India |  | 2026-11-30 |

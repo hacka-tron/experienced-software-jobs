@@ -1,4 +1,4 @@
-<!-- Job counts {"total": 3704, "backend": 1280, "frontend": 81, "platform": 727, "mobile": 81, "data_ml": 836, "security": 547, "embedded": 149, "qa": 140} -->
+<!-- Job counts {"total": 3499, "backend": 1232, "frontend": 75, "platform": 682, "mobile": 72, "data_ml": 799, "security": 508, "embedded": 133, "qa": 130} -->
 # Jobs by track
 
 [Role Runway](https://rolerunway.com/?utm_source=github)
@@ -7,13 +7,13 @@ Jobs posted in the last 30 days.
 
 | Track | US | Outside the US |
 | --- | --- | --- |
-| Backend and full stack | [815](us/backend.md) | [357](elsewhere/backend.md) |
-| Frontend | [49](us/frontend.md) | [29](elsewhere/frontend.md) |
-| Platform, DevOps and SRE | [476](us/platform.md) | [197](elsewhere/platform.md) |
-| Mobile | [52](us/mobile.md) | [17](elsewhere/mobile.md) |
-| Data and ML engineering | [525](us/data-ml.md) | [245](elsewhere/data-ml.md) |
-| Security | [368](us/security.md) | [125](elsewhere/security.md) |
-| Embedded and firmware | [123](us/embedded.md) | [8](elsewhere/embedded.md) |
-| QA and SDET | [72](us/qa.md) | [56](elsewhere/qa.md) |
+| Backend and full stack | [777](us/backend.md) | [356](elsewhere/backend.md) |
+| Frontend | [45](us/frontend.md) | [27](elsewhere/frontend.md) |
+| Platform, DevOps and SRE | [444](us/platform.md) | [196](elsewhere/platform.md) |
+| Mobile | [48](us/mobile.md) | [16](elsewhere/mobile.md) |
+| Data and ML engineering | [494](us/data-ml.md) | [241](elsewhere/data-ml.md) |
+| Security | [352](us/security.md) | [121](elsewhere/security.md) |
+| Embedded and firmware | [110](us/embedded.md) | [8](elsewhere/embedded.md) |
+| QA and SDET | [67](us/qa.md) | [51](elsewhere/qa.md) |
 
 A company can ask to be taken off this list by writing to support@rolerunway.com.

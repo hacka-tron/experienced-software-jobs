@@ -52,7 +52,3 @@
 | Slash Financial | [Staff Software Engineer (IOS React Native)](<https://jobs.ashbyhq.com/slash-financial/13d5039b-dda6-45aa-9e3f-915ab204492d?utm_source=github>) | San Francisco Office | $250,000 to $500,000 | 2026-12-02 |
 | SentiLink | [Founding Mobile Software Engineer](<https://jobs.ashbyhq.com/sentilink/0ccde7e2-654c-4a86-ab82-d74eb445582c?utm_source=github>) | United States | $210,000 to $240,000 | 2026-12-01 |
 | Ondo Finance | [Senior Android Engineer](<https://job-boards.greenhouse.io/ondofinance/jobs/4527030009?utm_source=github>) | Remote (US) |  | 2026-12-01 |
-| SpaceX | [Mobile Android Engineer](<https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002&amp;utm_source=github>) | New York City, NY / Palo Alto, CA | $140,000 to $225,000 | 2026-11-30 |
-| SpaceX | [Mobile iOS Engineer](<https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002&amp;utm_source=github>) | New York City, NY / Palo Alto, CA | $140,000 to $225,000 | 2026-11-30 |
-| SpaceX | [Sr. Mobile Android Engineer](<https://boards.greenhouse.io/spacex/jobs/8956011002?gh_jid=8956011002&amp;utm_source=github>) | New York City, NY / Palo Alto, CA | $180,000 to $330,000 | 2026-11-30 |
-| SpaceX | [Sr. Mobile iOS Engineer](<https://boards.greenhouse.io/spacex/jobs/8959327002?gh_jid=8959327002&amp;utm_source=github>) | New York City, NY / Palo Alto, CA | $180,000 to $330,000 | 2026-11-30 |

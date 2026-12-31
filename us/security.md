@@ -4,12 +4,19 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Solo funds | [Senior Infrastructure and Security Engineer](<https://jobs.ashbyhq.com/SoLo%20Funds/ed97421c-824a-4c17-892b-bee7f18ad0a2?utm_source=github>) | Remote - USA / Remote - Americas | $75,000 to $190,000 | 2026-12-30 |
+| Horizon Industries | [Cybersecurity Engineer (ForeScout)](<https://job-boards.greenhouse.io/horizonindustrieslimited/jobs/5521925008?utm_source=github>) | Columbus, OH / Richmond, VA | $150,000 to $160,000 | 2026-12-30 |
+| Two Six Technologies | [Vulnerability Researcher](<https://job-boards.greenhouse.io/twosixtechnologies/jobs/6304471004?utm_source=github>) | Arlington, Virginia | $116,500 to $150,000 | 2026-12-30 |
+| AGE Solutions | [Cybersecurity Engineer Mid - Continuous Monitoring](<https://job-boards.greenhouse.io/agecareers/jobs/5521725008?utm_source=github>) | Chambersburg, Pennsylvania, United States, Alexandria, Virginia, United States, Fort Meade, Maryland, United States |  | 2026-12-30 |
+| Two Six Technologies | [Security Engineer](<https://job-boards.greenhouse.io/twosixtechnologies/jobs/6306863004?utm_source=github>) | Arlington, Virginia | $140,000 to $185,000 | 2026-12-30 |
 | Heartflow | [Senior Detection and Response Engineer](<https://job-boards.greenhouse.io/heartflowinc/jobs/6304949004?utm_source=github>) | San Francisco, California | $162,000 to $205,000 | 2026-12-30 |
 | Junipersquare | [Staff Software Engineer, Application Security](<https://jobs.ashbyhq.com/junipersquare/2da6c5b8-2887-4bf9-beb1-7c4962af9083?utm_source=github>) | Americas (USA / Canada) | $225,000 to $265,000 | 2026-12-30 |
 | Anduril | [Senior Systems Security Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5340393007?gh_jid=5340393007&amp;utm_source=github>) | Broomfield, Colorado, United States / Fort Collins, Colorado, United States | $158,000 to $210,000 | 2026-12-30 |
 | Anduril | [Senior Product Security Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5340391007?gh_jid=5340391007&amp;utm_source=github>) | Broomfield, Colorado, United States / Fort Collins, Colorado, United States | $158,000 to $210,000 | 2026-12-30 |
 | First Resonance | [Security Engineer](<https://jobs.ashbyhq.com/first-resonance/badb9560-c69f-4a97-acb0-9c20850b8867?utm_source=github>) | Los Angeles | $150,000 to $180,000 | 2026-12-29 |
 | Applied | [Enterprise Security Engineer](<https://jobs.ashbyhq.com/applied/e26974e6-a0aa-4143-90c1-22396bcc38dd?utm_source=github>) | Sunnyvale | $180,000 to $220,000 | 2026-12-29 |
+| LIGHTFEATHER IO LLC | [ServiceNow Platform Security Engineer](<https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521522008?utm_source=github>) | Washington, DC | $150,000 to $165,000 | 2026-12-29 |
+| LIGHTFEATHER IO LLC | [Azure Cloud Security Engineer](<https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521512008?utm_source=github>) | Washington, DC | $120,000 to $130,000 | 2026-12-29 |
 | Robinhood | [Senior Security Engineer, Insider Trust](<https://boards.greenhouse.io/robinhood/jobs/8521264?t=gh_src=&amp;gh_jid=8521264&amp;utm_source=github>) | US, Remote | $187,000 to $220,000 | 2026-12-29 |
 | Cogent Security | [Lead Offensive Security Engineer (Specular)](<https://jobs.ashbyhq.com/cogent-security/f82de854-36e8-44f0-8d26-bc4abf9b2be5?utm_source=github>) | Remote, US | $100,000 to $300,000 | 2026-12-29 |
 | Prefect | [Security Engineer, Incident Response &amp; Detection](<https://jobs.ashbyhq.com/prefect/35878950-429e-4d07-ad60-765e8816848f?utm_source=github>) | Remote | $166,000 to $248,000 | 2026-12-29 |
@@ -19,11 +26,10 @@
 | Brightwheel | [Staff Corporate Security Engineer](<https://jobs.ashbyhq.com/brightwheel/248c591c-7392-4729-892f-6e6f4dffd741?utm_source=github>) | United States | $154,000 to $237,000 | 2026-12-28 |
 | SpaceX | [Sr. Security Engineer (Virtualization)](<https://boards.greenhouse.io/spacex/jobs/9000395002?gh_jid=9000395002&amp;utm_source=github>) | Redmond, WA | $190,000 to $270,000 | 2026-12-28 |
 | SpaceX | [Security Engineer (Blue Team)](<https://boards.greenhouse.io/spacex/jobs/9000399002?gh_jid=9000399002&amp;utm_source=github>) | Redmond, WA | $160,000 to $200,000 | 2026-12-28 |
-| SpaceX | [Sr. Network Security Engineer](<https://boards.greenhouse.io/spacex/jobs/9000397002?gh_jid=9000397002&amp;utm_source=github>) | Starbase, TX / Washington, DC / Palo Alto, CA and 2 more |  | 2026-12-28 |
+| SpaceX | [Sr. Network Security Engineer](<https://boards.greenhouse.io/spacex/jobs/9000397002?gh_jid=9000397002&amp;utm_source=github>) | Starbase, TX |  | 2026-12-28 |
 | Amplitude | [Security Engineer II](<https://jobs.ashbyhq.com/amplitude/6aabd79d-8d2e-421d-a852-ba9607e1bacb?utm_source=github>) | San Francisco |  | 2026-12-28 |
 | Aaru | [Security Engineer, Detection &amp; Response](<https://jobs.ashbyhq.com/aaru/1434f5b5-fb9b-4592-820a-a8f16466510b?utm_source=github>) | NYC |  | 2026-12-28 |
 | Horizon Industries | [Cybersecurity Engineer ( Splunk SOAR, Axonius, or Archer)](<https://job-boards.greenhouse.io/horizonindustrieslimited/jobs/5520609008?utm_source=github>) | Columbus, OH / Richmond, VA | $155,000 to $165,000 | 2026-12-28 |
-| Two Six Technologies | [Vulnerability Researcher](<https://job-boards.greenhouse.io/twosixtechnologies/jobs/6303357004?utm_source=github>) | Arlington, Virginia | $104,563 to $156,844 | 2026-12-28 |
 | The Pokémon Company International | [Cloud Security Engineer](<https://job-boards.greenhouse.io/pokemoncareers/jobs/8227864003?utm_source=github>) | Bellevue, Washington, United States | $99,000 to $173,000 | 2026-12-24 |
 | The Pokémon Company International | [Information Security Incident Response Engineer](<https://job-boards.greenhouse.io/pokemoncareers/jobs/8227862003?utm_source=github>) | Bellevue, Washington, United States | $99,000 to $173,000 | 2026-12-24 |
 | Aaru | [Security Engineer, Platform Security](<https://jobs.ashbyhq.com/aaru/b4cfdd8e-47e5-4236-908f-6ecdeafa9a61?utm_source=github>) | NYC |  | 2026-12-24 |
@@ -234,6 +240,7 @@
 | Method | [Senior Product Security Engineer](<https://jobs.ashbyhq.com/method/c6fa11fc-dbe1-4df5-8fce-466cc0874974?utm_source=github>) | New York, NY / Washington D.C. / Austin, TX | $190,000 to $240,000 | 2026-12-09 |
 | Unite Us | [Staff Cloud Security Engineer](<https://job-boards.greenhouse.io/uniteus/jobs/8978432002?utm_source=github>) | United States | $170,000 to $215,000 | 2026-12-09 |
 | Applied | [Network Security Engineer](<https://jobs.ashbyhq.com/applied/fa47dbfb-9c03-4446-a1cc-bdbe2a30d655?utm_source=github>) | Sunnyvale | $175,000 to $220,000 | 2026-12-09 |
+| Chaidiscovery | [Security Engineer](<https://jobs.ashbyhq.com/chaidiscovery/c3750df4-1e0d-4c4c-b9a8-ed8359c03087?utm_source=github>) | San Francisco office |  | 2026-12-09 |
 | SpaceX | [Security Engineer (Platform Security)](<https://boards.greenhouse.io/spacex/jobs/8972642002?gh_jid=8972642002&amp;utm_source=github>) | Palo Alto, CA | $160,000 to $210,000 | 2026-12-08 |
 | SpaceX | [Security Engineer (Application Security)](<https://boards.greenhouse.io/spacex/jobs/8972637002?gh_jid=8972637002&amp;utm_source=github>) | Palo Alto, CA | $160,000 to $210,000 | 2026-12-08 |
 | Crusoe | [Senior Endpoint Security Engineer](<https://jobs.ashbyhq.com/Crusoe/40033c38-88a2-4d77-b172-2f9d9d29ffbe?utm_source=github>) | Sunnyvale, CA - US / San Francisco, CA - US | $170,000 to $205,000 | 2026-12-08 |
@@ -349,26 +356,3 @@
 | Ketryx | [Security Engineer](<https://job-boards.greenhouse.io/ketryx/jobs/5497503008?utm_source=github>) | Boston, Massachusetts, United States | $130,000 to $160,000 | 2026-12-01 |
 | Radai | [Senior Security Engineer, Application &amp; Cloud](<https://jobs.ashbyhq.com/radai/03ddc1ac-372e-4c63-aa3d-8c98068beda8?utm_source=github>) | San Francisco - Onsite / United States - Remote | $180,000 to $205,000 | 2026-12-01 |
 | SpaceX | [Infrastructure Security Engineer, Bare Metal &amp; Platform](<https://boards.greenhouse.io/spacex/jobs/8956994002?gh_jid=8956994002&amp;utm_source=github>) | Seattle, WA / Palo Alto, CA / New York City, NY and 1 more | $100,000 to $198,000 | 2026-12-01 |
-| Lambda | [Senior Software Engineer - Identity &amp; Access Management](<https://jobs.ashbyhq.com/Lambda/479eed4c-ae60-4b61-ad25-fcd1323cb92f?utm_source=github>) | Bellevue Office / San Francisco Office (Fremont St) | $266,000 to $395,000 | 2026-11-30 |
-| Sprymethods | [DevSecOps Engineer](<https://jobs.lever.co/sprymethods/4eec01e9-d3b6-4515-ad1e-ca943b6f966b?utm_source=github>) | Quantico, VA | $75,000 to $140,000 | 2026-11-30 |
-| Uvcyber | [IAM Security Engineer](<https://jobs.lever.co/uvcyber/e11f022d-68e2-4b28-8ecf-3b11e4f6e4aa?utm_source=github>) | Los Angeles, CA | $130,000 to $150,000 | 2026-11-30 |
-| PayNearMe, Inc. | [Sr. AI Security Engineer](<https://job-boards.greenhouse.io/paynearmeinc/jobs/4526866009?utm_source=github>) | United States | $190,000 to $225,000 | 2026-11-30 |
-| SpaceX | [Security Engineer, Kubernetes](<https://boards.greenhouse.io/spacex/jobs/8957284002?gh_jid=8957284002&amp;utm_source=github>) | Washington, DC / Palo Alto, CA / New York City, NY and 1 more | $100,000 to $198,000 | 2026-11-30 |
-| SpaceX | [Software Engineer, Platform Security](<https://boards.greenhouse.io/spacex/jobs/8946195002?gh_jid=8946195002&amp;utm_source=github>) | Palo Alto, CA | $100,000 to $198,000 | 2026-11-30 |
-| Gametime United | [Staff Security Engineer (Security &amp; IT Lead)](<https://job-boards.greenhouse.io/gametimeunited/jobs/5496450008?utm_source=github>) | United States | $220,034 to $293,378 | 2026-11-30 |
-| Uvcyber | [Cybersecurity Architect](<https://jobs.lever.co/uvcyber/24ebbe5e-b397-4c3d-bf0a-07de8679b61e?utm_source=github>) | Los Angeles, CA | $150,000 to $220,000 | 2026-11-30 |
-| Agile Defense | [Security and Firewall Engineer](<https://jobs.lever.co/agile-defense/8892d322-a954-4dca-95f7-3f542760cccd?utm_source=github>) | Remote | $120,000 to $150,000 | 2026-11-30 |
-| Coalfire | [Senior Security Detection Engineer](<https://jobs.lever.co/coalfire/33e41b93-c3d4-4fec-a325-b1348b57490b?utm_source=github>) | United States | $98,000 to $163,000 | 2026-11-30 |
-| SpaceX | [Application Security Engineer, X Money](<https://boards.greenhouse.io/spacex/jobs/8957009002?gh_jid=8957009002&amp;utm_source=github>) | Washington, DC / Palo Alto, CA / New York City, NY and 1 more | $100,000 to $198,000 | 2026-11-30 |
-| AcuityMD | [Senior or Staff Security Engineer](<https://job-boards.greenhouse.io/acuitymd/jobs/6274263004?utm_source=github>) | Boston / Remote | $260,000 to $300,000 | 2026-11-30 |
-| GuidePoint Security | [Cloud Security Engineer (Remote) - Northeast region](<https://boards.greenhouse.io/guidepointsecurity/jobs/6274156004?gh_jid=6274156004&amp;utm_source=github>) | Remote |  | 2026-11-30 |
-| SpaceX | [Sr. Application Security Engineer](<https://boards.greenhouse.io/spacex/jobs/8946203002?gh_jid=8946203002&amp;utm_source=github>) | Palo Alto, CA | $152,000 to $258,000 | 2026-11-30 |
-| 1Password | [Security Engineer, Threat Intelligence](<https://jobs.ashbyhq.com/1password/7b906b85-554c-4fbd-9d53-371e21aa882e?utm_source=github>) | Remote (United States / Canada) |  | 2026-11-30 |
-| SpaceX | [Sr. IAM Engineer](<https://boards.greenhouse.io/spacex/jobs/8956946002?gh_jid=8956946002&amp;utm_source=github>) | Washington, DC / Palo Alto, CA / Austin, TX | $152,000 to $258,000 | 2026-11-30 |
-| ASSYST, Inc. | [Microsoft 365 &amp; Purview Security Engineer (Technical Lead)](<https://job-boards.greenhouse.io/assystinc/jobs/4526454009?utm_source=github>) | Washington, DC (Remote) |  | 2026-11-30 |
-| Betterup | [Senior Security Operations Engineer](<https://jobs.ashbyhq.com/betterup/12c6e9b1-54ad-4b27-b9b1-88ac7eee4895?utm_source=github>) | United States (Remote) | $151,000 to $190,000 | 2026-11-30 |
-| Mozilla | [Staff Security Vulnerability Management Engineer](<https://job-boards.greenhouse.io/mozilla/jobs/8407583?utm_source=github>) | Remote US | $163,000 to $218,000 | 2026-11-30 |
-| FalconX | [Staff Security Engineer, Infrastructure, Detection &amp; Response (Red Team)](<https://job-boards.greenhouse.io/falconx/jobs/4757909005?utm_source=github>) | New York City, NY | $218,000 to $269,000 | 2026-11-30 |
-| Graphcore | [Principal Engineer – Security](<https://job-boards.greenhouse.io/graphcore/jobs/8948925002?utm_source=github>) | Austin, Texas, United States |  | 2026-11-30 |
-| Faire | [Staff Software Engineer - Product Security](<https://boards.greenhouse.io/faire/jobs/8964441002?gh_jid=8964441002&amp;utm_source=github>) | San Francisco, CA | $231,000 to $318,000 | 2026-11-30 |
-| Vercel | [Security Software Engineer, Detection &amp; Response](<https://job-boards.greenhouse.io/vercel/jobs/6273062004?utm_source=github>) | Remote - United States | $208,000 to $312,000 | 2026-11-30 |

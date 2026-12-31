@@ -20,4 +20,3 @@
 | Netgear | [Staff Engineer, Mobile Applications (iOS)](<https://jobs.ashbyhq.com/netgear/415d8908-c06c-4f39-8162-a5ba2416a031?utm_source=github>) | Cork, Ireland |  | 2026-12-04 |
 | Kraken | [Senior Software Engineer - React Native - Consumer](<https://jobs.ashbyhq.com/kraken.com/fb3139f2-9b13-4015-891c-37ca713c750f?utm_source=github>) | Poland / Brazil / Peru and 14 more |  | 2026-12-02 |
 | Fanatics Collectibles | [Staff Mobile Engineer](<https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4524361009?utm_source=github>) | Ciudad de México, Mexico |  | 2026-12-01 |
-| 42dot | [Android Engineer (3D Graphics)](<https://jobs.ashbyhq.com/42dot/88a0bc76-3e99-4970-81cc-8e8d6475ea4f?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-11-30 |

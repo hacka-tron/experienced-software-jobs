@@ -25,7 +25,6 @@
 | Cerebras | [Senior Inference ML API SDET](<https://jobs.ashbyhq.com/cerebras/cf45f13c-b6a9-4df2-b6c3-eefea14a024f?utm_source=github>) | Sunnyvale, CA / Toronto, CAN |  | 2026-12-16 |
 | Hudu | [QA Analyst](<https://jobs.ashbyhq.com/hudu/f1eaad34-69a8-48f0-86c6-d28bcbc4102a?utm_source=github>) | United States | $70,000 to $100,000 | 2026-12-16 |
 | Grüns | [Quality Assurance Lead](<https://job-boards.greenhouse.io/gruns/jobs/5512537008?utm_source=github>) | Roanoke, Texas |  | 2026-12-16 |
-| Protolabs | [Senior Software Quality Engineer](<https://jobs.lever.co/protolabs/bbe38382-a369-46de-a7cb-88d5b51d0ad0?utm_source=github>) | Maple Plain, MN | $114,300 to $171,500 | 2026-12-16 |
 | Discord | [QA Automation Engineer, Oracle ERP](<https://job-boards.greenhouse.io/discord/jobs/8987422002?utm_source=github>) | San Francisco Bay Area / Remote (U.S.) | $156,000 to $175,500 | 2026-12-15 |
 | Rewards Network | [QA Engineer (Hybrid)](<https://job-boards.greenhouse.io/rewardsnetwork/jobs/5327662007?utm_source=github>) | Chicago, IL | $121,000 to $132,000 | 2026-12-15 |
 | Standardbots | [Manual QA Tester (Contract 3+ months)](<https://jobs.ashbyhq.com/StandardBots/f2863bb6-6938-4906-be71-31de9cf3fe2d?utm_source=github>) | Glen Cove, NY |  | 2026-12-15 |
@@ -72,7 +71,3 @@
 | Upscale AI | [Principal QA Engineer](<https://jobs.lever.co/upscale-ai/241afb2d-21cf-4e5b-b6a4-d4a96bc42666?utm_source=github>) | US - Santa Clara, CA | $235,000 to $256,000 | 2026-12-01 |
 | Fantom Corporation | [Automated Test Engineer](<https://jobs.lever.co/fantom-corporation/d2f8886b-a55c-4a57-b0d2-85ec673874b3?utm_source=github>) | Chantilly, VA |  | 2026-12-01 |
 | Rivian and Volkswagen Group Technologies | [Senior Software Quality Engineer](<https://jobs.ashbyhq.com/rivianvw.tech/05be8faa-9d0d-428f-aa10-cd914e33b9b1?utm_source=github>) | Irvine, California | $135,100 to $185,500 | 2026-12-01 |
-| Natera | [Staff Software Engineer in Test](<https://job-boards.greenhouse.io/natera/jobs/6272206004?utm_source=github>) | US Remote |  | 2026-11-30 |
-| IronMountain Solutions | [Senior Software Test Lead](<https://job-boards.greenhouse.io/ironmountainsolutions/jobs/5311826007?utm_source=github>) | Huntsville, AL |  | 2026-11-30 |
-| Echo Neurotechnologies | [Software Quality Engineer](<https://job-boards.greenhouse.io/echo/jobs/4523300009?utm_source=github>) | San Francisco, CA | $133,000 to $148,400 | 2026-11-30 |
-| Echo Neurotechnologies | [Senior Software Quality Engineer (Cloud)](<https://job-boards.greenhouse.io/echo/jobs/4523304009?utm_source=github>) | San Francisco, CA | $155,000 to $195,000 | 2026-11-30 |

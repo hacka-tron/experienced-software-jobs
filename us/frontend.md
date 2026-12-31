@@ -19,7 +19,7 @@
 | LangChain | [Senior Frontend Engineer, Enterprise Readiness &amp; Identity](<https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208?utm_source=github>) | San Francisco, CA / New York, NY | $175,000 to $240,000 | 2026-12-17 |
 | Oddball | [Front End Accessibility Engineer](<https://job-boards.greenhouse.io/oddball/jobs/8237487003?utm_source=github>) | Remote | $100,000 to $125,000 | 2026-12-17 |
 | Union Tech | [Senior Front-End Software Engineer](<https://jobs.ashbyhq.com/union-tech/39302a2e-244e-4af6-9bb1-3c24f0b2427d?utm_source=github>) | Dallas, TX |  | 2026-12-16 |
-| Union Tech | [Senior Front-End Software Engineer - San Jose](<https://jobs.ashbyhq.com/union-tech/4d58f792-45b0-40b1-88d7-937824b1152a?utm_source=github>) | San Jose, CA | $143,000 to $243,000 | 2026-12-16 |
+| Union Tech | [Senior Front-End Software Engineer - San Jose](<https://jobs.ashbyhq.com/union-tech/4d58f792-45b0-40b1-88d7-937824b1152a?utm_source=github>) | San Jose, CA | $142,000 to $243,000 | 2026-12-16 |
 | Robinhood | [Staff Software Engineer Web, Crypto Transfers](<https://boards.greenhouse.io/robinhood/jobs/8476404?t=gh_src=&amp;gh_jid=8476404&amp;utm_source=github>) | Menlo Park, CA / New York, NY | $166,000 to $195,000 | 2026-12-16 |
 | Robinhood | [Senior Software Engineer Web, Crypto Transfers](<https://boards.greenhouse.io/robinhood/jobs/8476413?t=gh_src=&amp;gh_jid=8476413&amp;utm_source=github>) | Menlo Park, CA / New York, NY | $196,000 to $230,000 | 2026-12-16 |
 | Nerdwallet | [Senior Software Engineer, Consumer Facing Web Products](<https://jobs.ashbyhq.com/nerdwallet/169520fe-ff5f-436b-9c1f-8860186e5633?utm_source=github>) | NerdWallet US | $136,000 to $252,000 | 2026-12-16 |
@@ -49,7 +49,3 @@
 | Leantechniques | [Software Engineer - Node and React](<https://jobs.ashbyhq.com/leantechniques/0c26b841-df9c-445a-9e9d-c6ec48aba709?utm_source=github>) | Remote |  | 2026-12-01 |
 | Pingwind | [Federation/Integration Engineer/UI](<https://jobs.lever.co/pingwind/3d2f8c60-0f5d-4f19-99c3-7e9a76862c8a?utm_source=github>) | Remote | $92,000 to $129,000 | 2026-12-01 |
 | Vetcove | [Staff Frontend Engineer](<https://jobs.ashbyhq.com/Vetcove/a013ad28-07b8-42e1-adb8-3e3d4b53840c?utm_source=github>) | Remote | $170,000 to $230,000 | 2026-12-01 |
-| Foundational industries | [Member of Technical Staff - Front-End Engineer, Applications](<https://jobs.ashbyhq.com/Foundational%20Industries/a7c3c4b5-d483-47a5-b82d-93a2e9459ebd?utm_source=github>) | San Francisco Bay Area | $160,000 to $220,000 | 2026-11-30 |
-| SpaceX | [Sr. Web Engineer (X)](<https://boards.greenhouse.io/spacex/jobs/8946356002?gh_jid=8946356002&amp;utm_source=github>) | Palo Alto, CA | $180,000 to $330,000 | 2026-11-30 |
-| Vivid Seats | [Software Engineer II (Web)](<https://job-boards.greenhouse.io/vividseatsllc/jobs/5309738007?gh_jid=5309738007&amp;utm_source=github>) | Chicago, IL | $110,000 to $130,000 | 2026-11-30 |
-| Runetech | [Front End Engineer](<https://jobs.ashbyhq.com/runetech/ceada939-401c-4f58-85fc-66fe494b0a84?utm_source=github>) | Rosslyn, VA | $180,000 to $215,000 | 2026-11-30 |
