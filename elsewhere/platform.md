@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Sensor Tower | [Data Reliability Engineer](<https://jobs.ashbyhq.com/sensor-tower/55ba21c1-881b-4796-8019-9478f9c2bcdc?utm_source=github>) | Beijing, China |  | 2026-12-31 |
 | JazzX AI | [Senior Forward Deployment Engineer](<https://job-boards.greenhouse.io/jazzx-ai/jobs/5522093008?utm_source=github>) | Bangalore, Karnataka |  | 2026-12-31 |
 | Acd | [Staff Site Reliability Engineer (SRE)](<https://jobs.ashbyhq.com/acd/29d0c495-fae4-4403-9dca-7d7428e267eb?utm_source=github>) | Cairo, Egypt |  | 2026-12-30 |
 | Acd | [Staff DevOps Engineer](<https://jobs.ashbyhq.com/acd/c1eed3f8-42df-4b58-b367-916a918c4c4d?utm_source=github>) | Cairo, Egypt |  | 2026-12-30 |
@@ -19,7 +20,6 @@
 | 42dot | [Senior Software Engineer (In-Vehicle Communication Platform)](<https://jobs.ashbyhq.com/42dot/976b3fa0-4219-4322-b8ce-4882714ca83e?utm_source=github>) | Pangyo (Software Dream Center), South Korea |  | 2026-12-28 |
 | Tomorrow.io | [DevOps Engineer- AI First](<https://boards.greenhouse.io/tomorrow/jobs/8242371003?gh_jid=8242371003&amp;utm_source=github>) | 21 Ha'Arba'a St., 20th floor, Tel Aviv |  | 2026-12-27 |
 | Weekdayworks | [Principal SRE Engineer \[GCP\]](<https://jobs.lever.co/weekdayworks/15ffadfc-6b3e-4edd-8e1d-e0c3d8d4834a?utm_source=github>) | Hyderabad |  | 2026-12-26 |
-| Clera | [Platform Engineer](<https://jobs.ashbyhq.com/Clera/b024de26-045a-4c16-b142-cb06d4f7511c?utm_source=github>) | Berlin |  | 2026-12-24 |
 | Zscaler | [Principal DevOps Engineer](<https://job-boards.greenhouse.io/zscaler/jobs/5298621007?utm_source=github>) | Bangalore, IND |  | 2026-12-24 |
 | Tailscale | [Software Engineer, Infrastructure &amp; Tooling](<https://job-boards.greenhouse.io/tailscale/jobs/4766948005?utm_source=github>) | Remote (Canada) |  | 2026-12-24 |
 | Encora | [Senior Snowflake Platform &amp; Data Engineer](<https://job-boards.greenhouse.io/encora10/jobs/5336371007?utm_source=github>) | Colombia |  | 2026-12-23 |
@@ -190,13 +190,3 @@
 | Genesis | [Software Engineer, Core Infrastructure &amp; Operations Platform](<https://jobs.ashbyhq.com/genesis/2e774a8c-005b-44e7-9453-4ff9f33d0e8d?utm_source=github>) | Paris |  | 2026-12-02 |
 | SingleStore-LinkedIn | [Senior Platform Engineer](<https://job-boards.greenhouse.io/singlestore-linkedin/jobs/8436867?utm_source=github>) | Hyderabad, Telangana, India |  | 2026-12-02 |
 | Goteleport | [Staff Site Reliability Engineer - AUS](<https://jobs.ashbyhq.com/goteleport/ff95c6b2-7b00-46ac-bf6e-f6b903d83daf?utm_source=github>) | Australia (Remote) |  | 2026-12-02 |
-| Semperis | [Devops Engineering Team Lead](<https://jobs.ashbyhq.com/semperis/06730f38-f96a-40c7-b5a4-6c2e2b7d41e9?utm_source=github>) | Tel Aviv |  | 2026-12-01 |
-| ClickHouse | [Senior Software Engineer - Cloud Operator](<https://jobs.ashbyhq.com/clickhouse/4df87952-8400-439f-82e2-4a31b99b6232?utm_source=github>) | United Kingdom / Portugal / Spain and 2 more |  | 2026-12-01 |
-| Together AI | [Senior Software Engineer - AI Compute, Together Cloud](<https://job-boards.greenhouse.io/togetherai/jobs/5309323007?utm_source=github>) | India |  | 2026-12-01 |
-| Neo4j | [Senior Cloud Operations Engineer](<https://boards.greenhouse.io/neo4j/jobs/4733061006?gh_jid=4733061006&amp;utm_source=github>) | Melbourne, Australia / Sydney, Australia |  | 2026-12-01 |
-| Axon | [Senior Site Reliability Engineer](<https://job-boards.greenhouse.io/axon/jobs/8220988003?utm_source=github>) | London, England, United Kingdom |  | 2026-12-01 |
-| Hauler Hero | [Senior DevSecOps Engineer](<https://jobs.ashbyhq.com/hauler-hero/c0f9ebe4-8429-4307-a84e-888f1054ed6e?utm_source=github>) | Eastern Europe / LATAM |  | 2026-12-01 |
-| Box | [Business Systems Engineer III, Atlassian Platforms](<https://job-boards.greenhouse.io/boxinc/jobs/8415163?utm_source=github>) | Warsaw, Poland |  | 2026-12-01 |
-| Robin Radar | [Senior Production Engineer](<https://jobs.ashbyhq.com/robin-radar/9724e164-7bf5-483e-9f3e-4411a6713fa7?utm_source=github>) | Delft |  | 2026-12-01 |
-| Kayak | [Senior Data Platform Engineer](<https://jobs.ashbyhq.com/kayak/07c41dda-e028-4255-aaf0-29ce6ea9adf1?utm_source=github>) | Berlin Office |  | 2026-12-01 |
-| LiveKit | [Senior Infrastructure Engineer](<https://jobs.ashbyhq.com/livekit/0e6946bb-2d4c-4871-bd5e-4033324a9085?utm_source=github>) | North America / EMEA | $135,000 to $250,000 | 2026-12-01 |

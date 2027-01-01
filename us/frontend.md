@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| CaseGuard | [Software Engineer - Frontend](<https://job-boards.greenhouse.io/caseguard/jobs/5522408008?utm_source=github>) | Arlington, VA |  | 2026-12-31 |
 | Simspace Corporation | [Senior Software Engineer (UI)](<https://jobs.ashbyhq.com/simspace-corporation/a2207a59-0130-4f86-b745-fc55efb790fc?utm_source=github>) | Remote - U.S. | $170,000 to $235,000 | 2026-12-29 |
 | Arizent | [Front-End Product Engineer (Developer / UX Engineer)](<https://jobs.ashbyhq.com/arizent/6e0b1349-c994-4b50-b55d-b113bcd26564?utm_source=github>) | New York | $110,000 to $115,000 | 2026-12-28 |
 | Aledade | [Software Engineer II- Front End](<https://jobs.lever.co/aledade/c77bdfe2-2c17-45c5-9bc9-96b5b852e940?utm_source=github>) | Remote, United States | $124,000 to $167,000 | 2026-12-23 |
@@ -44,8 +45,3 @@
 | Verkada | [Staff Frontend Engineer - Mapping &amp; Spatial Platform](<https://job-boards.greenhouse.io/verkada/jobs/5313911007?utm_source=github>) | San Mateo, CA United States | $185,000 to $265,000 | 2026-12-02 |
 | Verkada | [Senior Frontend Engineer - Web Platform](<https://job-boards.greenhouse.io/verkada/jobs/5313909007?utm_source=github>) | San Mateo, CA United States | $130,000 to $280,000 | 2026-12-02 |
 | Verkada | [Senior Frontend Engineer - Access Control](<https://job-boards.greenhouse.io/verkada/jobs/5313908007?utm_source=github>) | San Mateo, CA United States | $160,000 to $280,000 | 2026-12-02 |
-| Poshmark | [Sr. Software Engineer II, Web](<https://jobs.ashbyhq.com/poshmark/62cbe59f-9ef5-454f-9987-4c537a050984?utm_source=github>) | US California (Redwood City) - Office | $137,255 to $212,745 | 2026-12-01 |
-| Makpar | [Front End Developer](<https://jobs.lever.co/makpar/87bb5293-5cb6-46de-8f6f-03ac8eb79ccc?utm_source=github>) | Remote, US-Based |  | 2026-12-01 |
-| Leantechniques | [Software Engineer - Node and React](<https://jobs.ashbyhq.com/leantechniques/0c26b841-df9c-445a-9e9d-c6ec48aba709?utm_source=github>) | Remote |  | 2026-12-01 |
-| Pingwind | [Federation/Integration Engineer/UI](<https://jobs.lever.co/pingwind/3d2f8c60-0f5d-4f19-99c3-7e9a76862c8a?utm_source=github>) | Remote | $92,000 to $129,000 | 2026-12-01 |
-| Vetcove | [Staff Frontend Engineer](<https://jobs.ashbyhq.com/Vetcove/a013ad28-07b8-42e1-adb8-3e3d4b53840c?utm_source=github>) | Remote | $170,000 to $230,000 | 2026-12-01 |

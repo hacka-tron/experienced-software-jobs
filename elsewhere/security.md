@@ -107,7 +107,6 @@
 | Entrata | [Sr Corporate Security Engineer](<https://jobs.lever.co/entrata/dd8a84ac-b515-4cc0-9aef-a51cb8c2d68e?utm_source=github>) | Pune, India |  | 2026-12-07 |
 | Zscaler | [Information Security Engineer](<https://job-boards.greenhouse.io/zscaler/jobs/5314190007?utm_source=github>) | Remote - Costa Rica |  | 2026-12-04 |
 | Notion | [Security Engineer, Detection and Response](<https://jobs.ashbyhq.com/notion/0421eae1-7c22-4cd0-a040-53bb021d89b6?utm_source=github>) | Tokyo, Japan |  | 2026-12-04 |
-| Recorded Future | [Cyber Security Engineer](<https://job-boards.greenhouse.io/recordedfuture/jobs/8972261002?utm_source=github>) | Australia |  | 2026-12-04 |
 | Everpure | [Senior Security Engineer](<https://job-boards.greenhouse.io/purestorage/jobs/8420466?utm_source=github>) | Prague, Czech Republic |  | 2026-12-04 |
 | Everpure | [Product Security Engineer](<https://job-boards.greenhouse.io/purestorage/jobs/8420470?utm_source=github>) | Prague, Czech Republic |  | 2026-12-04 |
 | Coderio | [AWS Security Engineer - WAF](<https://jobs.lever.co/coderio/8486abfa-3c1e-45aa-8de2-b2d8acaf7005?utm_source=github>) | Ciudad Autónoma de Buenos Aires |  | 2026-12-04 |
@@ -123,5 +122,3 @@
 | Hcompany | [Security Engineer - London](<https://jobs.ashbyhq.com/hcompany/a02f2ceb-c5fe-484c-911c-2d6518bab23e?utm_source=github>) | Hybrid London / Hybrid Paris |  | 2026-12-02 |
 | Hcompany | [Security Engineer - Paris](<https://jobs.ashbyhq.com/hcompany/aaff18e4-cb8c-44d8-b4ab-7f765865b55a?utm_source=github>) | Hybrid Paris / Hybrid London |  | 2026-12-02 |
 | Oneapp | [Security and Threat Operations Engineer](<https://jobs.ashbyhq.com/oneapp/8da505c0-2d47-4168-9431-d46cbb596af8?utm_source=github>) | Bangalore (Hybrid) |  | 2026-12-02 |
-| Calif | [Security Engineer, Penetration Testing (Europe)](<https://job-boards.greenhouse.io/calif/jobs/4529944009?utm_source=github>) | Remote, Europe |  | 2026-12-01 |
-| Hauler Hero | [Senior DevSecOps Engineer](<https://jobs.ashbyhq.com/hauler-hero/c0f9ebe4-8429-4307-a84e-888f1054ed6e?utm_source=github>) | Eastern Europe / LATAM |  | 2026-12-01 |

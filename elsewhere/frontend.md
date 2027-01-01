@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Robin Radar | [FrontEnd Developer](<https://jobs.ashbyhq.com/robin-radar/910b3862-b3d8-48d4-bb49-5cf081d7d462?utm_source=github>) | Delft |  | 2026-12-31 |
 | Coatesgroup | [Front End Developer](<https://jobs.lever.co/coatesgroup/8b7c7a53-4bc9-4a43-8be0-f66cc067cceb?utm_source=github>) | Guangzhou |  | 2026-12-25 |
 | Encora | [Semi Senior Angular Developer](<https://job-boards.greenhouse.io/encora10/jobs/5336145007?utm_source=github>) | Peru |  | 2026-12-23 |
 | Topsort | [Senior Frontend Developer](<https://job-boards.greenhouse.io/topsort/jobs/5519209008?utm_source=github>) | Bogotá, Bogotá, Colombia / Buenos Aires, Buenos Aires, Argentina / Lima, Peru and 2 more |  | 2026-12-23 |

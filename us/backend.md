@@ -4,15 +4,23 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
-| Rainmaker | [Software Engineer, Product](<https://jobs.ashbyhq.com/rainmaker/e620c6ff-0f88-43ee-8e83-f369ba66907d?utm_source=github>) | El Segundo, CA |  | 2026-12-31 |
-| Rainmaker | [Vehicle Software Engineer](<https://jobs.ashbyhq.com/rainmaker/5cbfa70b-4db3-4153-88b5-3cd1159d5d66?utm_source=github>) | El Segundo, CA |  | 2026-12-31 |
+| Rainmaker | [Software Engineer, Product](<https://jobs.ashbyhq.com/rainmaker/e620c6ff-0f88-43ee-8e83-f369ba66907d?utm_source=github>) | El Segundo, CA |  | 2027-01-01 |
+| Rainmaker | [Vehicle Software Engineer](<https://jobs.ashbyhq.com/rainmaker/5cbfa70b-4db3-4153-88b5-3cd1159d5d66?utm_source=github>) | El Segundo, CA |  | 2027-01-01 |
+| CaseGuard | [Software Engineer - Backend](<https://job-boards.greenhouse.io/caseguard/jobs/5522407008?utm_source=github>) | Arlington, VA |  | 2026-12-31 |
+| FAM Brands | [Full Stack Developer, Business Applications](<https://job-boards.greenhouse.io/fambrands/jobs/5522406008?utm_source=github>) | Headquarters | $100,000 to $160,000 | 2026-12-31 |
+| FAM Brands | [Full Stack Software Engineer, Product Platform](<https://job-boards.greenhouse.io/fambrands/jobs/5522404008?utm_source=github>) | Headquarters | $100,000 to $160,000 | 2026-12-31 |
+| Endurance Energy | [Senior/Principal Software Engineer - Full Stack](<https://jobs.ashbyhq.com/endurance-energy/f8b3d108-da6f-4a91-ab44-af941793ada2?utm_source=github>) | Seattle, WA | $200,000 to $250,000 | 2026-12-31 |
+| Zscaler | [Sr. Staff Software Development Engineer - API &amp; Cloud Platform](<https://job-boards.greenhouse.io/zscaler/jobs/5324362007?utm_source=github>) | Santa Clara, California, USA | $180,000 to $225,000 | 2026-12-31 |
+| Meridianlink | [Software Engineer II - Java](<https://jobs.ashbyhq.com/meridianlink/45fc3e3a-475c-49d9-ab81-6468b8231eff?utm_source=github>) | US Remote | $84,480 to $133,400 | 2026-12-31 |
+| Granted | [Backend Engineer, Agentic AI (Staff+ Level)](<https://jobs.ashbyhq.com/granted/8b792376-42d1-4f6d-99cc-2bbac0ce63a3?utm_source=github>) | Remote - Continental US / New York City | $150,000 to $225,000 | 2026-12-31 |
+| Trm Labs | [Staff Software Engineer, Data Governance (US)](<https://jobs.ashbyhq.com/trm-labs/547014c6-86c0-4e3c-b817-2eb8f3621eae?utm_source=github>) | United States | $230,000 to $240,000 | 2026-12-31 |
+| Trm Labs | [Senior Software Engineer, Data Governance (US)](<https://jobs.ashbyhq.com/trm-labs/feb81b53-d916-4cb2-b707-7accc85e5e90?utm_source=github>) | United States | $230,000 to $240,000 | 2026-12-31 |
 | Resend | [Backend Engineer, Trust and Safety](<https://jobs.ashbyhq.com/resend/7da26fc5-1958-43f2-97dd-7df9a8256119?utm_source=github>) | Americas | $165,000 to $220,000 | 2026-12-30 |
 | Cloaked | [Senior Software Engineer (Full Stack &amp; Backend)](<https://jobs.ashbyhq.com/cloaked/b2d69258-7b81-4c4a-87fd-0ec93fde99ad?utm_source=github>) | New York, NY | $180,000 to $220,000 | 2026-12-30 |
 | Cloaked | [Staff Software Engineer (Full Stack &amp; Backend)](<https://jobs.ashbyhq.com/cloaked/43ed4f8a-3c40-4306-bb64-7c75eac7b138?utm_source=github>) | New York, NY | $200,000 to $275,000 | 2026-12-30 |
 | Meridianlink | [Staff Software Engineer - TazWorks](<https://jobs.ashbyhq.com/meridianlink/bf4e6637-94ce-4302-924c-501d1d9f4a58?utm_source=github>) | US Remote | $126,000 to $214,900 | 2026-12-30 |
 | Horizon3ai | [Software Engineer, Partner Integrations](<https://jobs.ashbyhq.com/horizon3ai/17176038-68a7-458d-a5ed-17ed3b883060?utm_source=github>) | Remote, US | $148,750 to $190,000 | 2026-12-30 |
 | AFC Companies | [Lead Software Engineer](<https://job-boards.greenhouse.io/afclogistics/jobs/4572609009?utm_source=github>) | Tampa, FL | $160,000 to $200,000 | 2026-12-30 |
-| Noda AI | [Senior / Staff Quality Software Engineer](<https://jobs.ashbyhq.com/noda-ai/7c9ec82d-e6fa-4496-9f5c-e53ac4e1e5fc?utm_source=github>) | Austin |  | 2026-12-30 |
 | Appnovation Technologies | [Senior AWS Developer](<https://job-boards.greenhouse.io/appnovation/jobs/9003744002?utm_source=github>) | New York |  | 2026-12-30 |
 | SpaceX | [Sr. Software Engineer (Starlink Regulatory)](<https://boards.greenhouse.io/spacex/jobs/9003608002?gh_jid=9003608002&amp;utm_source=github>) | Bastrop, TX / Washington, DC |  | 2026-12-30 |
 | Zip | [Staff Software Engineer, Supplier](<https://jobs.ashbyhq.com/zip/5d2549ca-43dc-40e1-ab50-75ce30fa9169?utm_source=github>) | San Francisco | $200,000 to $300,000 | 2026-12-30 |
@@ -56,6 +64,7 @@
 | Lambda | [Senior Software Engineer - Billing &amp; Payments Fraud](<https://jobs.ashbyhq.com/Lambda/0342f2f4-1ea4-451b-a1dd-84e707e5fef0?utm_source=github>) | San Francisco Office (Fremont St) | $230,000 to $465,000 | 2026-12-28 |
 | Verkada | [Backend Engineer - Intercom](<https://job-boards.greenhouse.io/verkada/jobs/5328023007?utm_source=github>) | San Mateo, CA United States | $125,000 to $160,000 | 2026-12-28 |
 | Parallel Systems | [Software Engineer II, Real-Time Systems (Rust/C++)](<https://boards.greenhouse.io/parallel/jobs/5338688007?gh_jid=5338688007&amp;utm_source=github>) | Los Angeles, CA | $143,000 to $173,000 | 2026-12-28 |
+| Zscaler | [Principal Software Engineer – Telemetry &amp; Distributed Systems](<https://job-boards.greenhouse.io/zscaler/jobs/5324366007?utm_source=github>) | Santa Clara, California, USA | $212,000 to $265,000 | 2026-12-28 |
 | Scribe | [Senior Backend Engineer](<https://jobs.ashbyhq.com/scribe/28031cc3-1043-47ee-b856-4732c6fb04cb?utm_source=github>) | United States (Remote) / San Francisco | $150,000 to $240,000 | 2026-12-28 |
 | Clera | [Senior Full-Stack Software Engineer, Design](<https://jobs.ashbyhq.com/Clera/f4397a8d-df83-4981-b7a5-e6abd66cc0d3?utm_source=github>) | San Francisco | $130,000 to $225,000 | 2026-12-28 |
 | Clera | [Software Engineer, Video Pipeline](<https://jobs.ashbyhq.com/Clera/242842ef-92a4-44fd-81e7-c3bafdaeabb3?utm_source=github>) | San Francisco | $225,000 to $330,000 | 2026-12-28 |
@@ -93,7 +102,7 @@
 | Beaconai | [Senior Software Engineer, Backend](<https://jobs.ashbyhq.com/beaconai/db17da76-2a32-4977-adb4-26b44915b4d9?utm_source=github>) | San Carlos - Hybrid | $173,000 to $215,000 | 2026-12-23 |
 | Beaconai | [Staff Software Engineer, Backend](<https://jobs.ashbyhq.com/beaconai/9c74955e-e4ef-467b-af07-854294eccc0f?utm_source=github>) | San Carlos - Hybrid | $215,000 to $235,000 | 2026-12-23 |
 | Allwyn Corp | [Full Stack Engineer](<https://jobs.ashbyhq.com/allwyn-corp/2e684096-0742-450a-9c9e-2b58c498532b?utm_source=github>) | Allwyn US- Remote |  | 2026-12-23 |
-| Capstone Investment Advisors | [2027 - Software Engineer, Digital Transformation](<https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998891002?utm_source=github>) | New York, New York | $160,000 to $200,000 | 2026-12-23 |
+| Capstone Investment Advisors | [Software Engineer, Digital Transformation](<https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8998891002?utm_source=github>) | New York, New York | $160,000 to $200,000 | 2026-12-23 |
 | Gallup | [Full Stack Web Engineer – Client facing (Gallup Access)](<https://job-boards.greenhouse.io/gallup/jobs/4558011009?utm_source=github>) | San Francisco | $215,000 to $225,000 | 2026-12-23 |
 | Gallup | [Full Stack Web Developer – Consumer Engagement (Gallup.com)](<https://job-boards.greenhouse.io/gallup/jobs/4554741009?utm_source=github>) | Omaha Riverfront |  | 2026-12-23 |
 | Stuut AI | [Member of the Technical Staff — Applied AI, Fullstack](<https://jobs.ashbyhq.com/stuut-ai/37cad4ea-2387-4c66-8dce-173109349ab9?utm_source=github>) | San Francisco / New York City | $185,000 to $250,000 | 2026-12-23 |
@@ -227,8 +236,6 @@
 | Affirm | [Senior Software Engineer, Backend (PBA - Core)](<https://job-boards.greenhouse.io/affirm/jobs/8040404003?utm_source=github>) | Remote US | $195,000 to $255,000 | 2026-12-18 |
 | Robinhood | [Staff Software Engineer, Trading Tools](<https://boards.greenhouse.io/robinhood/jobs/8500641?t=gh_src=&amp;gh_jid=8500641&amp;utm_source=github>) | Bellevue, WA | $230,000 to $270,000 | 2026-12-18 |
 | Ncontracts | [Software Developer - L5](<https://jobs.ashbyhq.com/ncontracts/b09fa6c1-3e45-4e27-90e2-f7ae8a76e221?utm_source=github>) | Remote | $170,000 to $200,000 | 2026-12-18 |
-| ElevenLabs | [Full-Stack Engineer (Backend Leaning) - Payments Engineering](<https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90?utm_source=github>) | Remote / United States / Ireland and 2 more |  | 2026-12-18 |
-| ElevenLabs | [Full-Stack Engineer (Backend Leaning) - Platform Engineering](<https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0?utm_source=github>) | Remote / United States / Ireland and 2 more |  | 2026-12-18 |
 | 8th Light | [Lead Software Engineer (Remote)](<https://job-boards.greenhouse.io/8thlightrebuild/jobs/8238595003?utm_source=github>) | United States | $147,254 to $184,068 | 2026-12-18 |
 | CLEAR - Corporate | [Senior Software Engineer](<https://job-boards.greenhouse.io/clear/jobs/8486478?utm_source=github>) | New York, NY, United States | $175,000 to $235,000 | 2026-12-18 |
 | 8th Light | [Principal Software Engineer (Remote)](<https://job-boards.greenhouse.io/8thlightrebuild/jobs/8238590003?utm_source=github>) | United States | $176,705 to $220,881 | 2026-12-18 |
@@ -314,7 +321,7 @@
 | Impiricus | [Software Engineer](<https://job-boards.greenhouse.io/impiricus/jobs/5511994008?utm_source=github>) | Atlanta, GA, New York, NY, / Remote, USA | $100,000 to $115,000 | 2026-12-15 |
 | Pearl | [Senior Software Engineer, Insurance Verification](<https://jobs.ashbyhq.com/pearl/cb983691-fae6-4130-b78e-c46b5d5353d7?utm_source=github>) | United States - Remote |  | 2026-12-15 |
 | Rillet | [Senior Software Engineer, Finance Automation](<https://jobs.ashbyhq.com/rillet/33367d58-071f-47e1-aaa3-b4d3b4ae0111?utm_source=github>) | New York City | $200,000 to $270,000 | 2026-12-15 |
-| Picnic Delivery | [Backend Engineer](<https://job-boards.greenhouse.io/try-picnic/jobs/8971640002?utm_source=github>) | Mountain View, CA / San Francisco, CA | $176,000 to $242,000 | 2026-12-15 |
+| Picnic Delivery | [Backend Engineer](<https://job-boards.greenhouse.io/try-picnic/jobs/8971640002?utm_source=github>) | Mountain View, CA | $176,000 to $242,000 | 2026-12-15 |
 | Datologyai | [Software Engineer, Data Infrastructure &amp; Distributed Systems](<https://jobs.ashbyhq.com/DatologyAI/7a64144a-c612-4af8-bdf8-cdfff03240cc?utm_source=github>) | San Mateo HQ | $180,000 to $300,000 | 2026-12-15 |
 | Rillet | [Staff Software Engineer, Finance Automation](<https://jobs.ashbyhq.com/rillet/adfdbf2c-2c21-4719-a201-f0a312a48cd0?utm_source=github>) | New York City | $270,000 to $350,000 | 2026-12-15 |
 | Torc Robotics | [Software Engineer, II - Tracking](<https://job-boards.greenhouse.io/torcrobotics/jobs/8985463002?utm_source=github>) | Ann Arbor, MI / Blacksburg, VA / Dallas Fort Worth, TX | $139,000 to $166,800 | 2026-12-15 |
@@ -594,7 +601,7 @@
 | General Medicine | [Full-Stack Engineer (SF)](<https://jobs.ashbyhq.com/general-medicine/55ee2e8d-7989-4311-88f0-ead7d0db0684?utm_source=github>) | San Francisco |  | 2026-12-07 |
 | Regent | [Senior Flight Software Verification Engineer](<https://jobs.ashbyhq.com/REGENT/5ef30ceb-ee44-4317-bddd-28a92262f207?utm_source=github>) | North Kingstown, Rhode Island, USA |  | 2026-12-05 |
 | Seven Research | [Quantitative Developer](<https://job-boards.greenhouse.io/sevenresearch/jobs/5503412008?utm_source=github>) | New York | $200,000 to $300,000 | 2026-12-05 |
-| DoorDash USA | [Software Engineer, Compute](<https://job-boards.greenhouse.io/doordashusa/jobs/8448683?utm_source=github>) | San Francisco, CA / Seattle, WA | $130,600 to $192,000 | 2026-12-05 |
+| DoorDash USA | [Software Engineer, Compute](<https://job-boards.greenhouse.io/doordashusa/jobs/8448683?utm_source=github>) | San Francisco, CA / Seattle, WA | $136,000 to $200,000 | 2026-12-05 |
 | Arsiem | [533 Software Engineer 3](<https://jobs.lever.co/arsiem/4a162257-a1d9-4482-b1a9-1241b546cbf3?utm_source=github>) | Annapolis Junction, MD | $228,000 to $255,000 | 2026-12-05 |
 | Bhg Inc | [Full Stack Software Engineer](<https://jobs.lever.co/bhg-inc/b41f1c59-1ddb-48d2-a15e-232324535615?utm_source=github>) | Remote, Florida |  | 2026-12-05 |
 | Box | [Senior Software Engineer, Desktop](<https://job-boards.greenhouse.io/boxinc/jobs/8412501?utm_source=github>) | Redwood City, CA | $198,500 to $248,000 | 2026-12-04 |
@@ -616,11 +623,13 @@
 | Nortal | [(1646) Senior Software Engineer C#, .NET, VB6-Onsite \[Arlington,VA\]](<https://job-boards.greenhouse.io/nortal/jobs/5317092007?utm_source=github>) | USA, Virginia | $115,000 to $145,000 | 2026-12-04 |
 | OpenAI | [Full-Stack Software Engineer, Child Safety Tools &amp; Systems](<https://jobs.ashbyhq.com/openai/d7dfc19d-e508-4522-91fa-e31c3b612a47?utm_source=github>) | San Francisco / New York City | $266,000 to $445,000 | 2026-12-04 |
 | 84.51° | [Lead Software Engineer (P1016)](<https://job-boards.greenhouse.io/8451/jobs/8950546002?utm_source=github>) | Cincinnati, OH / Chicago, IL | $125,000 to $207,000 | 2026-12-04 |
+| Sailorhealth | [Software Engineer (NYC)](<https://jobs.ashbyhq.com/sailorhealth/71a50c43-c986-4e66-9a38-c4072750abe8?utm_source=github>) | New York City (Soho) | $150,000 to $260,000 | 2026-12-04 |
+| Sailorhealth | [Software Engineer — Senior/Staff (NYC)](<https://jobs.ashbyhq.com/sailorhealth/4f194920-2779-4cff-b121-40860c2674c2?utm_source=github>) | New York City (Soho) | $180,000 to $270,000 | 2026-12-04 |
 | Affirm | [Staff Software Engineer, Full Stack (App Experience)](<https://job-boards.greenhouse.io/affirm/jobs/8216745003?utm_source=github>) | Remote US | $230,000 to $290,000 | 2026-12-04 |
 | Freedom Technology Solutions Group | [Software Integration Engineer 818](<https://job-boards.greenhouse.io/freedomconsulting/jobs/5317112007?utm_source=github>) | Annapolis Junction, MD | $150,000 to $205,000 | 2026-12-04 |
 | Newton Research | [Staff Software Engineer - Bidding Systems](<https://job-boards.greenhouse.io/newtonresearch/jobs/5502221008?utm_source=github>) | Greater Boston Area | $180,000 to $220,000 | 2026-12-04 |
 | Woven By Toyota | [Senior Fullstack Software Engineer - Data Analytics](<https://jobs.lever.co/woven-by-toyota/f987c66a-b9bd-4dc4-88d6-f8c8d4192b9f?utm_source=github>) | Ann Arbor, MI |  | 2026-12-04 |
-| Edgesource corporation | [Software Engineer](<https://jobs.ashbyhq.com/Edgesource%20Corporation/6e041194-f20a-4ce6-b541-19026fa5378e?utm_source=github>) | Chantilly, VA / WMA | $170,000 to $200,000 | 2026-12-04 |
+| Edgesource corporation | [Software Engineer](<https://jobs.ashbyhq.com/Edgesource%20Corporation/6e041194-f20a-4ce6-b541-19026fa5378e?utm_source=github>) | Chantilly, VA | $170,000 to $200,000 | 2026-12-04 |
 | Lilt Corporate | [Backend Engineer](<https://jobs.ashbyhq.com/lilt-corporate/cba620d3-a2dd-40f9-9e3b-239465162505?utm_source=github>) | USA / Seattle, WA / Boston, MA and 2 more | $100,612 to $138,000 | 2026-12-04 |
 | Lilt Corporate | [Senior Full Stack Engineer](<https://jobs.ashbyhq.com/lilt-corporate/be92583f-899a-4e49-b5e0-6cdc5a7e1169?utm_source=github>) | USA / Seattle, WA / Boston, MA and 2 more | $125,120 to $166,000 | 2026-12-04 |
 | Trustly | [Back-End Engineer (Vaga Afirmativa PcD)](<https://jobs.ashbyhq.com/trustly/d7c8112d-c464-420c-820b-415c6fd755c2?utm_source=github>) | Vitória |  | 2026-12-04 |
@@ -661,7 +670,7 @@
 | AtriCure | [Senior Software Engineer](<https://job-boards.greenhouse.io/atricure/jobs/4531438009?utm_source=github>) | Mason, OH |  | 2026-12-03 |
 | Meridianlink | [Sr Software Engineer - Team Lead](<https://jobs.ashbyhq.com/meridianlink/db0bb82e-f5ec-4e46-a38c-012f328d587c?utm_source=github>) | US Remote | $152,519 to $238,400 | 2026-12-03 |
 | Plaid | [Tech Lead Software Engineer, Unified Link](<https://jobs.ashbyhq.com/plaid/c8c9f90e-1a7d-4efc-930d-c0f716523bad?utm_source=github>) | San Francisco HQ | $207,600 to $273,600 | 2026-12-03 |
-| Anduril | [Senior Software Engineer, Video](<https://boards.greenhouse.io/andurilindustries/jobs/5316192007?gh_jid=5316192007&amp;utm_source=github>) | Costa Mesa, California, United States / Seattle, Washington, United States | $191,000 to $254,000 | 2026-12-03 |
+| Anduril | [Senior Software Engineer, Video](<https://boards.greenhouse.io/andurilindustries/jobs/5316192007?gh_jid=5316192007&amp;utm_source=github>) | Costa Mesa, California, United States | $191,000 to $254,000 | 2026-12-03 |
 | Cyvl | [Senior Software Engineer](<https://jobs.ashbyhq.com/cyvl/6d54d136-033c-4f30-bda1-f8e040675c1d?utm_source=github>) | Somerville, Massachusetts / Boston, Massachusetts | $145,000 to $175,000 | 2026-12-03 |
 | InterSystems | [Principal Applications Developer](<https://job-boards.greenhouse.io/intersystems/jobs/8202357003?utm_source=github>) | Boston, MA | $140,000 to $193,000 | 2026-12-03 |
 | Perplexity | [Member of Technical Staff (Software Engineer, Privacy)](<https://jobs.ashbyhq.com/Perplexity/b36dddf5-83e6-465a-8009-01c32e284c44?utm_source=github>) | Remote (United States) / San Francisco / New York City and 3 more | $220,000 to $405,000 | 2026-12-03 |
@@ -679,7 +688,7 @@
 | Maven | [C# Risk Developer - Core Technology](<https://job-boards.greenhouse.io/mavensecuritiesholdingltd/jobs/8401961?utm_source=github>) | Chicago | $150,000 to $200,000 | 2026-12-03 |
 | Sonarsource | [Full Stack Engineer](<https://jobs.lever.co/sonarsource/5341371c-436e-4e0e-8542-458e18ba8a5d?utm_source=github>) | Austin |  | 2026-12-03 |
 | OpenAI | [Software Engineer, Inference Services - Multicloud](<https://jobs.ashbyhq.com/openai/1fcff8ac-eb85-47f9-9206-62937dcb1f3b?utm_source=github>) | San Francisco | $266,000 to $400,000 | 2026-12-03 |
-| The zebra | [Senior Software Engineer, Growth + Partnerships](<https://jobs.ashbyhq.com/The%20Zebra/64b168ab-bcda-4ace-a0d2-a58910daadb1?utm_source=github>) | United States |  | 2026-12-03 |
+| The zebra | [Senior Software Engineer, Growth + Partnerships](<https://jobs.ashbyhq.com/The%20Zebra/64b168ab-bcda-4ace-a0d2-a58910daadb1?utm_source=github>) | United States | $155,000 to $170,000 | 2026-12-03 |
 | SpaceX | [Software Engineer (Starlink Transit)](<https://boards.greenhouse.io/spacex/jobs/8968045002?gh_jid=8968045002&amp;utm_source=github>) | Redmond, WA | $145,000 to $200,000 | 2026-12-03 |
 | SpaceX | [Software Engineer (Starlink High-Throughput Networking)](<https://boards.greenhouse.io/spacex/jobs/8968048002?gh_jid=8968048002&amp;utm_source=github>) | Redmond, WA | $145,000 to $200,000 | 2026-12-03 |
 | SpaceX | [Software Engineer (Starlink Enterprise Products)](<https://boards.greenhouse.io/spacex/jobs/8968037002?gh_jid=8968037002&amp;utm_source=github>) | Redmond, WA | $145,000 to $200,000 | 2026-12-03 |
@@ -738,46 +747,3 @@
 | Rgi | [Full Stack Software Engineer](<https://jobs.lever.co/rgi/6e6df30d-cfb1-4996-b658-91eb4252e839?utm_source=github>) | Herndon, VA | $115,000 to $195,000 | 2026-12-02 |
 | SpaceX | [Software Engineer, Ads Serving](<https://boards.greenhouse.io/spacex/jobs/8967956002?gh_jid=8967956002&amp;utm_source=github>) | Palo Alto, CA | $140,000 to $225,000 | 2026-12-02 |
 | Quanta | [Software Engineer (Implementation)](<https://jobs.ashbyhq.com/quanta/bdbee896-e05d-4e0c-b2f1-996dd01db800?utm_source=github>) | San Francisco, CA | $160,000 to $200,000 | 2026-12-02 |
-| Tebra | [Senior Software Engineer](<https://job-boards.greenhouse.io/tebra/jobs/4759623005?utm_source=github>) | United States - Remote | $170,500 to $181,500 | 2026-12-01 |
-| Supabase | [Software Engineer - Pipelines](<https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d?utm_source=github>) | Remote, Global |  | 2026-12-01 |
-| Dave | [Senior Software Engineer, Fullstack](<https://jobs.ashbyhq.com/dave/857794a6-81c9-42eb-bd68-6c2bae88d45d?utm_source=github>) | United States | $150,000 to $224,000 | 2026-12-01 |
-| Snowflake | [Senior Software Engineer- Openflow](<https://jobs.ashbyhq.com/snowflake/d93c772a-47c9-441b-a6eb-1c7f51cf1bbc?utm_source=github>) | US-CA-Menlo Park | $200,000 to $287,500 | 2026-12-01 |
-| Slash Financial | [Software Engineer, Product](<https://jobs.ashbyhq.com/slash-financial/4867bcc7-e437-40f5-ab33-3b75869cca52?utm_source=github>) | San Francisco Office | $250,000 to $350,000 | 2026-12-01 |
-| Opengov | [Staff Software Engineer](<https://jobs.ashbyhq.com/opengov/b36c4068-3ef4-4271-95c8-4a6f9ea631ba?utm_source=github>) | US / Massachusetts / Boston | $205,000 to $227,000 | 2026-12-01 |
-| Cell Signaling Technology | [Bioinformatics Software Engineer III](<https://job-boards.greenhouse.io/cellsignalingtechnology79/jobs/4729940006?utm_source=github>) | DANVERS, MA | $127,000 to $172,000 | 2026-12-01 |
-| E2b | [Backend SWE – Enterprise](<https://jobs.ashbyhq.com/e2b/ad6febd3-7e17-403a-9449-fef78a8bb163?utm_source=github>) | San Francisco | $175,000 to $350,000 | 2026-12-01 |
-| LendingTree | [Senior Software Engineer](<https://job-boards.greenhouse.io/lendingtree/jobs/8435038?utm_source=github>) | Denver, Colorado, United States | $140,000 to $160,000 | 2026-12-01 |
-| GRVTY | [Full Stack Software Engineer](<https://job-boards.greenhouse.io/grvty/jobs/4529363009?utm_source=github>) | Herndon, Virginia, United States | $150,000 to $250,000 | 2026-12-01 |
-| Pathward, N.A. | [Software Engineer II (Req 1323)](<https://job-boards.greenhouse.io/pathward/jobs/6267628004?utm_source=github>) | Remote | $69,099 to $127,614 | 2026-12-01 |
-| Affirm | [Software Engineer II, Fullstack (Zero to One Labs)](<https://job-boards.greenhouse.io/affirm/jobs/8207833003?utm_source=github>) | Remote US | $165,000 to $225,000 | 2026-12-01 |
-| Topsort | [Software Engineer - Integrations](<https://job-boards.greenhouse.io/topsort/jobs/5497946008?utm_source=github>) | San Francisco, California, United States / Somerville, Massachusetts, United States |  | 2026-12-01 |
-| PublicInput | [Software Engineer II](<https://job-boards.greenhouse.io/publicinput/jobs/4529073009?utm_source=github>) | Raleigh-Durham-Chapel Hill, NC |  | 2026-12-01 |
-| Affirm | [Senior Software Engineer, Fullstack (Capital Orchestration)](<https://job-boards.greenhouse.io/affirm/jobs/8208580003?utm_source=github>) | Remote US | $195,000 to $255,000 | 2026-12-01 |
-| GRVTY | [Full Stack Developer](<https://job-boards.greenhouse.io/grvty/jobs/4528994009?utm_source=github>) | McLean, Virginia, United States | $150,000 to $250,000 | 2026-12-01 |
-| GRVTY | [Backend Developer](<https://job-boards.greenhouse.io/grvty/jobs/4528894009?utm_source=github>) | McLean, Virginia, United States | $150,000 to $250,000 | 2026-12-01 |
-| Scale AI | [Senior Quality Software Engineer, Agentic Applications](<https://job-boards.greenhouse.io/scaleai/jobs/4758377005?utm_source=github>) | San Francisco, CA | $216,000 to $270,000 | 2026-12-01 |
-| SpaceX | [Sr. Wireless Software Engineer (Starlink)](<https://boards.greenhouse.io/spacex/jobs/8966317002?gh_jid=8966317002&amp;utm_source=github>) | Redmond, WA / Palo Alto, CA | $160,000 to $225,000 | 2026-12-01 |
-| Standard Nuclear, Inc. | [Software Engineer](<https://job-boards.greenhouse.io/standardnuclearinc/jobs/5496893008?utm_source=github>) | Oak Ridge, TN |  | 2026-12-01 |
-| WireScreen (Series A) | [Senior Software Engineer (Backend)](<https://jobs.ashbyhq.com/wirescreen/a45da573-ba69-4481-bdc7-ccf82eee8f42?utm_source=github>) | New York, NY | $180,000 to $225,000 | 2026-12-01 |
-| Schonfeld | [Software Engineer](<https://job-boards.greenhouse.io/schonfeld/jobs/8430252?utm_source=github>) | Miami, Florida, United States |  | 2026-12-01 |
-| Cocodelivery | [System Software Engineer](<https://jobs.ashbyhq.com/cocodelivery/c7f03bf4-2a9a-4b34-acd4-e770ad326f64?utm_source=github>) | Palo Alto / San Francisco / LA |  | 2026-12-01 |
-| Higharc | [Software Engineer Tech Lead, Structural](<https://jobs.ashbyhq.com/Higharc/c6bbc8f9-ce1b-437a-bf1a-b798159aa458?utm_source=github>) | Remote (San Francisco, CA) / Remote (New York City, NY) / Remote (Austin, TX) and 1 more |  | 2026-12-01 |
-| Novellia | [Senior Fullstack Software Engineer](<https://jobs.ashbyhq.com/novellia/b340dbe7-f6d4-49ec-94d1-b602a9939101?utm_source=github>) | Remote / New York City | $150,000 to $200,000 | 2026-12-01 |
-| Braze | [Senior Software Engineer II, Ingestion Foundations Team](<https://job-boards.greenhouse.io/braze/jobs/8383352?utm_source=github>) | San Francisco / Austin / Chicago and 1 more | $172,000 to $306,000 | 2026-12-01 |
-| Addepar | [Sr. Software Engineer - Customer Facing Full-Stack](<https://job-boards.greenhouse.io/addepar1/jobs/8879328002?utm_source=github>) | Remote, USA | $188,000 to $235,000 | 2026-12-01 |
-| Zip Co Limited | [Senior Software Engineer (Merchant &amp; Partner Solutions)](<https://job-boards.greenhouse.io/zipcolimited/jobs/4731629006?utm_source=github>) | United States | $150,000 to $175,000 | 2026-12-01 |
-| Foundational industries | [Member of Technical Staff - Software Engineer, Business Systems](<https://jobs.ashbyhq.com/Foundational%20Industries/a408589c-b510-4d9f-9ab6-bf8fbcf797c8?utm_source=github>) | San Francisco Bay Area | $180,000 to $250,000 | 2026-12-01 |
-| Foundational industries | [Member of Technical Staff - Software Architect, Business Systems](<https://jobs.ashbyhq.com/Foundational%20Industries/9f2cfab9-c1a7-48fa-854b-3a39d6da2648?utm_source=github>) | San Francisco Bay Area | $250,000 to $290,000 | 2026-12-01 |
-| SpaceX | [Software Engineer, X Core Product](<https://boards.greenhouse.io/spacex/jobs/8966716002?gh_jid=8966716002&amp;utm_source=github>) | Palo Alto, CA | $140,000 to $225,000 | 2026-12-01 |
-| SpaceX | [Software Engineer, Safety](<https://boards.greenhouse.io/spacex/jobs/8966712002?gh_jid=8966712002&amp;utm_source=github>) | Palo Alto, CA | $140,000 to $225,000 | 2026-12-01 |
-| OpenRouter | [Software Engineer, Provider Ecosystem](<https://jobs.ashbyhq.com/openrouter/13d6e707-57b9-4381-a716-0cdd9d26b4a0?utm_source=github>) | Remote (US) | $215,000 to $285,000 | 2026-12-01 |
-| SpaceX | [Principal Software Engineer, X Chat](<https://boards.greenhouse.io/spacex/jobs/8966456002?gh_jid=8966456002&amp;utm_source=github>) | Palo Alto, CA | $240,000 to $350,000 | 2026-12-01 |
-| SpaceX | [Lead Software Engineer, X Chat](<https://boards.greenhouse.io/spacex/jobs/8966454002?gh_jid=8966454002&amp;utm_source=github>) | Palo Alto, CA | $180,000 to $390,000 | 2026-12-01 |
-| SpaceX | [Software Engineer, Network Software &amp; Services](<https://boards.greenhouse.io/spacex/jobs/8966452002?gh_jid=8966452002&amp;utm_source=github>) | Memphis, TN / Palo Alto, CA |  | 2026-12-01 |
-| SpaceX | [Sr. Software Engineer, Kernels/CUDA (C++)](<https://boards.greenhouse.io/spacex/jobs/8946231002?gh_jid=8946231002&amp;utm_source=github>) | Palo Alto, CA | $220,000 to $357,000 | 2026-12-01 |
-| SpaceX | [Sr. Software Engineer, Real-Time Storage](<https://boards.greenhouse.io/spacex/jobs/8946235002?gh_jid=8946235002&amp;utm_source=github>) | Palo Alto, CA | $180,000 to $330,000 | 2026-12-01 |
-| Alpha Design AI Inc | [Senior Software Engineer](<https://jobs.ashbyhq.com/alpha-design-ai-inc/5b7aff1d-3e88-45a6-9886-5f88d07aace0?utm_source=github>) | San Jose | $200,000 to $350,000 | 2026-12-01 |
-| Vetcove | [Staff Software Engineer](<https://jobs.ashbyhq.com/Vetcove/7a4b35a8-79bc-4e3c-87f8-c4279f1bac61?utm_source=github>) | Remote | $170,000 to $230,000 | 2026-12-01 |
-| Vetcove | [Senior Software Engineer](<https://jobs.ashbyhq.com/Vetcove/b631d839-da76-4d02-962b-54f8f3555d6a?utm_source=github>) | Remote | $115,000 to $180,000 | 2026-12-01 |
-| TrellisWare Technologies | [Senior Staff Software Engineer, Wideband Waveforms](<https://job-boards.greenhouse.io/trelliswaretechnologies/jobs/4466563009?utm_source=github>) | San Diego, California | $115,000 to $200,000 | 2026-12-01 |
-| SpaceX | [Wireless Software Engineer (Starlink)](<https://boards.greenhouse.io/spacex/jobs/8966313002?gh_jid=8966313002&amp;utm_source=github>) | Redmond, WA / Palo Alto, CA | $145,000 to $175,000 | 2026-12-01 |

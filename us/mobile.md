@@ -13,7 +13,6 @@
 | Gallup | [Senior Software Engineer - iOS](<https://job-boards.greenhouse.io/gallup/jobs/4552385009?utm_source=github>) | Omaha Riverfront | $130,000 to $140,000 | 2026-12-23 |
 | Gallup | [Android Developer](<https://job-boards.greenhouse.io/gallup/jobs/4552174009?utm_source=github>) | Omaha Riverfront | $100,000 to $110,000 | 2026-12-23 |
 | Wispr Flow | [Mobile Product Engineer, Android](<https://jobs.ashbyhq.com/wispr-flow/68e31179-ef11-496a-8f12-795fe4a2f8ef?utm_source=github>) | San Francisco | $220,000 to $350,000 | 2026-12-22 |
-| Clera | [Senior Mobile Engineer](<https://jobs.ashbyhq.com/Clera/28be9874-f93e-45f5-a2c4-1c6ec24fc82e?utm_source=github>) | remote | $120,000 | 2026-12-19 |
 | CentralReach | [Senior Software Engineer (Mobile)](<https://job-boards.greenhouse.io/centralreach/jobs/4557466009?utm_source=github>) | Remote - US | $160,000 to $180,000 | 2026-12-17 |
 | Fanatics Inc. | [Senior Software Engineer - Mobile/Kotlin](<https://job-boards.greenhouse.io/fanaticsinc/jobs/4558004009?utm_source=github>) | New York, NY, United States | $121,000 to $200,000 | 2026-12-17 |
 | Fanatics Betting &amp; Gaming | [Senior Software Engineer - Mobile/Kotlin REMOTE](<https://job-boards.greenhouse.io/fanaticsfbg/jobs/4555442009?utm_source=github>) | New York, NY, United States | $121,000 to $200,000 | 2026-12-17 |
@@ -50,5 +49,3 @@
 | Profound | [Member of Technical Staff, Mobile Product Design](<https://jobs.ashbyhq.com/Profound/465048e8-dff0-4cb9-8e08-3d6d6140555e?utm_source=github>) | New York, New York / San Francisco, California / Buenos Aires, Argentina | $120,000 to $250,000 | 2026-12-02 |
 | Raya | [Senior iOS Engineer, Core Engagement](<https://jobs.lever.co/raya/0288e077-25b5-480a-8579-d9e8cb1c757c?utm_source=github>) | Remote |  | 2026-12-02 |
 | Slash Financial | [Staff Software Engineer (IOS React Native)](<https://jobs.ashbyhq.com/slash-financial/13d5039b-dda6-45aa-9e3f-915ab204492d?utm_source=github>) | San Francisco Office | $250,000 to $500,000 | 2026-12-02 |
-| SentiLink | [Founding Mobile Software Engineer](<https://jobs.ashbyhq.com/sentilink/0ccde7e2-654c-4a86-ab82-d74eb445582c?utm_source=github>) | United States | $210,000 to $240,000 | 2026-12-01 |
-| Ondo Finance | [Senior Android Engineer](<https://job-boards.greenhouse.io/ondofinance/jobs/4527030009?utm_source=github>) | Remote (US) |  | 2026-12-01 |

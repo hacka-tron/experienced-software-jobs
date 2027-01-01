@@ -4,7 +4,8 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
-| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2026-12-31 |
+| Rainmaker | [Embedded Software Engineer](<https://jobs.ashbyhq.com/rainmaker/f8b481f8-35f7-486e-a7cf-fec7cbf41d0e?utm_source=github>) | El Segundo, CA |  | 2027-01-01 |
+| Noda AI | [Senior Autonomy Engineer](<https://jobs.ashbyhq.com/noda-ai/f6815f91-dca0-4fcc-934f-111af6ede450?utm_source=github>) | Austin |  | 2026-12-31 |
 | Varda Space Industries | [Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8246909003?gh_jid=8246909003&amp;utm_source=github>) | El Segundo, California, United States | $119,543 to $152,749 | 2026-12-30 |
 | Varda Space Industries | [Senior Spacecraft Mission Operations and Autonomy Engineer, Re-Entry Vehicles](<https://job-boards.greenhouse.io/vardaspace/jobs/8246907003?gh_jid=8246907003&amp;utm_source=github>) | El Segundo, California, United States | $140,333 to $179,314 | 2026-12-30 |
 | Anduril | [Senior Embedded Software Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5340366007?gh_jid=5340366007&amp;utm_source=github>) | Fort Collins, Colorado, United States | $144,000 to $217,000 | 2026-12-30 |
@@ -86,7 +87,7 @@
 | Verkada | [Embedded Software Engineer - Access Control](<https://job-boards.greenhouse.io/verkada/jobs/5319199007?utm_source=github>) | San Mateo, CA United States | $150,000 to $300,000 | 2026-12-07 |
 | Pickle Robot | [Senior Firmware Engineer](<https://jobs.lever.co/picklerobot/03fe4ea3-6f77-4a81-882f-f08c125b20e2?utm_source=github>) | Charlestown, MA | $125,000 to $150,000 | 2026-12-07 |
 | Anduril | [Senior Firmware Engineer, Counter Intrusion](<https://boards.greenhouse.io/andurilindustries/jobs/5312705007?gh_jid=5312705007&amp;utm_source=github>) | Irvine, California, United States | $167,000 to $254,000 | 2026-12-07 |
-| DoorDash USA | [Firmware Engineer](<https://job-boards.greenhouse.io/doordashusa/jobs/8457382?utm_source=github>) | Oakland, CA / San Francisco, CA | $159,800 to $235,000 | 2026-12-07 |
+| DoorDash USA | [Firmware Engineer](<https://job-boards.greenhouse.io/doordashusa/jobs/8457382?utm_source=github>) | Oakland, CA / San Francisco, CA | $167,300 to $246,000 | 2026-12-07 |
 | Mach Industries | [Software Engineer - Vehicle Autonomy, Localization](<https://job-boards.greenhouse.io/machindustries/jobs/4536752009?utm_source=github>) | San Francisco, California, United States | $165,000 to $220,000 | 2026-12-06 |
 | Skydio | [Autonomy Engineer - Planning and Controls](<https://jobs.ashbyhq.com/skydio/50f20574-661f-44d6-8b5f-8b442dd23b38?utm_source=github>) | San Mateo, California, United States | $179,000 to $318,500 | 2026-12-05 |
 | Regent | [Staff Model-Based Flight Software Engineer](<https://jobs.ashbyhq.com/REGENT/70ae04ff-8c51-4979-a362-0707af34c67c?utm_source=github>) | North Kingstown, Rhode Island, USA |  | 2026-12-05 |
@@ -107,10 +108,3 @@
 | Latitude AI | [Senior Software Engineer - Machine Learning - Learned Autonomy Behavior](<https://job-boards.greenhouse.io/latitude/jobs/8439533?utm_source=github>) | Pittsburgh, PA, Palo Alto, CA, Detroit, MI, Remote | $184,160 to $276,240 | 2026-12-02 |
 | Ōura | [Staff Firmware Engineer](<https://job-boards.greenhouse.io/oura/jobs/4526393009?utm_source=github>) | Hybrid - San Francisco, California | $200,000 to $235,000 | 2026-12-02 |
 | Momentus Space LLC | [Flight Software Engineer](<https://job-boards.greenhouse.io/momentus/jobs/6277107004?utm_source=github>) | San Jose, CA, United States | $140,000 to $175,000 | 2026-12-02 |
-| SpaceX | [Flight Software Engineer (Starlink Mobile)](<https://boards.greenhouse.io/spacex/jobs/8966270002?gh_jid=8966270002&amp;utm_source=github>) | Redmond, WA | $145,000 to $200,000 | 2026-12-01 |
-| STR | [Autonomy Algorithms Lead Software Engineer](<https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4733122006?utm_source=github>) | Woburn, MA / Arlington, VA | $175,000 to $220,000 | 2026-12-01 |
-| Anduril | [Mission Systems Firmware Engineer, Clearance Eligible](<https://boards.greenhouse.io/andurilindustries/jobs/5313371007?gh_jid=5313371007&amp;utm_source=github>) | Costa Mesa, California, United States | $170,000 to $190,000 | 2026-12-01 |
-| Anduril | [Senior Mission Systems Firmware Engineer, Clearance Eligible](<https://boards.greenhouse.io/andurilindustries/jobs/5313364007?gh_jid=5313364007&amp;utm_source=github>) | Costa Mesa, California, United States | $185,000 to $220,000 | 2026-12-01 |
-| Graphcore | [Principal UEFI Firmware Engineer](<https://job-boards.greenhouse.io/graphcore/jobs/8967288002?utm_source=github>) | Austin, Texas, United States |  | 2026-12-01 |
-| Poseidonaero | [Flight Software Engineer](<https://jobs.ashbyhq.com/poseidonaero/25344a49-4993-4343-9e4c-3bc049d9fb06?utm_source=github>) | Alameda |  | 2026-12-01 |
-| SpaceX | [Sr. Wireless Firmware Engineer (Starlink Mobile)](<https://boards.greenhouse.io/spacex/jobs/8965864002?gh_jid=8965864002&amp;utm_source=github>) | Redmond, WA / Palo Alto, CA | $165,000 to $270,000 | 2026-12-01 |

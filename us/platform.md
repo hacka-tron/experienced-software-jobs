@@ -4,11 +4,18 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
-| Rainmaker | [Software Engineer, Infrastructure](<https://jobs.ashbyhq.com/rainmaker/c7372b90-e7b3-4620-a6c1-d4ffd24c14e1?utm_source=github>) | El Segundo, CA |  | 2026-12-31 |
+| Rainmaker | [Software Engineer, Infrastructure](<https://jobs.ashbyhq.com/rainmaker/c7372b90-e7b3-4620-a6c1-d4ffd24c14e1?utm_source=github>) | El Segundo, CA |  | 2027-01-01 |
+| CaseGuard | [DevOps Engineer](<https://job-boards.greenhouse.io/caseguard/jobs/5522411008?utm_source=github>) | Arlington, VA |  | 2026-12-31 |
+| SpaceX | [Storage Reliability Engineer](<https://boards.greenhouse.io/spacex/jobs/9004144002?gh_jid=9004144002&amp;utm_source=github>) | Memphis, TN |  | 2026-12-31 |
+| Hudu | [DevOps Engineer](<https://jobs.ashbyhq.com/hudu/042ca3d3-1826-44ab-bbec-d34514728eeb?utm_source=github>) | United States | $90,000 to $120,000 | 2026-12-31 |
+| SpaceX | [Sr. Storage Reliability Engineer](<https://boards.greenhouse.io/spacex/jobs/9004190002?gh_jid=9004190002&amp;utm_source=github>) | Memphis, TN |  | 2026-12-31 |
+| Clera | [Platform Engineer (Kubernetes)](<https://jobs.ashbyhq.com/Clera/ca1bca04-699f-4d45-9ff2-772800890a48?utm_source=github>) | San Francisco | $180,000 to $210,000 | 2026-12-31 |
+| Clera | [Data Infrastructure Engineer, Query Engine](<https://jobs.ashbyhq.com/Clera/6089413a-ba3a-4e12-9984-69a740cb7ca8?utm_source=github>) | San Mateo |  | 2026-12-31 |
+| Accenture Federal Services | [Cloud Engineer](<https://boards.greenhouse.io/accenturefederalservices/jobs/4739294006?gh_jid=4739294006&amp;utm_source=github>) | Chantilly, VA / Colorado Springs, CO | $106,300 to $206,200 | 2026-12-31 |
 | Bland | [Internal Platform Engineer](<https://jobs.ashbyhq.com/bland/1dccae4d-33aa-48d4-af15-eb29829c11b9?utm_source=github>) | San Francisco | $90,000 to $120,000 | 2026-12-30 |
 | Sieve | [Member of Technical Staff, Internal Platform](<https://jobs.ashbyhq.com/sieve/e7073694-b2de-4dd1-bcc7-e78ba942d638?utm_source=github>) | San Francisco |  | 2026-12-30 |
 | Clera | [Field / Deployment Engineer](<https://jobs.ashbyhq.com/Clera/87306352-48df-4ce2-b6bb-fdca2c3119a5?utm_source=github>) | San Francisco | $160,000 | 2026-12-30 |
-| Savvy | [Senior Developer Experience Engineer](<https://jobs.ashbyhq.com/savvy/bb129229-28c0-439f-9cc8-72d6ca0add56?utm_source=github>) | NYC Office | $180,000 to $235,000 | 2026-12-30 |
+| Savvy | [Senior Developer Experience Engineer](<https://jobs.ashbyhq.com/savvy/bb129229-28c0-439f-9cc8-72d6ca0add56?utm_source=github>) | NYC | $180,000 to $235,000 | 2026-12-30 |
 | Harperinsure | [Platform Engineer](<https://jobs.ashbyhq.com/harperinsure/c37d14bd-d7ae-4002-b814-ff31ce125f0b?utm_source=github>) | San Francisco | $140,000 to $280,000 | 2026-12-30 |
 | Simple AI | [Infrastructure Engineer](<https://jobs.ashbyhq.com/simple-ai/1dbaca6f-92cd-4ad9-ac3f-8fe6dce7e20c?utm_source=github>) | San Francisco | $140,000 to $250,000 | 2026-12-30 |
 | Adaption | [Infrastructure Engineer](<https://jobs.ashbyhq.com/adaption/eb63a580-031e-42e1-b22c-9bb409e66e5b?utm_source=github>) | Bay Area / San Francisco / Ireland |  | 2026-12-30 |
@@ -19,7 +26,6 @@
 | Fireworks AI | [Member of Technical Staff, Infra Bets](<https://jobs.ashbyhq.com/fireworks/fc3db1f2-3b04-4892-99c7-edb3a1dc1801?utm_source=github>) | New York | $200,000 to $290,000 | 2026-12-30 |
 | Astra | [Senior Platform Engineer](<https://jobs.ashbyhq.com/astra/85016540-bb4c-4d6f-8040-766a509ec6d5?utm_source=github>) | Remote - US Only | $190,000 to $230,000 | 2026-12-29 |
 | LIGHTFEATHER IO LLC | [GCP Cloud/DevOps Engineer](<https://job-boards.greenhouse.io/lightfeatheriollc/jobs/5521513008?utm_source=github>) | Washington, DC | $120,000 to $140,000 | 2026-12-29 |
-| Ncontracts | [Cloud Engineer](<https://jobs.ashbyhq.com/ncontracts/997bcb77-7f37-4bfc-9c73-8fd1e726d6a8?utm_source=github>) | Remote | $115,000 to $135,000 | 2026-12-29 |
 | Simspace Corporation | [Senior Site Reliability Engineer - Public Cloud](<https://jobs.ashbyhq.com/simspace-corporation/20af2627-bd11-4779-8862-06cd0a2fd2fd?utm_source=github>) | Remote - U.S. | $145,000 to $195,000 | 2026-12-29 |
 | Simspace Corporation | [Staff Site Reliability Engineer - Public Cloud](<https://jobs.ashbyhq.com/simspace-corporation/89f41bd4-4fd6-4757-ace4-79b21e2d19dd?utm_source=github>) | Remote - U.S. | $165,000 to $230,000 | 2026-12-29 |
 | Tenstorrent | [Senior Platform Engineer, RISC-V](<https://job-boards.greenhouse.io/tenstorrent/jobs/5339016007?utm_source=github>) | Austin, Texas, United States / Boston, Massachusetts, United States / Santa Clara, California, United States and 1 more | $100,000 to $500,000 | 2026-12-29 |
@@ -29,7 +35,6 @@
 | Pangramlabs | [Senior DevOps Engineer](<https://jobs.ashbyhq.com/pangramlabs/a6e868e1-da65-4415-b4c6-c226c912f1d6?utm_source=github>) | New York City | $185,000 to $225,000 | 2026-12-28 |
 | Anduril | [Software Production Engineer, Radar Systems](<https://boards.greenhouse.io/andurilindustries/jobs/5338887007?gh_jid=5338887007&amp;utm_source=github>) | Fort Collins, Colorado, United States | $144,000 to $192,000 | 2026-12-28 |
 | Obsidian Security | [Staff Platform Engineer - Data Processing](<https://job-boards.greenhouse.io/obsidiansecurity/jobs/5520730008?utm_source=github>) | Palo Alto, California, USA | $231,000 to $261,000 | 2026-12-28 |
-| Zscaler | [Principal Software Engineer – Platform Intelligence](<https://job-boards.greenhouse.io/zscaler/jobs/5324366007?utm_source=github>) | Santa Clara, California, USA | $212,000 to $265,000 | 2026-12-28 |
 | Clera | [Member of Technical Staff, Infrastructure](<https://jobs.ashbyhq.com/Clera/217c7f15-37ff-4d0f-928d-83d67ad448f5?utm_source=github>) | San Francisco |  | 2026-12-28 |
 | Clera | [Founding Infrastructure Engineer](<https://jobs.ashbyhq.com/Clera/e73e2a6f-ebaa-4c65-acb8-0a3c3a5346dc?utm_source=github>) | San Francisco | $120,000 to $200,000 | 2026-12-28 |
 | Clera | [Infrastructure Engineer](<https://jobs.ashbyhq.com/Clera/b3c237d3-53e2-431c-aac3-817d991ccf54?utm_source=github>) | San Francisco | $200,000 to $350,000 | 2026-12-28 |
@@ -74,7 +79,7 @@
 | Pt78 | [Senior Splunk Platform Engineer](<https://jobs.lever.co/pt78/be47ee01-7c89-4434-bcba-c9638c720ff9?utm_source=github>) | Tampa, FL |  | 2026-12-22 |
 | Ddn | [Staff Platform Engineer](<https://jobs.ashbyhq.com/ddn/33b09f37-c73a-4eb3-9c64-3af6759d6057?utm_source=github>) | Remote - Colorado | $160,000 to $180,000 | 2026-12-22 |
 | Asapp 2 | [Senior Staff Site Reliability Engineer](<https://jobs.lever.co/asapp-2/dafcd3ce-91d7-4f1c-bb6e-bf811e38ad89?utm_source=github>) | New York | $220,000 to $250,000 | 2026-12-22 |
-| DoorDash USA | [Senior Software Engineer, Deploy Platform](<https://job-boards.greenhouse.io/doordashusa/jobs/8506755?utm_source=github>) | New York City, NY | $159,800 to $235,000 | 2026-12-22 |
+| DoorDash USA | [Senior Software Engineer, Deploy Platform](<https://job-boards.greenhouse.io/doordashusa/jobs/8506755?utm_source=github>) | New York City, NY | $167,300 to $246,000 | 2026-12-22 |
 | Amplitude | [Senior Software Engineer ( Infrastructure)](<https://jobs.ashbyhq.com/amplitude/8ae9a49d-36b2-470a-be85-17ec15ef35c3?utm_source=github>) | San Francisco | $183,000 to $276,000 | 2026-12-22 |
 | Braintrust | [Software Engineer, Client Infrastructure](<https://jobs.ashbyhq.com/Braintrust/6f10c118-8268-49ec-8ba6-80dc5adaa4f8?utm_source=github>) | Remote / New York City / Seattle |  | 2026-12-22 |
 | Materialsecurity | [Senior Software Engineer - SRE](<https://jobs.ashbyhq.com/materialsecurity/c22081a6-2d51-4030-9b6a-062e8a218cdb?utm_source=github>) | Remote | $213,000 to $229,000 | 2026-12-21 |
@@ -93,7 +98,6 @@
 | STR | [Lead DevOps Engineer (Top Secret Clearance Required)](<https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4736916006?utm_source=github>) | Woburn, MA / Arlington, VA | $175,000 to $240,000 | 2026-12-21 |
 | Agiloft | [Staff DevOps Engineer](<https://jobs.lever.co/agiloft/5111134a-7b66-40ab-a467-b252b9bf786f?utm_source=github>) | United States |  | 2026-12-21 |
 | Playerzero | [AI Infrastructure Engineer](<https://jobs.ashbyhq.com/playerzero/388aec5c-6b3b-43d9-9bf0-0eb98d78f3da?utm_source=github>) | San Francisco | $150,000 to $300,000 | 2026-12-21 |
-| Cloudflare | [Systems Reliability Engineer (SRE), Edge](<https://boards.greenhouse.io/cloudflare/jobs/8494821?gh_jid=8494821&amp;utm_source=github>) | Hybrid | $174,000 to $240,000 | 2026-12-21 |
 | Claylabs | [GTM Engineer - Systems and Infrastructure](<https://jobs.ashbyhq.com/claylabs/6b17834a-f98b-47e7-a87a-303a705b6618?utm_source=github>) | New York / San Francisco | $170,000 to $220,000 | 2026-12-21 |
 | Mercor | [Member of Technical Staff, Enterprise Evals Platform](<https://jobs.ashbyhq.com/mercor/505df33d-4051-41b7-baa1-82723f3c1229?utm_source=github>) | New York City / San Francisco | $220,000 to $525,000 | 2026-12-21 |
 | Grailbio | [Staff Machine Learning Infrastructure Engineer &#124; Research Platform Engineering #5062](<https://jobs.lever.co/grailbio/df5d3187-c23d-44de-9cb6-8d44de04c560?utm_source=github>) | Sunnyvale, CA | $190,000 to $251,000 | 2026-12-19 |
@@ -154,7 +158,7 @@
 | Path Robotics | [Senior Platform Engineer- DevOps](<https://boards.greenhouse.io/pathrobotics/jobs/8988277002?gh_jid=8988277002&amp;utm_source=github>) | Columbus, Ohio |  | 2026-12-16 |
 | Raptive | [Sr. Site Reliability Engineer](<https://jobs.ashbyhq.com/raptive/8a248a8b-e35a-4bb8-af43-c7e690136f9b?utm_source=github>) | United States | $140,000 to $190,000 | 2026-12-16 |
 | Redhorsecorp | [Subject Matter Expert Infrastructure Engineer](<https://jobs.lever.co/redhorsecorp/cdd5c5ab-a58a-45a5-8140-ede1ed4bd94f?utm_source=github>) | Herndon, VA | $183,000 to $215,000 | 2026-12-16 |
-| DoorDash USA | [Corporate Infrastructure Engineer lll](<https://job-boards.greenhouse.io/doordashusa/jobs/8494049?utm_source=github>) | Austin, TX / Baltimore, MD / Chicago, IL and 7 more | $137,400 to $202,000 | 2026-12-16 |
+| DoorDash USA | [Corporate Infrastructure Engineer lll](<https://job-boards.greenhouse.io/doordashusa/jobs/8494049?utm_source=github>) | Austin, TX / Baltimore, MD / Chicago, IL and 7 more | $149,600 to $220,000 | 2026-12-16 |
 | Antares | [Software Engineer II-Senior, Core Compute Platform](<https://jobs.ashbyhq.com/Antares/8ced3819-8d24-4d91-9b0f-bf1a83ebfc1c?utm_source=github>) | Los Angeles | $144,000 to $220,000 | 2026-12-16 |
 | Layer Health | [Data Platform Engineer](<https://job-boards.greenhouse.io/layerhealth/jobs/5512248008?utm_source=github>) | Boston, Massachusetts, United States, New York, New York, United States | $140,000 to $200,000 | 2026-12-16 |
 | Harmonic | [Forward Deployed Engineer, Infrastructure](<https://jobs.ashbyhq.com/Harmonic/fa042545-7707-46c1-a58d-0a1b6c96e767?utm_source=github>) | Palo Alto | $175,000 to $325,000 | 2026-12-16 |
@@ -170,6 +174,7 @@
 | Meridianlink | [Sr. Site Reliability Engineer](<https://jobs.ashbyhq.com/meridianlink/f3de6ecb-b3b7-48b6-b061-b4f9255ba0bd?utm_source=github>) | US Remote | $104,148 to $162,800 | 2026-12-15 |
 | Zscaler | [Sr. Staff Site Reliability Engineer-Federal, Security Clearance](<https://job-boards.greenhouse.io/zscaler/jobs/5327400007?utm_source=github>) | Denver, Colorado, USA | $143,500 to $205,000 | 2026-12-15 |
 | Zscaler | [Sr. Site Reliability Engineer-Federal, Security Clearance](<https://job-boards.greenhouse.io/zscaler/jobs/5327396007?utm_source=github>) | Denver, Colorado, USA | $115,500 to $165,000 | 2026-12-15 |
+| Truetandem | [Software Systems Engineer](<https://jobs.lever.co/truetandem/da6e31b4-7a89-4c09-859b-5a2a65ee9604?utm_source=github>) | Washington, DC Metro Area/Remote |  | 2026-12-15 |
 | Solvd | [Senior DevOps Engineer](<https://jobs.ashbyhq.com/Solvd/9280a579-5801-40e6-8aa7-0f2f7eea8481?utm_source=github>) | Argentina / Poland / Georgia and 1 more |  | 2026-12-15 |
 | Poshmark | [Senior Staff Software Engineer, Core Infrastructure](<https://jobs.ashbyhq.com/poshmark/9cb9725d-790e-4b6e-9837-9099af0ca8d1?utm_source=github>) | US California (Redwood City) - Office |  | 2026-12-15 |
 | Dev Technology | [Cloud Engineer II](<https://job-boards.greenhouse.io/devtechnology/jobs/8986029002?utm_source=github>) | Hybrid | $90,000 to $125,000 | 2026-12-15 |
@@ -221,7 +226,6 @@
 | Spear AI | [Data Engineer, Platform](<https://jobs.ashbyhq.com/spear-ai/a1623f72-f162-474e-9eb2-9e7640c5a0ed?utm_source=github>) | United States / Remote |  | 2026-12-11 |
 | Tenstorrent | [Senior Linux Platform Engineer, RISC-V](<https://job-boards.greenhouse.io/tenstorrent/jobs/5324520007?utm_source=github>) | Austin, Texas, United States / Boston, Massachusetts, United States / Santa Clara, California, United States and 1 more | $100,000 to $500,000 | 2026-12-11 |
 | Sphinx Defense | [DevOps Engineer](<https://job-boards.greenhouse.io/sphinxdefense/jobs/5509024008?utm_source=github>) | Colorado Springs, CO | $140,000 to $170,000 | 2026-12-11 |
-| Accenture Federal Services | [Cloud Engineer](<https://boards.greenhouse.io/accenturefederalservices/jobs/4735826006?gh_jid=4735826006&amp;utm_source=github>) | Colorado Springs, CO | $91,700 to $178,700 | 2026-12-11 |
 | Gridware | [Machine Learning Platform Engineer](<https://jobs.lever.co/gridware/ba70fc05-1fcc-4b95-9901-749c376eecbc?utm_source=github>) | San Francisco, CA | $190,000 to $250,000 | 2026-12-11 |
 | Northwoodspace | [Infrastructure Engineer, Edge/Onprem (Platform)](<https://jobs.ashbyhq.com/northwoodspace/fb30ca50-20f9-4d2c-bb99-6687eaf519ed?utm_source=github>) | Washington D.C. | $125,000 to $162,000 | 2026-12-11 |
 | Northwoodspace | [Infrastructure Engineer, Cloud (Platform)](<https://jobs.ashbyhq.com/northwoodspace/39d7a585-76f5-4c39-9a5a-b4e8002cdd43?utm_source=github>) | Torrance, CA / Washington D.C. | $125,000 to $162,000 | 2026-12-11 |
@@ -412,7 +416,7 @@
 | Fantom Corporation | [Cloud Engineer (GCP and AI Integration) - Senior](<https://jobs.lever.co/fantom-corporation/12f04ef4-b442-4d05-b0ca-0d4f3215c880?utm_source=github>) | Chantilly, VA |  | 2026-12-02 |
 | Alarm.com | [DevOps Engineer](<https://job-boards.greenhouse.io/alarmcom/jobs/8936184002?utm_source=github>) | Tysons, Virginia | $90,000 to $135,000 | 2026-12-02 |
 | Cloudzero | [Senior Platform Engineer](<https://jobs.ashbyhq.com/CloudZero/d83190c2-7f3e-44ac-ae71-25d2b593958f?utm_source=github>) | Boston, MA / San Francisco, CA | $170,000 to $200,000 | 2026-12-02 |
-| Axon | [Staff Site Reliability Engineer](<https://job-boards.greenhouse.io/axon/jobs/8222715003?utm_source=github>) | Atlanta, Georgia, United States / Boston, Massachusetts, United States / Seattle, Washington, United States |  | 2026-12-02 |
+| Axon | [Staff Site Reliability Engineer](<https://job-boards.greenhouse.io/axon/jobs/8222715003?utm_source=github>) | Atlanta, Georgia, United States |  | 2026-12-02 |
 | Inversion | [Senior Platform Engineer](<https://job-boards.greenhouse.io/inversionspace/jobs/4760188005?utm_source=github>) | Playa Vista, California, United States | $139,000 to $201,000 | 2026-12-02 |
 | Anthropic | [Staff+ Software Engineer, Internal Tooling Platform](<https://job-boards.greenhouse.io/anthropic/jobs/5499334008?utm_source=github>) | San Francisco, CA / New York City, NY / Seattle, WA | $405,000 to $625,000 | 2026-12-02 |
 | Zocdoc | [Staff Site Reliability Engineer](<https://job-boards.greenhouse.io/zocdoc/jobs/8397026?utm_source=github>) | USA Remote | $210,000 to $270,000 | 2026-12-02 |
@@ -425,26 +429,3 @@
 | Data Systems Analysts, Inc. | [Senior Cloud Engineer (ALTESS)](<https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5231471008?utm_source=github>) | Radford, VA | $105,000 to $108,000 | 2026-12-02 |
 | Radai | [Senior Software Engineer, Infrastructure](<https://jobs.ashbyhq.com/radai/74c240c1-e94f-4d0f-aae0-2a2e3ff3bd50?utm_source=github>) | United States - Remote / San Francisco - Onsite | $150,000 to $224,000 | 2026-12-02 |
 | Robinhood | [Software Engineer, Developer Infrastructure](<https://boards.greenhouse.io/robinhood/jobs/8329091?t=gh_src=&amp;gh_jid=8329091&amp;utm_source=github>) | Menlo Park, CA | $166,000 to $195,000 | 2026-12-02 |
-| Arena | [Cloud Infrastructure Security SWE](<https://jobs.ashbyhq.com/arena/7b61e56d-d50e-418e-a295-99787f0f8f2b?utm_source=github>) | SF Bay Area |  | 2026-12-01 |
-| Kodiak | [DevOps Engineer - Infrastructure](<https://job-boards.greenhouse.io/kodiak/jobs/4529841009?utm_source=github>) | Mountain View, CA | $160,000 to $180,000 | 2026-12-01 |
-| Adaptive | [Senior Software Engineer (Platform/Infra, Data)](<https://jobs.ashbyhq.com/Adaptive/acdd0db7-8574-4ab4-8bb7-176fcbc3dd85?utm_source=github>) | New York City | $200,000 to $255,000 | 2026-12-01 |
-| Kong | [Senior Site Reliability Engineer, Konnect](<https://jobs.ashbyhq.com/kong/a6bde61a-e506-47ea-9626-76bf97a69b88?utm_source=github>) | Washington, United States | $130,000 to $180,000 | 2026-12-01 |
-| Awetomaton | [Senior Platform Engineer – AI/ML &amp; Agentic Systems](<https://job-boards.greenhouse.io/awetomaton/jobs/5492955008?utm_source=github>) | Beavercreek, OH |  | 2026-12-01 |
-| Cerebras | [Senior Staff AWS Platform Engineer](<https://jobs.ashbyhq.com/cerebras/8318fcc4-cda9-426c-8ff5-9c8c01408268?utm_source=github>) | Sunnyvale, CA / Toronto, CAN |  | 2026-12-01 |
-| Cerebras | [Staff AWS Platform Engineer](<https://jobs.ashbyhq.com/cerebras/2b22599f-b1ee-46ef-8684-1475bc49bac0?utm_source=github>) | Sunnyvale, CA / Toronto, CAN |  | 2026-12-01 |
-| M9 Solutions | [DevOps Engineer](<https://job-boards.greenhouse.io/m9solutions/jobs/5312901007?utm_source=github>) | Chantilly, VA - TS/SCI clearance with CI Polygraph required | $195,000 to $210,000 | 2026-12-01 |
-| Saronic | [Senior Software Engineer - Product Platform](<https://jobs.ashbyhq.com/saronic/d2df8a36-c628-4f39-9b18-f1ca9cc603ac?utm_source=github>) | Austin, TX |  | 2026-12-01 |
-| GRVTY | [DevOps Engineer](<https://job-boards.greenhouse.io/grvty/jobs/4529318009?utm_source=github>) | Herndon, Virginia, United States | $150,000 to $250,000 | 2026-12-01 |
-| GRVTY | [DevSecOps/Software Development Engineer](<https://job-boards.greenhouse.io/grvty/jobs/4529295009?utm_source=github>) | Herndon, Virginia, United States | $150,000 to $250,000 | 2026-12-01 |
-| ClickHouse | [Senior Software Engineer - Cloud Operator](<https://jobs.ashbyhq.com/clickhouse/ae1fb5e8-3557-40c1-b850-681a679601c6?utm_source=github>) | United States | $155,000 to $260,000 | 2026-12-01 |
-| Anduril | [Mission Systems Software Engineer, Clearance Eligible](<https://boards.greenhouse.io/andurilindustries/jobs/5313377007?gh_jid=5313377007&amp;utm_source=github>) | Costa Mesa, California, United States | $170,000 to $190,000 | 2026-12-01 |
-| Anduril | [Senior Mission Systems Software Engineer, Clearance Eligible](<https://boards.greenhouse.io/andurilindustries/jobs/5313361007?gh_jid=5313361007&amp;utm_source=github>) | Costa Mesa, California, United States | $185,000 to $220,000 | 2026-12-01 |
-| Anduril | [Staff Mission Systems Software Engineer](<https://boards.greenhouse.io/andurilindustries/jobs/5313358007?gh_jid=5313358007&amp;utm_source=github>) | Costa Mesa, California, United States | $220,000 to $253,000 | 2026-12-01 |
-| Data Systems Analysts, Inc. | [Sr. Infrastructure Engineer (OpenShift / VMware)](<https://job-boards.greenhouse.io/datasystemsanalystsinc/jobs/5490140008?utm_source=github>) | Fort Gordon, GA | $95,000 to $110,000 | 2026-12-01 |
-| Genesis | [Software Engineer, Core Infrastructure &amp; Operations Platform](<https://jobs.ashbyhq.com/genesis/d0bb483d-e0ed-4fee-8b54-b1694e4391c4?utm_source=github>) | San Carlos, CA |  | 2026-12-01 |
-| Blue Sky Innovators | [Systems Engineer - Cloud Messaging &amp; Enterprise Integration](<https://job-boards.greenhouse.io/blueskyinnovators/jobs/5497648008?utm_source=github>) | Chantilly, VA | $120,000 to $220,000 | 2026-12-01 |
-| SpaceX | [Software Engineer, Infrastructure](<https://boards.greenhouse.io/spacex/jobs/8966709002?gh_jid=8966709002&amp;utm_source=github>) | Palo Alto, CA | $140,000 to $225,000 | 2026-12-01 |
-| Sonarsource | [Senior Cloud Platform Engineer](<https://jobs.lever.co/sonarsource/cd311055-d0eb-4137-80b6-9e5a91d40cde?utm_source=github>) | Austin |  | 2026-12-01 |
-| SpaceX | [Sr. Software Engineer, Voice and Media Infrastructure](<https://boards.greenhouse.io/spacex/jobs/8966458002?gh_jid=8966458002&amp;utm_source=github>) | Palo Alto, CA | $180,000 to $330,000 | 2026-12-01 |
-| Zscaler | [Staff DevOps Engineer - Platform Engineering (AI Security)](<https://job-boards.greenhouse.io/zscaler/jobs/5298629007?utm_source=github>) | Remote - USA / Santa Clara, California, USA | $164,000 to $205,000 | 2026-12-01 |
-| Planet | [Staff Software Engineer, Cloud Systems](<https://job-boards.greenhouse.io/planetlabs/jobs/8337787?utm_source=github>) | United States, Remote | $205,800 to $257,200 | 2026-12-01 |

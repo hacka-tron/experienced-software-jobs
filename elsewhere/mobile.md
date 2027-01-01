@@ -19,4 +19,3 @@
 | Goods &amp; Services | [Senior Mobile Engineer (AI-Assisted)](<https://job-boards.greenhouse.io/goodsservices/jobs/8227764003?utm_source=github>) | Mexico-Remote, Colombia-Remote |  | 2026-12-07 |
 | Netgear | [Staff Engineer, Mobile Applications (iOS)](<https://jobs.ashbyhq.com/netgear/415d8908-c06c-4f39-8162-a5ba2416a031?utm_source=github>) | Cork, Ireland |  | 2026-12-04 |
 | Kraken | [Senior Software Engineer - React Native - Consumer](<https://jobs.ashbyhq.com/kraken.com/fb3139f2-9b13-4015-891c-37ca713c750f?utm_source=github>) | Poland / Brazil / Peru and 14 more |  | 2026-12-02 |
-| Fanatics Collectibles | [Staff Mobile Engineer](<https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4524361009?utm_source=github>) | Ciudad de México, Mexico |  | 2026-12-01 |

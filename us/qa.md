@@ -7,7 +7,6 @@
 | Echodyne Corp | [Principal Application Test Engineer](<https://job-boards.greenhouse.io/echodynecorp/jobs/4739207006?utm_source=github>) | Kirkland, WA – Hybrid | $164,594 to $246,788 | 2026-12-30 |
 | Anduril | [Software Quality Engineer, Radar](<https://boards.greenhouse.io/andurilindustries/jobs/5340396007?gh_jid=5340396007&amp;utm_source=github>) | Fort Collins, Colorado, United States | $127,000 to $170,000 | 2026-12-30 |
 | Echodyne Corp | [Principal Software Developer in Test](<https://job-boards.greenhouse.io/echodynecorp/jobs/4739204006?utm_source=github>) | Kirkland, WA | $164,594 to $246,788 | 2026-12-29 |
-| Clera | [QA Engineer](<https://jobs.ashbyhq.com/Clera/61a36f28-da94-4389-971a-9d63ae7c569a?utm_source=github>) | San Francisco | $180,000 to $200,000 | 2026-12-24 |
 | Hermanson Company | [Quality Assurance/Quality Control Engineer - On-Site](<https://job-boards.greenhouse.io/hermansoncompany/jobs/5519966008?utm_source=github>) | Boise, Idaho, United States | $130,000 to $155,000 | 2026-12-24 |
 | Clinical Architecture | [Software Test Lead](<https://job-boards.greenhouse.io/clinicalarchitecture/jobs/5336171007?utm_source=github>) | Indianapolis, Indiana, United States |  | 2026-12-23 |
 | Accenture Federal Services | [Performance and Automated Testing Lead](<https://boards.greenhouse.io/accenturefederalservices/jobs/4738144006?gh_jid=4738144006&amp;utm_source=github>) | Washington, DC | $94,000 to $187,600 | 2026-12-23 |
@@ -64,10 +63,3 @@
 | Avride | [Senior QA Engineer – AV Behavior Simulation Testing](<https://job-boards.greenhouse.io/avride/jobs/4532100009?utm_source=github>) | Austin, Texas |  | 2026-12-03 |
 | PlayStation Global | [SDET Contractor](<https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6266935004?utm_source=github>) | United States, San Mateo, CA |  | 2026-12-03 |
 | RA Capital Management, LLC | [Quality Assurance Engineer](<https://job-boards.greenhouse.io/racapitalmanagementllc/jobs/5496886008?utm_source=github>) | Boston, MA | $80,000 to $140,000 | 2026-12-02 |
-| PublicInput | [Quality Assurance Engineer](<https://job-boards.greenhouse.io/publicinput/jobs/4529126009?utm_source=github>) | Raleigh-Durham-Chapel Hill, NC |  | 2026-12-01 |
-| Natera | [Senior Software Engineer, Test Automation](<https://job-boards.greenhouse.io/natera/jobs/6272204004?utm_source=github>) | US Remote |  | 2026-12-01 |
-| Deepgram | [SDET, Agentic AI (Desktop Apps)](<https://jobs.ashbyhq.com/Deepgram/4a6b5eb2-4720-4ec8-8d7d-4ae0f7bbe2cc?utm_source=github>) | USA - Remote | $180,000 to $250,000 | 2026-12-01 |
-| Toshiba Global Commerce Solutions | [Software Test Engineer IV](<https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5307163007?utm_source=github>) | Durham, NC |  | 2026-12-01 |
-| Upscale AI | [Principal QA Engineer](<https://jobs.lever.co/upscale-ai/241afb2d-21cf-4e5b-b6a4-d4a96bc42666?utm_source=github>) | US - Santa Clara, CA | $235,000 to $256,000 | 2026-12-01 |
-| Fantom Corporation | [Automated Test Engineer](<https://jobs.lever.co/fantom-corporation/d2f8886b-a55c-4a57-b0d2-85ec673874b3?utm_source=github>) | Chantilly, VA |  | 2026-12-01 |
-| Rivian and Volkswagen Group Technologies | [Senior Software Quality Engineer](<https://jobs.ashbyhq.com/rivianvw.tech/05be8faa-9d0d-428f-aa10-cd914e33b9b1?utm_source=github>) | Irvine, California | $135,100 to $185,500 | 2026-12-01 |
