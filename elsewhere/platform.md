@@ -4,10 +4,9 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Clera | [Platform Engineer](<https://jobs.ashbyhq.com/Clera/8a7ea26d-b412-447b-9f22-263ea1fb6a66?utm_source=github>) | Berlin |  | 2027-01-01 |
 | Sensor Tower | [Data Reliability Engineer](<https://jobs.ashbyhq.com/sensor-tower/55ba21c1-881b-4796-8019-9478f9c2bcdc?utm_source=github>) | Beijing, China |  | 2026-12-31 |
 | JazzX AI | [Senior Forward Deployment Engineer](<https://job-boards.greenhouse.io/jazzx-ai/jobs/5522093008?utm_source=github>) | Bangalore, Karnataka |  | 2026-12-31 |
-| Acd | [Staff Site Reliability Engineer (SRE)](<https://jobs.ashbyhq.com/acd/29d0c495-fae4-4403-9dca-7d7428e267eb?utm_source=github>) | Cairo, Egypt |  | 2026-12-30 |
-| Acd | [Staff DevOps Engineer](<https://jobs.ashbyhq.com/acd/c1eed3f8-42df-4b58-b367-916a918c4c4d?utm_source=github>) | Cairo, Egypt |  | 2026-12-30 |
 | Qube Research &amp; Technologies | [Site Reliability Engineer](<https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8992098002?utm_source=github>) | Hong Kong |  | 2026-12-30 |
 | Fireworks AI | [Member of Technical Staff, Infra Bets, EMEA](<https://jobs.ashbyhq.com/fireworks/d841beed-4bd6-4109-957e-4443b2a4af81?utm_source=github>) | London |  | 2026-12-30 |
 | Luxurypresence | [Sr. Product Engineer, Internal Tools - LATAM (Remote)](<https://jobs.lever.co/luxurypresence/dc0d0c0b-5c0b-41e1-94c0-b7d44b88c47c?utm_source=github>) | Latin America |  | 2026-12-29 |
@@ -70,6 +69,7 @@
 | Cohere | [Software Engineer, Product Infrastructure — Reliability &amp; Observability](<https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c?utm_source=github>) | Toronto / Canada |  | 2026-12-18 |
 | Cohere | [Software Engineer, Product Infrastructure — Cloud Platform](<https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8?utm_source=github>) | Canada / Ottawa / Toronto and 1 more |  | 2026-12-18 |
 | Cohere | [Forward Deployed Engineer, Infrastructure Specialist (Public Sector)](<https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0?utm_source=github>) | Ottawa / Canada |  | 2026-12-18 |
+| Highlightta | [Senior Software Engineer, DevOps](<https://jobs.ashbyhq.com/HighlightTA/996fee40-dc67-4abe-91cd-42743ea1d610?utm_source=github>) | Canada |  | 2026-12-17 |
 | Creatoriq | [Staff Software Engineer, Release Engineering](<https://jobs.ashbyhq.com/creatoriq/fa3f74a4-1f89-4f35-8a1b-5f5e757e2298?utm_source=github>) | Warsaw |  | 2026-12-17 |
 | D Matrix | [Senior Staff Engineer, ASIC Reliability](<https://jobs.ashbyhq.com/d-Matrix/106a598a-7397-4ad1-9bd5-6dcf9e4144f3?utm_source=github>) | Santa Clara | $175,000 to $265,000 | 2026-12-17 |
 | Take-Two Interactive Software, Inc. | [FinOps Cloud Engineer II](<https://job-boards.greenhouse.io/taketwo/jobs/8438373?utm_source=github>) | Dublin, Ireland |  | 2026-12-17 |
@@ -177,16 +177,3 @@
 | Reolink | [Platform Engineer &#124; SRE &amp; DevOps](<https://job-boards.greenhouse.io/reolink/jobs/4531709009?utm_source=github>) | Tai Seng MRT, Singapore |  | 2026-12-03 |
 | Reolink | [Cloud &amp; DevOps Engineer - SRE Team](<https://job-boards.greenhouse.io/reolink/jobs/4531723009?utm_source=github>) | Singapore |  | 2026-12-03 |
 | Kraken Tech | [Data Platform Engineer II](<https://jobs.ashbyhq.com/krakentech/5e3ed808-eeeb-490b-90dc-8873620c9667?utm_source=github>) | Melbourne, Australia |  | 2026-12-03 |
-| Cerebras | [Cloud &amp; Devops Engineer](<https://jobs.ashbyhq.com/cerebras/9a1770a8-a0e5-4be1-9b4d-bc98e56f012d?utm_source=github>) | Bengaluru, IND |  | 2026-12-02 |
-| Hootsuite | [Intermediate Software Developer, DevOps](<https://job-boards.greenhouse.io/hootsuite/jobs/8392975?utm_source=github>) | Bucharest, Romania |  | 2026-12-02 |
-| Mubit | [Member of Technical Staff, Platform Research](<https://jobs.ashbyhq.com/mubit/f258c92f-bda8-4d56-99e5-a17df7614e4e?utm_source=github>) | London |  | 2026-12-02 |
-| Semperis | [Senior DevOps Engineer](<https://jobs.ashbyhq.com/semperis/3fcdfa95-56cf-4c43-af9a-800369258bfb?utm_source=github>) | Tel Aviv |  | 2026-12-02 |
-| Woven By Toyota | [Machine Learning Engineer, MLOps](<https://jobs.lever.co/woven-by-toyota/b1589c77-f6e5-417e-ae2b-d0352af60f5c?utm_source=github>) | London |  | 2026-12-02 |
-| Woven By Toyota | [Senior Machine Learning Engineer, MLOps](<https://jobs.lever.co/woven-by-toyota/68828d67-165c-470e-bab3-5d3cd531e7e1?utm_source=github>) | London |  | 2026-12-02 |
-| Truelogic | [Senior MLOps Engineer - Advertising](<https://jobs.ashbyhq.com/truelogic/914dd15f-e9ba-47c5-806c-ee9a66131913?utm_source=github>) | Santo Domingo / São Paulo / Bogota and 2 more |  | 2026-12-02 |
-| Hcompany | [Developer Experience Engineer - Paris](<https://jobs.ashbyhq.com/hcompany/5e91a8b7-6db8-4682-8986-9a71f2b264a2?utm_source=github>) | Hybrid Paris / Hybrid London |  | 2026-12-02 |
-| Hcompany | [Developer Experience Engineer - London](<https://jobs.ashbyhq.com/hcompany/9a64febe-eabe-4bc6-bf67-f34f328b3357?utm_source=github>) | Hybrid London / Hybrid Paris |  | 2026-12-02 |
-| Harmonic Security Inc | [Senior Platform Engineer](<https://jobs.ashbyhq.com/harmonic-security-inc/b7aa200e-65e1-4503-9e7a-3dd867a4f9da?utm_source=github>) | London, England - Hybrid |  | 2026-12-02 |
-| Genesis | [Software Engineer, Core Infrastructure &amp; Operations Platform](<https://jobs.ashbyhq.com/genesis/2e774a8c-005b-44e7-9453-4ff9f33d0e8d?utm_source=github>) | Paris |  | 2026-12-02 |
-| SingleStore-LinkedIn | [Senior Platform Engineer](<https://job-boards.greenhouse.io/singlestore-linkedin/jobs/8436867?utm_source=github>) | Hyderabad, Telangana, India |  | 2026-12-02 |
-| Goteleport | [Staff Site Reliability Engineer - AUS](<https://jobs.ashbyhq.com/goteleport/ff95c6b2-7b00-46ac-bf6e-f6b903d83daf?utm_source=github>) | Australia (Remote) |  | 2026-12-02 |

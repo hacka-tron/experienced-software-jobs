@@ -54,7 +54,6 @@
 | Culture Amp | [Senior Application Security Engineer](<https://job-boards.greenhouse.io/cultureamp/jobs/8497200?utm_source=github>) | Sydney / Melbourne |  | 2026-12-17 |
 | Jobber | [Staff Security Software Engineer](<https://jobs.ashbyhq.com/jobber/571309e6-9c10-4816-bc74-e56b0af28640?utm_source=github>) | Edmonton / Vancouver / Kitchener-Waterloo and 1 more |  | 2026-12-16 |
 | Jobber | [Senior Security Software Engineer](<https://jobs.ashbyhq.com/jobber/75abc468-44f1-40c2-a8d2-54c2002228b4?utm_source=github>) | Toronto / Vancouver / Kitchener-Waterloo and 1 more |  | 2026-12-16 |
-| Olo | [Security Engineer - Blue Team](<https://jobs.lever.co/olo/d36dec84-699c-4aab-ac78-b235426ad1cc?utm_source=github>) | United Kingdom, Remote |  | 2026-12-16 |
 | Jane | [Senior Cloud Security Engineer](<https://jobs.ashbyhq.com/jane/e4bb611d-fdc0-4e42-bad5-de876cdeab89?utm_source=github>) | Canada |  | 2026-12-16 |
 | Cohere | [Security Researcher](<https://jobs.ashbyhq.com/cohere/5260ff02-cbdb-4590-b0d3-d08705e22ae0?utm_source=github>) | Prague |  | 2026-12-16 |
 | Xsolla | [Detection Engineer (Mid-level / Senior)](<https://jobs.lever.co/xsolla/aae7e509-575c-4c60-a216-c7a30f997871?utm_source=github>) | Montreal |  | 2026-12-16 |
@@ -94,7 +93,7 @@
 | Triple Whale | [Senior DevSecOps Engineer](<https://job-boards.greenhouse.io/triplewhale/jobs/5506292008?utm_source=github>) | Jerusalem, Israel (Hybrid) |  | 2026-12-09 |
 | Affirm | [Senior Software Engineer, Backend (Identity International)](<https://job-boards.greenhouse.io/affirm/jobs/8229177003?utm_source=github>) | Remote UK |  | 2026-12-09 |
 | Tryjeeves | [Application Security Engineer](<https://jobs.lever.co/tryjeeves/18f1b7a2-6ebb-43a0-a734-2a509e127376?utm_source=github>) | Argentina / Brazil / Colombia and 1 more |  | 2026-12-09 |
-| Tenable, Inc. | [Security Engineer](<https://job-boards.greenhouse.io/tenableinc/jobs/5503741008?utm_source=github>) | Singapore - Office - Suntec City / Australia - Remote - Queensland |  | 2026-12-08 |
+| Tenable, Inc. | [Security Engineer](<https://job-boards.greenhouse.io/tenableinc/jobs/5503741008?utm_source=github>) | Singapore - Office - Suntec City |  | 2026-12-08 |
 | Tonal | [Senior Security &amp; Systems Engineer](<https://jobs.ashbyhq.com/tonal/deae23f9-be8b-4a06-afca-39772e5a4a1a?utm_source=github>) | Toronto, ON |  | 2026-12-08 |
 | FalconX | [Senior Software Engineer-Security](<https://job-boards.greenhouse.io/falconx/jobs/4761168005?utm_source=github>) | Bangalore, Karnataka, India |  | 2026-12-08 |
 | Faire | [Staff Security Engineer - Application Security](<https://boards.greenhouse.io/faire/jobs/8974215002?gh_jid=8974215002&amp;utm_source=github>) | Toronto, ON | $190,500 to $262,000 | 2026-12-07 |
@@ -117,8 +116,3 @@
 | Obsidian Security | [AI Security Engineer – Taiwan](<https://job-boards.greenhouse.io/obsidiansecurity/jobs/5501809008?utm_source=github>) | Taipei, Taiwan |  | 2026-12-03 |
 | Virtu Financial | [Information Security Engineer](<https://job-boards.greenhouse.io/virtu/jobs/8950111002?utm_source=github>) | Dublin, Ireland |  | 2026-12-03 |
 | Incident | [Corporate Security Engineer](<https://jobs.ashbyhq.com/incident/754b5fac-1d67-4828-814d-312771ca03ae?utm_source=github>) | London |  | 2026-12-03 |
-| E2b | [Security Engineer](<https://jobs.ashbyhq.com/e2b/c4743f3a-333a-4d6c-8c50-0378f3bb7dac?utm_source=github>) | Remote - EU | $130,000 to $220,000 | 2026-12-02 |
-| KnowBe4 | [Cybersecurity Threat Researcher (Position located in Cape Town, South Africa)](<https://job-boards.greenhouse.io/knowbe4/jobs/8968603002?utm_source=github>) | Cape Town, Western Cape, South Africa |  | 2026-12-02 |
-| Hcompany | [Security Engineer - London](<https://jobs.ashbyhq.com/hcompany/a02f2ceb-c5fe-484c-911c-2d6518bab23e?utm_source=github>) | Hybrid London / Hybrid Paris |  | 2026-12-02 |
-| Hcompany | [Security Engineer - Paris](<https://jobs.ashbyhq.com/hcompany/aaff18e4-cb8c-44d8-b4ab-7f765865b55a?utm_source=github>) | Hybrid Paris / Hybrid London |  | 2026-12-02 |
-| Oneapp | [Security and Threat Operations Engineer](<https://jobs.ashbyhq.com/oneapp/8da505c0-2d47-4168-9431-d46cbb596af8?utm_source=github>) | Bangalore (Hybrid) |  | 2026-12-02 |

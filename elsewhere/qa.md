@@ -51,4 +51,3 @@
 | Zocdoc | [SDET](<https://job-boards.greenhouse.io/zocdoc/jobs/8435210?utm_source=github>) | Pune, Maharashtra, India |  | 2026-12-07 |
 | Netgear | [QA Automation Engineer](<https://jobs.ashbyhq.com/netgear/43f54f9e-60d3-4117-926f-8eab939c4fb2?utm_source=github>) | Bengaluru, India |  | 2026-12-07 |
 | Capco | [QA Lead - Insurance Technology](<https://job-boards.greenhouse.io/capco/jobs/8438258?utm_source=github>) | Canada - Toronto |  | 2026-12-03 |
-| OneTrust | [Staff SDET Engineer](<https://job-boards.greenhouse.io/onetrust/jobs/8405052?utm_source=github>) | Bengaluru, India |  | 2026-12-02 |

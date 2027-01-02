@@ -4,6 +4,7 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Clera | [Senior Mobile Engineer](<https://jobs.ashbyhq.com/Clera/178fa73d-eb85-465c-8dc1-5c1178901c16?utm_source=github>) | remote | $120,000 | 2027-01-01 |
 | The New York Times | [iOS Engineer](<https://job-boards.greenhouse.io/thenewyorktimes/jobs/4766965005?utm_source=github>) | New York, NY |  | 2026-12-27 |
 | Braze | [Senior Software Engineer II, iOS](<https://job-boards.greenhouse.io/braze/jobs/8499045?utm_source=github>) | San Francisco / Chicago / Austin and 1 more | $172,000 to $306,000 | 2026-12-23 |
 | Braze | [Senior Software Engineer, iOS](<https://job-boards.greenhouse.io/braze/jobs/8498650?utm_source=github>) | San Francisco / Chicago / Austin and 1 more | $144,000 to $258,000 | 2026-12-23 |
@@ -13,6 +14,7 @@
 | Gallup | [Senior Software Engineer - iOS](<https://job-boards.greenhouse.io/gallup/jobs/4552385009?utm_source=github>) | Omaha Riverfront | $130,000 to $140,000 | 2026-12-23 |
 | Gallup | [Android Developer](<https://job-boards.greenhouse.io/gallup/jobs/4552174009?utm_source=github>) | Omaha Riverfront | $100,000 to $110,000 | 2026-12-23 |
 | Wispr Flow | [Mobile Product Engineer, Android](<https://jobs.ashbyhq.com/wispr-flow/68e31179-ef11-496a-8f12-795fe4a2f8ef?utm_source=github>) | San Francisco | $220,000 to $350,000 | 2026-12-22 |
+| HopSkipDrive | [Senior Android Engineer](<https://job-boards.greenhouse.io/hopskipdrive/jobs/6304602004?utm_source=github>) | Los Angeles, CA |  | 2026-12-22 |
 | CentralReach | [Senior Software Engineer (Mobile)](<https://job-boards.greenhouse.io/centralreach/jobs/4557466009?utm_source=github>) | Remote - US | $160,000 to $180,000 | 2026-12-17 |
 | Fanatics Inc. | [Senior Software Engineer - Mobile/Kotlin](<https://job-boards.greenhouse.io/fanaticsinc/jobs/4558004009?utm_source=github>) | New York, NY, United States | $121,000 to $200,000 | 2026-12-17 |
 | Fanatics Betting &amp; Gaming | [Senior Software Engineer - Mobile/Kotlin REMOTE](<https://job-boards.greenhouse.io/fanaticsfbg/jobs/4555442009?utm_source=github>) | New York, NY, United States | $121,000 to $200,000 | 2026-12-17 |
@@ -46,6 +48,3 @@
 | Amplitude | [Staff Software Engineer - iOS SDK](<https://jobs.ashbyhq.com/amplitude/2d340e56-22d9-43bf-ae7d-b2fd68335928?utm_source=github>) | San Francisco |  | 2026-12-04 |
 | Tubi | [Senior Software Engineer, iOS](<https://job-boards.greenhouse.io/tubitv/jobs/8444183?utm_source=github>) | San Francisco, CA (Hybrid) | $186,400 to $266,300 | 2026-12-03 |
 | Healthie | [Staff Engineer, Mobile](<https://job-boards.greenhouse.io/healthie/jobs/4533088009?utm_source=github>) | Remote | $190,000 to $220,000 | 2026-12-03 |
-| Profound | [Member of Technical Staff, Mobile Product Design](<https://jobs.ashbyhq.com/Profound/465048e8-dff0-4cb9-8e08-3d6d6140555e?utm_source=github>) | New York, New York / San Francisco, California / Buenos Aires, Argentina | $120,000 to $250,000 | 2026-12-02 |
-| Raya | [Senior iOS Engineer, Core Engagement](<https://jobs.lever.co/raya/0288e077-25b5-480a-8579-d9e8cb1c757c?utm_source=github>) | Remote |  | 2026-12-02 |
-| Slash Financial | [Staff Software Engineer (IOS React Native)](<https://jobs.ashbyhq.com/slash-financial/13d5039b-dda6-45aa-9e3f-915ab204492d?utm_source=github>) | San Francisco Office | $250,000 to $500,000 | 2026-12-02 |

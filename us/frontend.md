@@ -17,7 +17,7 @@
 | Leantechniques | [Angular Engineer](<https://jobs.ashbyhq.com/leantechniques/4e3dec19-67c6-4f87-8ecf-b5c6f599d77b?utm_source=github>) | Remote |  | 2026-12-22 |
 | Stone - Linkedin | [SOFTWARE ENGINEER Pleno C# com React.](<https://job-boards.greenhouse.io/stone/jobs/8238790003?utm_source=github>) | Remoto |  | 2026-12-21 |
 | Thumbtack | [Senior Software Engineer, Design Systems](<https://jobs.ashbyhq.com/thumbtack/60a23d36-7d5e-477a-9db3-2d2872da9f4c?utm_source=github>) | Remote, United States | $210,800 to $272,800 | 2026-12-18 |
-| LangChain | [Senior Frontend Engineer, Enterprise Readiness &amp; Identity](<https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208?utm_source=github>) | San Francisco, CA / New York, NY | $175,000 to $240,000 | 2026-12-17 |
+| LangChain | [Senior Frontend Engineer, Enterprise Readiness &amp; Identity](<https://jobs.ashbyhq.com/langchain/e4fc356c-e018-4356-8691-5e273d3b6208?utm_source=github>) | San Francisco, CA | $175,000 to $240,000 | 2026-12-17 |
 | Oddball | [Front End Accessibility Engineer](<https://job-boards.greenhouse.io/oddball/jobs/8237487003?utm_source=github>) | Remote | $100,000 to $125,000 | 2026-12-17 |
 | Union Tech | [Senior Front-End Software Engineer](<https://jobs.ashbyhq.com/union-tech/39302a2e-244e-4af6-9bb1-3c24f0b2427d?utm_source=github>) | Dallas, TX |  | 2026-12-16 |
 | Union Tech | [Senior Front-End Software Engineer - San Jose](<https://jobs.ashbyhq.com/union-tech/4d58f792-45b0-40b1-88d7-937824b1152a?utm_source=github>) | San Jose, CA | $142,000 to $243,000 | 2026-12-16 |
@@ -39,9 +39,3 @@
 | Anthropic | [Frontend Chip Design Engineer](<https://job-boards.greenhouse.io/anthropic/jobs/5500970008?utm_source=github>) | San Francisco, CA | $405,000 to $485,000 | 2026-12-04 |
 | Ibility | [Web Developer (Cold Fusion)](<https://jobs.lever.co/ibility/8d69b257-2bb7-43be-a954-950028f34f21?utm_source=github>) | Washington DC |  | 2026-12-03 |
 | Poshmark | [Staff Software Engineer, Web](<https://jobs.ashbyhq.com/poshmark/b85cce7a-9349-46e2-954f-710db8ac0eb9?utm_source=github>) | US California (Redwood City) - Office | $155,900 to $261,100 | 2026-12-03 |
-| Esper | [Lead Frontend Engineer](<https://jobs.lever.co/esper/b63de53d-a595-44d3-80b5-041e1135c9d3?utm_source=github>) | Austin, Texas |  | 2026-12-02 |
-| Redhorsecorp | [Front-End Developer (Microsoft 365/O365)](<https://jobs.lever.co/redhorsecorp/3d17b742-5f9e-4dd7-8816-1935c765a64d?utm_source=github>) | Alexandria, VA | $130,000 to $150,000 | 2026-12-02 |
-| OpenAI | [Frontend Software Engineer, Dots](<https://jobs.ashbyhq.com/openai/3b34eb10-25b0-4a97-bd6d-05fc90ad4981?utm_source=github>) | New York City | $347,000 to $385,000 | 2026-12-02 |
-| Verkada | [Staff Frontend Engineer - Mapping &amp; Spatial Platform](<https://job-boards.greenhouse.io/verkada/jobs/5313911007?utm_source=github>) | San Mateo, CA United States | $185,000 to $265,000 | 2026-12-02 |
-| Verkada | [Senior Frontend Engineer - Web Platform](<https://job-boards.greenhouse.io/verkada/jobs/5313909007?utm_source=github>) | San Mateo, CA United States | $130,000 to $280,000 | 2026-12-02 |
-| Verkada | [Senior Frontend Engineer - Access Control](<https://job-boards.greenhouse.io/verkada/jobs/5313908007?utm_source=github>) | San Mateo, CA United States | $160,000 to $280,000 | 2026-12-02 |

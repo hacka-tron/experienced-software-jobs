@@ -31,4 +31,3 @@
 | Airwallex | [Senior Software Engineer, Frontend, Growth](<https://jobs.ashbyhq.com/airwallex/5642930e-1399-4470-b3b7-6115e7112ead?utm_source=github>) | SG - Singapore |  | 2026-12-04 |
 | Capco | [Principal Frontend Developer - React](<https://job-boards.greenhouse.io/capco/jobs/8441633?utm_source=github>) | UK - London |  | 2026-12-03 |
 | Capco | [Senior Frontend Developer - React](<https://job-boards.greenhouse.io/capco/jobs/8441631?utm_source=github>) | UK - London |  | 2026-12-03 |
-| Affirm | [Staff Software Engineer, Frontend (Marketing and Privacy Engineering)](<https://job-boards.greenhouse.io/affirm/jobs/8208590003?utm_source=github>) | Remote Canada |  | 2026-12-02 |

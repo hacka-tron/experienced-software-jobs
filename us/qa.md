@@ -4,9 +4,11 @@
 
 | Company | Title | Place | Pay (USD/year) | Posted |
 | --- | --- | --- | --- | --- |
+| Clera | [QA Engineer](<https://jobs.ashbyhq.com/Clera/a50d6e13-bc34-46c7-8255-0c99a106567b?utm_source=github>) | San Francisco | $180,000 to $200,000 | 2027-01-01 |
 | Echodyne Corp | [Principal Application Test Engineer](<https://job-boards.greenhouse.io/echodynecorp/jobs/4739207006?utm_source=github>) | Kirkland, WA – Hybrid | $164,594 to $246,788 | 2026-12-30 |
 | Anduril | [Software Quality Engineer, Radar](<https://boards.greenhouse.io/andurilindustries/jobs/5340396007?gh_jid=5340396007&amp;utm_source=github>) | Fort Collins, Colorado, United States | $127,000 to $170,000 | 2026-12-30 |
 | Echodyne Corp | [Principal Software Developer in Test](<https://job-boards.greenhouse.io/echodynecorp/jobs/4739204006?utm_source=github>) | Kirkland, WA | $164,594 to $246,788 | 2026-12-29 |
+| Point C | [Quality Assurance Automation Engineer Lead](<https://job-boards.greenhouse.io/pointc/jobs/5519114008?utm_source=github>) | United States - Remote | $100,000 to $110,000 | 2026-12-29 |
 | Hermanson Company | [Quality Assurance/Quality Control Engineer - On-Site](<https://job-boards.greenhouse.io/hermansoncompany/jobs/5519966008?utm_source=github>) | Boise, Idaho, United States | $130,000 to $155,000 | 2026-12-24 |
 | Clinical Architecture | [Software Test Lead](<https://job-boards.greenhouse.io/clinicalarchitecture/jobs/5336171007?utm_source=github>) | Indianapolis, Indiana, United States |  | 2026-12-23 |
 | Accenture Federal Services | [Performance and Automated Testing Lead](<https://boards.greenhouse.io/accenturefederalservices/jobs/4738144006?gh_jid=4738144006&amp;utm_source=github>) | Washington, DC | $94,000 to $187,600 | 2026-12-23 |
@@ -18,6 +20,7 @@
 | CHAOS Industries | [Senior Software Quality Engineer](<https://job-boards.greenhouse.io/chaosindustries/jobs/5330611007?utm_source=github>) | El Segundo, California, United States | $140,000 to $210,000 | 2026-12-19 |
 | PlayStation Global | [Sr. SDET (Contractor)](<https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6301877004?utm_source=github>) | United States, Aliso Viejo, CA / United States, San Mateo, CA |  | 2026-12-18 |
 | Tactile Medical | [Senior Software Quality Design Assurance Engineer](<https://job-boards.greenhouse.io/tactilemedical/jobs/4544525009?utm_source=github>) | Minneapolis, Minnesota | $93,600 to $131,040 | 2026-12-18 |
+| Hamsa | [Senior QA Engineer - AI and Automation](<https://jobs.ashbyhq.com/hamsa/3d02caa3-f040-430d-aeae-65ae11aae975?utm_source=github>) | United States |  | 2026-12-18 |
 | Steerbridge | [Quality Assurance Lead-SDET](<https://jobs.lever.co/steerbridge/8bda27af-15b7-4cf4-8478-b2e64412b3e4?utm_source=github>) | Vienna, VA | $140,000 to $160,000 | 2026-12-17 |
 | Sparksoft Corporation | [SDET](<https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5328511007?utm_source=github>) | Remote/Hybrid if local to Maryland |  | 2026-12-16 |
 | Verra Mobility | [Senior Quality Assurance Engineer](<https://job-boards.greenhouse.io/verramobility/jobs/4729564006?utm_source=github>) | IN\_Indianapolis\_HQ |  | 2026-12-16 |
@@ -62,4 +65,3 @@
 | Minitab | [Software Quality Engineer](<https://job-boards.greenhouse.io/minitab/jobs/8031354003?utm_source=github>) | State College, Pennsylvania, United States |  | 2026-12-03 |
 | Avride | [Senior QA Engineer – AV Behavior Simulation Testing](<https://job-boards.greenhouse.io/avride/jobs/4532100009?utm_source=github>) | Austin, Texas |  | 2026-12-03 |
 | PlayStation Global | [SDET Contractor](<https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6266935004?utm_source=github>) | United States, San Mateo, CA |  | 2026-12-03 |
-| RA Capital Management, LLC | [Quality Assurance Engineer](<https://job-boards.greenhouse.io/racapitalmanagementllc/jobs/5496886008?utm_source=github>) | Boston, MA | $80,000 to $140,000 | 2026-12-02 |
